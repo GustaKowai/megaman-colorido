@@ -241,6 +241,8 @@ tile_map_data = PackedByteArray("AAAAABMAAAADAAIAAAABABMAAwABAAAAAAACABMAAwABAAA
 tile_set = SubResource("TileSet_txqpt")
 
 [node name="Exits" type="Node2D" parent="." unique_id=874726240]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(0, -24)
 
 [node name="Exit2" parent="Exits" unique_id=1854873059 instance=ExtResource("4_whp7c")]
 position = Vector2(239, 525)

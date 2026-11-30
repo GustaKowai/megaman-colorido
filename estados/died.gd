@@ -5,7 +5,7 @@ var sprite
 var morreu:bool = false
 
 func Enter():
-	target.modulate = Color(1.825, 1.825, 1.825, 1.0)
+	target.modulate = Color(3.294, 3.294, 3.294, 1.0)
 	target.scale.x = 1
 	target.scale.y = 1
 	morreu = true

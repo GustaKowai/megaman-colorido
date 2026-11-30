@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://b7kwscd8pe5c2"]
 
 [ext_resource type="Script" uid="uid://wl1pcwq2okr4" path="res://misc/exit.gd" id="1_6sfst"]
+[ext_resource type="Texture2D" uid="uid://d2hk2a38qxiec" path="res://Sprites/fim_placeholder.png" id="2_g6sb3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
-size = Vector2(32.5, 35.5)
+size = Vector2(65, 64)
 
 [node name="Exit" type="Area2D" unique_id=1854873059]
 collision_mask = 5
 script = ExtResource("1_6sfst")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=20392687]
+position = Vector2(-0.5, -1)
 shape = SubResource("RectangleShape2D_hgjhj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=975301731]
+texture = ExtResource("2_g6sb3")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

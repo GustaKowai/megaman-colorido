@@ -24,6 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://bykr5d5eflhrp" path="res://misc/button_fase.tscn" id="22_a67l4"]
 [ext_resource type="PackedScene" uid="uid://ukws5fq4c27f" path="res://enemies/enemy_dash_blue.tscn" id="23_a67l4"]
 [ext_resource type="PackedScene" uid="uid://bwocruie8366c" path="res://enemies/enemy_jump_walk.tscn" id="24_wljie"]
+[ext_resource type="PackedScene" uid="uid://c21dblv0un4ed" path="res://enemies/enemy_mummy.tscn" id="25_atx0j"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
 background_mode = 3
@@ -2613,10 +2614,11 @@ position = Vector2(2575, 560)
 
 [node name="Enemy" parent="." unique_id=2126496526 instance=ExtResource("23_a67l4")]
 position = Vector2(1939, 412)
-collision_mask = 1
 
-[node name="Enemy2" parent="." unique_id=1584452874 groups=["Enemy"] instance=ExtResource("24_wljie")]
-position = Vector2(332, 572)
-collision_mask = 1
+[node name="Enemy2" parent="." unique_id=1584452874 instance=ExtResource("24_wljie")]
+position = Vector2(987, 363)
+
+[node name="Enemy3" parent="." unique_id=1293193390 instance=ExtResource("25_atx0j")]
+position = Vector2(245, 466)
 
 [connection signal="pressed" from="Button" to="Laser" method="_on_button_pressed"]
