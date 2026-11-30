@@ -206,7 +206,6 @@ size = Vector2(16, 32)
 modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
 scale = Vector2(1.5, 1.5)
 collision_layer = 2
-collision_mask = 3
 script = ExtResource("1_rj0at")
 
 [node name="State_machine" type="Node" parent="." unique_id=1093209048 node_paths=PackedStringArray("initial_state")]
