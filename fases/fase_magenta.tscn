@@ -963,7 +963,7 @@ dano = 2
 position = Vector2(7120, 368)
 
 [node name="Button" parent="wall" unique_id=713022281 instance=ExtResource("29_ffcsb")]
-position = Vector2(6873, 80)
+position = Vector2(6873, 73)
 
 [node name="Laser2" parent="wall" unique_id=1941571122 instance=ExtResource("28_2g727")]
 position = Vector2(7248, 240)
@@ -974,13 +974,13 @@ tile_map_data = PackedByteArray("AAAAAAAAAAAFAAMAAAAAAP//AAAFAAMAAAAAAP7/AAAFAAM
 metadata/_scene_painted = true
 
 [node name="Button2" parent="wall" unique_id=1368706443 instance=ExtResource("29_ffcsb")]
-position = Vector2(7184, 336)
+position = Vector2(7184, 328)
 
 [node name="Laser3" parent="wall" unique_id=977977559 instance=ExtResource("28_2g727")]
 position = Vector2(7920, 496)
 
 [node name="Button3" parent="wall" unique_id=592935126 instance=ExtResource("29_ffcsb")]
-position = Vector2(7280, 80)
+position = Vector2(7280, 72)
 
 [node name="MovingPlatforms" type="Node2D" parent="." unique_id=266890187]
 modulate = Color(1.825, 0, 1.231, 1)

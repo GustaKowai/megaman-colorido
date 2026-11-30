@@ -647,7 +647,7 @@ position = Vector2(6991, 496)
 
 [node name="Button" parent="." unique_id=713022281 instance=ExtResource("21_5h3jh")]
 modulate = Color(0, 1.825, 0, 1)
-position = Vector2(7019, 304)
+position = Vector2(7024, 298)
 
 [node name="Coletaveis" type="Node2D" parent="." unique_id=350626423]
 position = Vector2(7019, 304)

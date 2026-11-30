@@ -295,6 +295,7 @@ autoplay = "analog_left"
 frame_progress = 0.3938872
 
 [node name="action" type="AnimatedSprite2D" parent="controle" unique_id=1053695512]
+visible = false
 texture_filter = 3
 position = Vector2(56, 120)
 sprite_frames = SubResource("SpriteFrames_hgjhj")
