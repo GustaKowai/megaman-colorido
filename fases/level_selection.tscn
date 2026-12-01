@@ -274,7 +274,6 @@ stream = ExtResource("8_85421")
 bus = &"Music"
 
 [node name="Color_power4" parent="." unique_id=828035768 instance=ExtResource("7_wula7")]
-modulate = Color(2.4383342, 2.4383342, 2.4383342, 1)
 position = Vector2(780, 532)
 power_color = "yellow"
 

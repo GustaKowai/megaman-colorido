@@ -23,7 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://h8yeyi1gtpln" path="res://Sprites/chaotic_propaganda.png" id="17_kslax"]
 [ext_resource type="Texture2D" uid="uid://b5eqx7a2worqd" path="res://Sprites/vnm_propaganda.png" id="19_dcew5"]
 [ext_resource type="Texture2D" uid="uid://cslvaxpog4jf6" path="res://Sprites/overheat_propaganda.png" id="20_0u8lj"]
-[ext_resource type="AudioStream" uid="uid://38y7vv1gsbn0" path="res://musics/DaftBlue_002-001.mp3" id="24_o73ts"]
+[ext_resource type="AudioStream" uid="uid://ceibdm7a34p3p" path="res://musics/DaftBlue_002-001.wav" id="25_lg3f4"]
 [ext_resource type="PackedScene" uid="uid://c8tfoclidipp3" path="res://itens/disquete.tscn" id="25_som50"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
@@ -1407,7 +1407,7 @@ position = Vector2(1345.1464, 57.386414)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [node name="Protagonista" parent="." unique_id=2054658706 instance=ExtResource("10_dcew5")]
-position = Vector2(86, 537)
+position = Vector2(94, 537)
 
 [node name="Exits" type="Node2D" parent="." unique_id=138475286]
 
@@ -1748,7 +1748,7 @@ fita_color = "azul"
 metadata/_scene_painted = true
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1521612627]
-stream = ExtResource("24_o73ts")
+stream = ExtResource("25_lg3f4")
 volume_db = 8.0
 bus = &"Music"
 

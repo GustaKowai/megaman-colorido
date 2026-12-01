@@ -8,6 +8,7 @@ signal died
 @export var max_life:int
 @export var knockback:int
 @export var invulnerability_time:float
+var invulnerability:bool = false
 var timer_for_invulnerability:float
 var life
 
@@ -22,6 +23,8 @@ func _process(delta: float) -> void:
 			target.just_damaged = false
 
 func take_damage(damage:int,push_direction):
+	if invulnerability:
+		return
 	#print_debug(target.just_damaged)
 	if target.just_damaged:
 		return

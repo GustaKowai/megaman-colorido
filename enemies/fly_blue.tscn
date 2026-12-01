@@ -138,7 +138,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qy2vx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_s6pic"]
-radius = 70.00714
+radius = 138.36185
 
 [node name="Fly_blue" type="CharacterBody2D" unique_id=483940872 groups=["Enemy"]]
 modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
@@ -214,9 +214,10 @@ metadata/_custom_type_script = "uid://b4ks34rhdjoli"
 shape = SubResource("RectangleShape2D_qy2vx")
 
 [node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=634947570]
-rect = Rect2(-70.5, -71.5, 141, 142.5)
+rect = Rect2(-138, -137, 275, 276)
 
 [node name="Player_chaser" type="Area2D" parent="." unique_id=589882268]
+collision_mask = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player_chaser" unique_id=650530361]
 shape = SubResource("CircleShape2D_s6pic")

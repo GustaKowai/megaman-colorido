@@ -143,7 +143,7 @@ size = Vector2(64, 24)
 
 [node name="Enemy" type="CharacterBody2D" unique_id=2126496526 groups=["Enemy"]]
 modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
-collision_layer = 2
+collision_layer = 0
 script = ExtResource("1_6hyjd")
 metadata/_custom_type_script = "uid://cckunixtvck0o"
 
@@ -169,8 +169,9 @@ metadata/_custom_type_script = "uid://cuate20qfi753"
 [node name="Timer" type="Timer" parent="State_machine/Idle" unique_id=538251089]
 wait_time = 0.8
 
-[node name="Dash" type="Node" parent="State_machine" unique_id=2062260913 node_paths=PackedStringArray("target")]
+[node name="Dash" type="Node" parent="State_machine" unique_id=2062260913 node_paths=PackedStringArray("hurtbox", "target")]
 script = ExtResource("4_67vh7")
+hurtbox = NodePath("../../HurtBox")
 target = NodePath("../..")
 metadata/_custom_type_script = "uid://clw74w2tpd83f"
 
