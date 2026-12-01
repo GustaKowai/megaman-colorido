@@ -220,7 +220,7 @@ shape = SubResource("RectangleShape2D_hgjhj")
 [node name="HurtBox" type="Area2D" parent="." unique_id=416456176 node_paths=PackedStringArray("target") groups=["Enemy"]]
 script = ExtResource("9_e4tvx")
 target = NodePath("..")
-max_life = 2
+max_life = 1
 knockback = 100
 invulnerability_time = 5.0
 metadata/_custom_type_script = "uid://b4ks34rhdjoli"

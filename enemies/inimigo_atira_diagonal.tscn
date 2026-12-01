@@ -271,7 +271,6 @@ size = Vector2(10, 17.5)
 [node name="InimigoAtiraDi" type="CharacterBody2D" unique_id=164572135 groups=["Enemy"]]
 scale = Vector2(2, 2)
 collision_layer = 2
-collision_mask = 3
 script = ExtResource("1_dyp3k")
 
 [node name="State_machine" type="Node" parent="." unique_id=1093209048 node_paths=PackedStringArray("initial_state")]

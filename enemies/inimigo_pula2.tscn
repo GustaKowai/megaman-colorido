@@ -253,6 +253,7 @@ size = Vector2(10, 18)
 
 [node name="InimigoPula" type="CharacterBody2D" unique_id=164572135 groups=["Enemy"]]
 scale = Vector2(2, 2)
+collision_layer = 2
 script = ExtResource("1_73r0c")
 
 [node name="State_machine" type="Node" parent="." unique_id=1093209048 node_paths=PackedStringArray("initial_state")]
