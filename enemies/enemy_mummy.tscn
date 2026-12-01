@@ -150,6 +150,7 @@ position = Vector2(-1, 0.5)
 shape = SubResource("RectangleShape2D_e2r5q")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953509889]
+modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
 sprite_frames = SubResource("SpriteFrames_hgjhj")
 animation = &"fall"
 autoplay = "idle"
@@ -231,6 +232,7 @@ mummy = NodePath("../../AnimatedSprite2D")
 stream = ExtResource("16_epr3o")
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="State_machine/Died" method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="area_entered" from="DamageBox" to="DamageBox" method="_on_area_entered"]
 [connection signal="timeout" from="State_machine/Idle/Timer" to="State_machine/Idle" method="_on_timer_timeout"]
 [connection signal="timeout" from="State_machine/Walk/Timer" to="State_machine/Walk" method="_on_timer_timeout"]
 [connection signal="area_entered" from="Shield" to="Shield" method="_on_area_entered"]

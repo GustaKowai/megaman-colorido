@@ -160,6 +160,7 @@ position = Vector2(-18, -1)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=713863441]
+modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
 z_index = -1
 sprite_frames = SubResource("SpriteFrames_hgjhj")
 animation = &"walk"

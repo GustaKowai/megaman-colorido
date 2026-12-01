@@ -10,7 +10,7 @@ func _ready():
 		"magenta":
 			modulate = Color(Color(1.825, 0.0, 1.231))
 		"azul":
-			modulate = Color(Color(0.0, 0.0, 1.825))
+			modulate = Color(Color(0.0, 1.643, 1.825))
 		"amarelo":
 			modulate = Color(Color(1.825, 1.769, 0.0, 1.0))
 		"vermelho":

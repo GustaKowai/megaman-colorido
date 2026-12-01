@@ -62,6 +62,7 @@ script = ExtResource("1_7hv0j")
 power_color = "green"
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=4997453]
+modulate = Color(2.454227, 2.454227, 2.454227, 1)
 sprite_frames = SubResource("SpriteFrames_hgjhj")
 animation = &"blue"
 
