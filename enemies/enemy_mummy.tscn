@@ -143,6 +143,7 @@ size = Vector2(11, 47)
 [node name="Enemy" type="CharacterBody2D" unique_id=1293193390 groups=["Enemy"]]
 collision_layer = 0
 script = ExtResource("1_4o15h")
+speed = 200.0
 metadata/_custom_type_script = "uid://cckunixtvck0o"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1960476834]
@@ -195,6 +196,7 @@ target = NodePath("../..")
 metadata/_custom_type_script = "uid://rex2amr3hsmf"
 
 [node name="Timer" type="Timer" parent="State_machine/Walk" unique_id=2116911815]
+wait_time = 1.5
 
 [node name="Fall" type="Node" parent="State_machine" unique_id=539897477 node_paths=PackedStringArray("target")]
 script = ExtResource("8_7a5js")
