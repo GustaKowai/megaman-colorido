@@ -20,6 +20,6 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		GameManager.fitas_coletados[fita_color] += 1
 		print_debug(str(GameManager.fitas_coletados[fita_color]),"/", str(GameManager.fita_number_max[fita_color]))
 		
-		GameManager.item_coletado.emit(GameManager.fitas_coletados[fita_color],GameManager.fita_number_max[fita_color],"fita")
+		GameManager.item_coletado.emit(GameManager.fitas_coletados[fita_color],GameManager.fita_number_max[fita_color],"fita",fita_color)
 		
 		queue_free()

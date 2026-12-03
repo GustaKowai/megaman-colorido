@@ -20,5 +20,5 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		GameManager.disquetes_coletados[disquete_color] += 1
 		print_debug(str(GameManager.disquetes_coletados[disquete_color]),"/", str(GameManager.disquete_number_max[disquete_color]))
 		
-		GameManager.item_coletado.emit(GameManager.disquetes_coletados[disquete_color],GameManager.disquete_number_max[disquete_color],"disquete")
+		GameManager.item_coletado.emit(GameManager.disquetes_coletados[disquete_color],GameManager.disquete_number_max[disquete_color],"disquete",disquete_color)
 		queue_free()

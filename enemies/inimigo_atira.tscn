@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://cwpxk1mk8y063" path="res://Sprites/enemies/masked.png" id="13_w26wo"]
 [ext_resource type="AudioStream" uid="uid://dtg0gq7a2tmih" path="res://sfx/enemy shot.wav" id="13_wkbvr"]
 [ext_resource type="Script" uid="uid://5fdximulgvbg" path="res://enemies/sprite_static.gd" id="14_0662g"]
+[ext_resource type="Texture2D" uid="uid://bu61ld1fys77j" path="res://Sprites/enemies/masked_brighter.png" id="14_g7rri"]
 [ext_resource type="Texture2D" uid="uid://bggq6ebeuba5g" path="res://Sprites/FreeCatCharacterAnimations/FreeCatCharacterAnimations/3_Cat_Jump-Sheet.png" id="15_02lmp"]
 [ext_resource type="Texture2D" uid="uid://clv6fe2g653xs" path="res://Sprites/cultista.png" id="16_rj0at"]
 [ext_resource type="Texture2D" uid="uid://chmlhpuqm76ka" path="res://Sprites/efeitos/magenta_death_explosion.png" id="16_wkbvr"]
@@ -268,7 +269,7 @@ one_shot = true
 stream = ExtResource("13_wkbvr")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1945367433]
-texture = ExtResource("13_w26wo")
+texture = ExtResource("14_g7rri")
 region_enabled = true
 region_rect = Rect2(0, 0, 44.152756, 44)
 script = ExtResource("14_0662g")
@@ -277,9 +278,7 @@ script = ExtResource("14_0662g")
 texture_filter = 1
 position = Vector2(-2, 0)
 sprite_frames = SubResource("SpriteFrames_e2r5q")
-animation = &"die"
-frame = 5
-frame_progress = 1.0
+animation = &"idle"
 offset = Vector2(2, 0)
 
 [node name="mira" type="Marker2D" parent="AnimatedSprite2D" unique_id=415573693]
@@ -303,7 +302,7 @@ shape = SubResource("RectangleShape2D_e2r5q")
 [node name="HurtBox" type="Area2D" parent="." unique_id=585592769 node_paths=PackedStringArray("target") groups=["Enemy"]]
 script = ExtResource("18_6wm66")
 target = NodePath("..")
-max_life = 2
+max_life = 1
 knockback = 300
 metadata/_custom_type_script = "uid://b4ks34rhdjoli"
 

@@ -35,6 +35,7 @@
 [ext_resource type="AudioStream" uid="uid://mpr01jru8vq1" path="res://sfx/shield.wav" id="28_x5f4j"]
 [ext_resource type="AudioStream" uid="uid://f5kfuidt1fd4" path="res://sfx/colour change.wav" id="30_6i4w8"]
 [ext_resource type="Texture2D" uid="uid://dhs1fbkclefut" path="res://Sprites/efeitos/death_explosion.png" id="31_6l04p"]
+[ext_resource type="Script" uid="uid://dgv6icqxs1hyi" path="res://visible_on_screen_notifier_2d.gd" id="36_broa1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
 size = Vector2(20, 57)
@@ -883,3 +884,9 @@ modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
 scale = Vector2(2, 2)
 texture = ExtResource("31_6l04p")
 hframes = 6
+
+[node name="DiedFall" type="VisibleOnScreenNotifier2D" parent="." unique_id=188543591 node_paths=PackedStringArray("hurtbox")]
+script = ExtResource("36_broa1")
+hurtbox = NodePath("../Hurt_box")
+
+[connection signal="screen_exited" from="DiedFall" to="DiedFall" method="_on_screen_exited"]

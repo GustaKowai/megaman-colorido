@@ -36,6 +36,7 @@
 [ext_resource type="PackedScene" uid="uid://f38qtl5lxfan" path="res://itens/color_power.tscn" id="29_ielxq"]
 [ext_resource type="PackedScene" uid="uid://bilvqwqsyop7v" path="res://itens/fita_cassete.tscn" id="31_ffcsb"]
 [ext_resource type="PackedScene" uid="uid://c8tfoclidipp3" path="res://itens/disquete.tscn" id="32_d8oaf"]
+[ext_resource type="PackedScene" uid="uid://8g8j3065x1nc" path="res://itens/heal_charge.tscn" id="36_gq8sl"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
 background_mode = 3
@@ -758,6 +759,7 @@ position = Vector2(151, 402)
 
 [node name="Exit2" parent="Exits" unique_id=1996210108 instance=ExtResource("10_m53wf")]
 position = Vector2(7979, 567)
+disquete_color_check = "magenta"
 
 [node name="Inimigos" type="Node2D" parent="." unique_id=1673940055]
 
@@ -1056,6 +1058,41 @@ disquete_color = "magenta"
 [node name="Disquete2" parent="Coletaveis" unique_id=451187817 instance=ExtResource("32_d8oaf")]
 position = Vector2(5756, -524)
 disquete_color = "magenta"
+
+[node name="heal_charge" parent="Coletaveis" unique_id=1314093958 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(-162, -77)
+collision_mask = 4
+
+[node name="heal_charge2" parent="Coletaveis" unique_id=1624655363 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(2112, -178)
+collision_mask = 4
+
+[node name="heal_charge3" parent="Coletaveis" unique_id=1118772227 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(3838, -29)
+collision_mask = 4
+
+[node name="heal_charge4" parent="Coletaveis" unique_id=235374340 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(5561, -360)
+collision_mask = 4
+
+[node name="heal_charge5" parent="Coletaveis" unique_id=2002158874 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(5665, -108)
+collision_mask = 4
+
+[node name="heal_charge6" parent="Coletaveis" unique_id=613198960 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(6569, -137)
+collision_mask = 4
+
+[node name="heal_charge7" parent="Coletaveis" unique_id=247765319 instance=ExtResource("36_gq8sl")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(6372, -394)
+collision_mask = 4
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=296106273]
 stream = ExtResource("26_dt6v0")

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://ccaigbwewse0o"]
+
+[ext_resource type="Script" uid="uid://brax5ah1h225f" path="res://recorde_fase.gd" id="1_q6bir"]
+[ext_resource type="Texture2D" uid="uid://dxgrx260w873d" path="res://Sprites/itens/cassete_tape.png" id="2_gh33q"]
+[ext_resource type="Texture2D" uid="uid://cnmfji677x3po" path="res://Sprites/itens/disquete.png" id="3_ca6vc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbmut"]
+atlas = ExtResource("3_ca6vc")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hgjhj"]
+atlas = ExtResource("2_gh33q")
+region = Rect2(0, 0, 32, 32)
+
+[node name="Recorde_fase" type="Node2D" unique_id=554755553]
+script = ExtResource("1_q6bir")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1139886906]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Disquete_line" type="HBoxContainer" parent="VBoxContainer" unique_id=870415527]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Disquete_line" unique_id=994123690]
+layout_mode = 2
+texture = SubResource("AtlasTexture_mbmut")
+
+[node name="Label_disquete" type="Label" parent="VBoxContainer/Disquete_line" unique_id=185037861]
+unique_name_in_owner = true
+layout_mode = 2
+text = "4/4"
+
+[node name="Fita_line" type="HBoxContainer" parent="VBoxContainer" unique_id=1972427903]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Fita_line" unique_id=1948014925]
+layout_mode = 2
+texture = SubResource("AtlasTexture_hgjhj")
+
+[node name="Label_fita" type="Label" parent="VBoxContainer/Fita_line" unique_id=2094414904]
+unique_name_in_owner = true
+layout_mode = 2
+text = "4/4"

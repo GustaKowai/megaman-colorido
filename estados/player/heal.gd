@@ -15,6 +15,7 @@ func _ready() -> void:
 	super()
 	player = target
 	heal_bar = heal_bar_max
+	PlayerManager.recovery_heal.connect(recovery_heal)
 	PlayerManager.heal_update_signal.emit(heal_bar_max)
 	PlayerManager.update_maximum.emit()
 
@@ -53,3 +54,11 @@ func end_heal():
 
 func Exit():
 	player.animation_player.play("idle")
+
+func recovery_heal(number):
+	if heal_bar + number >= heal_bar_max:
+		heal_bar = heal_bar_max
+	else:
+		heal_bar += number
+		
+	PlayerManager.heal_update_signal.emit(heal_bar)
