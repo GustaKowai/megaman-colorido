@@ -138,7 +138,7 @@ size = Vector2(26, 56)
 size = Vector2(36, 54)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gpdgb"]
-size = Vector2(11, 47)
+size = Vector2(11, 59)
 
 [node name="Enemy" type="CharacterBody2D" unique_id=1293193390 groups=["Enemy"]]
 collision_layer = 0
@@ -225,13 +225,21 @@ damage_to = "Player"
 metadata/_custom_type_script = "uid://b1ggqhtuu36ro"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Shield" unique_id=585832262 node_paths=PackedStringArray("mummy")]
-position = Vector2(15, -7.5)
+position = Vector2(15, -1.5)
 shape = SubResource("RectangleShape2D_gpdgb")
 script = ExtResource("10_frk2r")
 mummy = NodePath("../../AnimatedSprite2D")
 
 [node name="Shield_hit" type="AudioStreamPlayer" parent="Shield" unique_id=1056592410]
 stream = ExtResource("16_epr3o")
+
+[node name="RayCastVertical" type="RayCast2D" parent="." unique_id=1127745745]
+position = Vector2(20, 0)
+target_position = Vector2(-1, 53)
+hit_from_inside = true
+
+[node name="RayCastHorizontal" type="RayCast2D" parent="." unique_id=890344689]
+target_position = Vector2(24, 0)
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="State_machine/Died" method="_on_animated_sprite_2d_animation_finished"]
 [connection signal="area_entered" from="DamageBox" to="DamageBox" method="_on_area_entered"]
