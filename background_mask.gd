@@ -40,19 +40,25 @@ func check_visibilities():
 		"verde":
 			if PlayerManager.green_power:
 				change_color(geral)
-				#cenario_fase.visible = true
+			cenario_fase.visible = true
 		"magenta":
 			if PlayerManager.magent_power:
 				change_color(geral)
 				#cenario_fase.visible = true
+			if PlayerManager.green_power:
+				cenario_fase.visible = true
 		"azul":
 			if PlayerManager.blue_power:
 				change_color(geral)
 				#cenario_fase.visible = true
+			if PlayerManager.magent_power:
+				cenario_fase.visible = true
 		"amarelo":
 			if PlayerManager.yellow_power:
 				change_color(geral)
 				#cenario_fase.visible = true
+			if PlayerManager.blue_power:
+				cenario_fase.visible = true
 		"vermelho":
 			pass
 			

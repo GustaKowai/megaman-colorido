@@ -14,7 +14,7 @@
 [ext_resource type="Script" uid="uid://b4ks34rhdjoli" path="res://estados/vida.gd" id="9_maxpg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_blr0i"]
-size = Vector2(14, 14)
+size = Vector2(14, 45)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kgoq4"]
 atlas = ExtResource("2_i2k8n")
@@ -148,6 +148,7 @@ speed = 350.0
 metadata/_custom_type_script = "uid://cckunixtvck0o"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1572445547]
+position = Vector2(0, 15.5)
 shape = SubResource("RectangleShape2D_blr0i")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1084814817]

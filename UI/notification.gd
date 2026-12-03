@@ -26,14 +26,14 @@ func change_color(notif_color,target):
 			target.modulate = Color(Color(0.0, 1.825, 0.0, 1.0))
 			label.modulate = Color(Color(0.0, 1.825, 0.0, 1.0))
 		"magenta":
-			target.modulate = Color(Color(4.416, 0.0, 3.003, 1.0))
-			label.modulate = Color(Color(4.416, 0.0, 3.003, 1.0))
+			target.modulate = Color(Color(1.825, 0.0, 1.231, 1.0))
+			label.modulate = Color(Color(1.825, 0.0, 1.231, 1.0))
 		"azul":
 			target.modulate = Color(Color(0.0, 1.643, 1.825))
 			label.modulate = Color(Color(0.0, 1.643, 1.825))
 		"amarelo":
-			target.modulate = Color(Color(4.416, 4.283, 0.0, 1.0))
-			label.modulate = Color(Color(4.416, 4.283, 0.0, 1.0))
+			target.modulate = Color(Color(1.825, 1.769, 0.0, 1.0))
+			label.modulate = Color(Color(1.825, 1.769, 0.0, 1.0))
 		"vermelho":
-			target.modulate = Color(Color(4.416, 0.0, 0.0, 1.0))
-			label.modulate = Color(Color(4.416, 0.0, 0.0, 1.0))
+			target.modulate = Color(Color(1.825, 0.0, 0.0, 1.0))
+			label.modulate = Color(Color(1.825, 0.0, 0.0, 1.0))

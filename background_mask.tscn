@@ -71,6 +71,7 @@ repeat_size = Vector2(1200, 0)
 autoscroll = Vector2(-20, 0)
 
 [node name="cenario_fase" type="Sprite2D" parent="geral/Parallax2D3" unique_id=1808425297]
+visible = false
 texture = ExtResource("4_honhd")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1364119984]

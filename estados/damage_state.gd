@@ -34,7 +34,7 @@ func Physics_update(_delta: float):
 		#print_debug("to no chão")
 		Transitioned.emit(self,"idle")
 func Exit():
-	target.set_collision_mask_value(2,true)
+	#target.set_collision_mask_value(2,true)
 	#if target.is_in_group("Player"):
 		#var hurtbox = target.get_node("Hurt_box")
 		#hurtbox.process_mode = Node.PROCESS_MODE_INHERIT

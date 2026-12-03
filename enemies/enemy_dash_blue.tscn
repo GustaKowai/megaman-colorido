@@ -167,7 +167,7 @@ target = NodePath("../..")
 metadata/_custom_type_script = "uid://cuate20qfi753"
 
 [node name="Timer" type="Timer" parent="State_machine/Idle" unique_id=538251089]
-wait_time = 0.8
+wait_time = 1.2
 
 [node name="Dash" type="Node" parent="State_machine" unique_id=2062260913 node_paths=PackedStringArray("hurtbox", "target")]
 script = ExtResource("4_67vh7")
