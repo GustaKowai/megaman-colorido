@@ -17,6 +17,30 @@
 [ext_resource type="Texture2D" uid="uid://cs2v8auww7lf3" path="res://Sprites/enemies/camel.png" id="16_q5gnj"]
 [ext_resource type="Script" uid="uid://b4ks34rhdjoli" path="res://estados/vida.gd" id="17_fhuhk"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_tr0ax"]
+atlas = ExtResource("16_q5gnj")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyrk5"]
+atlas = ExtResource("16_q5gnj")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y62gu"]
+atlas = ExtResource("16_q5gnj")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xcclm"]
+atlas = ExtResource("16_q5gnj")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nue2p"]
+atlas = ExtResource("16_q5gnj")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1hcjh"]
+atlas = ExtResource("16_q5gnj")
+region = Rect2(320, 0, 64, 64)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_i6qxu"]
 atlas = ExtResource("12_21ed7")
 region = Rect2(0, 0, 64, 64)
@@ -71,6 +95,29 @@ region = Rect2(320, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_e2r5q"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tr0ax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vyrk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y62gu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xcclm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nue2p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1hcjh")
+}],
+"loop": 1,
+"name": &"damage",
+"speed": 20.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_i6qxu")
@@ -203,7 +250,8 @@ one_shot = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2065122107]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_e2r5q")
-animation = &"idle"
+animation = &"damage"
+frame_progress = 0.6504335
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1462752599]
 position = Vector2(-0.5, 3.5)

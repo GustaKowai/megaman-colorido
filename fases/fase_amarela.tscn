@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://c21dblv0un4ed" path="res://enemies/enemy_mummy.tscn" id="13_dgrtt"]
 [ext_resource type="PackedScene" uid="uid://43cwtln4sauj" path="res://enemies/inimigo_escudo.tscn" id="13_umvgv"]
 [ext_resource type="PackedScene" uid="uid://c8tfoclidipp3" path="res://itens/disquete.tscn" id="14_umvgv"]
+[ext_resource type="PackedScene" uid="uid://6swynlrs4y2c" path="res://enemies/anubis.tscn" id="14_wfo5d"]
 [ext_resource type="PackedScene" uid="uid://bilvqwqsyop7v" path="res://itens/fita_cassete.tscn" id="15_wfo5d"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
@@ -319,7 +320,7 @@ position = Vector2(1345.1464, 57.386414)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [node name="Protagonista" parent="." unique_id=2054658706 instance=ExtResource("10_247xl")]
-position = Vector2(95, 392)
+position = Vector2(197, 396)
 
 [node name="Camera2D" type="Camera2D" parent="Protagonista" unique_id=1231470294]
 limit_left = 4
@@ -344,9 +345,6 @@ disquete_color_check = "amarelo"
 [node name="InimigoEscudo2" parent="Inimigos" unique_id=1582226625 instance=ExtResource("13_umvgv")]
 position = Vector2(1568, 139)
 
-[node name="Enemy" parent="Inimigos" unique_id=528853332 instance=ExtResource("13_dgrtt")]
-position = Vector2(623, 553)
-
 [node name="Enemy2" parent="Inimigos" unique_id=1293193390 instance=ExtResource("13_dgrtt")]
 position = Vector2(1389, 401)
 
@@ -361,6 +359,13 @@ position = Vector2(769, 561)
 
 [node name="InimigoEscudo3" parent="Inimigos" unique_id=1910982615 instance=ExtResource("13_umvgv")]
 position = Vector2(613, 337)
+
+[node name="Anubis" parent="Inimigos" unique_id=617923417 instance=ExtResource("14_wfo5d")]
+position = Vector2(75, 541)
+
+[node name="Anubis2" parent="Inimigos" unique_id=802697519 instance=ExtResource("14_wfo5d")]
+position = Vector2(579, 549)
+is_fliped = true
 
 [node name="walls" type="Node2D" parent="." unique_id=769091429]
 
