@@ -11,9 +11,9 @@ var time_sprite:float = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	if PlayerManager.green_power:
-		action.visible = true
-		action2.visible = true
+	#if PlayerManager.green_power:
+		#action.visible = true
+		#action2.visible = true
 	sync_sprites()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -35,3 +35,5 @@ func sync_sprites():
 	right.frame = global_frame
 	left.frame = global_frame
 	#down.frame = global_frame
+	action.frame = global_frame
+	action2.frame = global_frame

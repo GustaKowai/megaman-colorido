@@ -9,9 +9,9 @@
 [ext_resource type="PackedScene" uid="uid://bl6v8q8705nla" path="res://protagonista.tscn" id="7_85421"]
 [ext_resource type="PackedScene" uid="uid://f38qtl5lxfan" path="res://itens/color_power.tscn" id="7_wula7"]
 [ext_resource type="AudioStream" uid="uid://k78gk7b8pwh2" path="res://musics/selecao_de_fase.mp3" id="8_85421"]
-[ext_resource type="PackedScene" uid="uid://d5hg3q8k1ugx" path="res://UI_teste.tscn" id="10_8431k"]
 [ext_resource type="PackedScene" uid="uid://ccaigbwewse0o" path="res://UI/recorde_fase.tscn" id="11_4tjgb"]
 [ext_resource type="PackedScene" uid="uid://bscy2esncpslw" path="res://background_mask.tscn" id="12_vnmuf"]
+[ext_resource type="PackedScene" uid="uid://bkvoge6ft7ppn" path="res://UI_teste2.tscn" id="13_6el2x"]
 
 [sub_resource type="Environment" id="Environment_rv05k"]
 background_mode = 3
@@ -257,10 +257,6 @@ stage_color = "amarelo"
 position = Vector2(936, 0)
 stage_color = "vermelho"
 
-[node name="Node2D" parent="." unique_id=1919831750 instance=ExtResource("10_8431k")]
-modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
-position = Vector2(0, 152)
-
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1192409572]
 color = Color(0.4454878, 0.4454878, 0.4454878, 1)
 
@@ -337,3 +333,6 @@ power_color = "magent"
 [node name="Color_power2" parent="." unique_id=1927631759 instance=ExtResource("7_wula7")]
 position = Vector2(1078, 506)
 power_color = "blue"
+
+[node name="Node2D2" parent="." unique_id=1769889202 instance=ExtResource("13_6el2x")]
+position = Vector2(43, 342)

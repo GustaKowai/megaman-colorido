@@ -1,5 +1,5 @@
 extends Node2D
-@onready var laser: Sprite2D = $Laser
+@onready var laser: AnimatedSprite2D = $Laser
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

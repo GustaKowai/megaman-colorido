@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://6swynlrs4y2c"]
+
+[ext_resource type="Script" uid="uid://cckunixtvck0o" path="res://enemies/inimigo.gd" id="1_b7omb"]
+
+[node name="Anubis" type="CharacterBody2D" unique_id=617923417]
+script = ExtResource("1_b7omb")
+metadata/_custom_type_script = "uid://cckunixtvck0o"

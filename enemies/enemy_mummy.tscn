@@ -20,6 +20,14 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e2r5q"]
 size = Vector2(34, 53)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4tik"]
+atlas = ExtResource("2_jsx7d")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7yhi8"]
+atlas = ExtResource("2_jsx7d")
+region = Rect2(128, 0, 64, 64)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_epr3o"]
 atlas = ExtResource("2_1xrw0")
 region = Rect2(0, 0, 64, 64)
@@ -44,17 +52,9 @@ region = Rect2(256, 0, 64, 64)
 atlas = ExtResource("2_1xrw0")
 region = Rect2(320, 0, 64, 64)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_x4tik"]
-atlas = ExtResource("2_jsx7d")
-region = Rect2(0, 0, 64, 64)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_elwot"]
 atlas = ExtResource("2_jsx7d")
 region = Rect2(64, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7yhi8"]
-atlas = ExtResource("2_jsx7d")
-region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_k4oas"]
 atlas = ExtResource("2_jsx7d")
@@ -62,6 +62,17 @@ region = Rect2(192, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hgjhj"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4tik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7yhi8")
+}],
+"loop": 1,
+"name": &"damage",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_epr3o")
@@ -153,9 +164,8 @@ shape = SubResource("RectangleShape2D_e2r5q")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953509889]
 modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
 sprite_frames = SubResource("SpriteFrames_hgjhj")
-animation = &"fall"
+animation = &"damage"
 autoplay = "idle"
-frame_progress = 0.062383015
 
 [node name="HurtBox" type="Area2D" parent="." unique_id=1407807388 node_paths=PackedStringArray("target") groups=["Enemy"]]
 script = ExtResource("3_sc7a0")
@@ -239,6 +249,7 @@ target_position = Vector2(-1, 53)
 hit_from_inside = true
 
 [node name="RayCastHorizontal" type="RayCast2D" parent="." unique_id=890344689]
+position = Vector2(0, 15)
 target_position = Vector2(24, 0)
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="State_machine/Died" method="_on_animated_sprite_2d_animation_finished"]
