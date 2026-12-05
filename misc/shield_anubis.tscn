@@ -7,20 +7,17 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mbmut"]
 size = Vector2(14, 76)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_g26ck"]
-atlas = ExtResource("3_hx86b")
-region = Rect2(384, 0, 96, 96)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_q6pcp"]
 atlas = ExtResource("3_hx86b")
 region = Rect2(480, 0, 96, 96)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_g26ck"]
+atlas = ExtResource("3_hx86b")
+region = Rect2(384, 0, 96, 96)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_e2r5q"]
 animations = [{
 "frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_g26ck")
-}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q6pcp")
 }, {
@@ -46,7 +43,7 @@ stream = ExtResource("3_q6pcp")
 [node name="shield_sprite" type="AnimatedSprite2D" parent="." unique_id=2045729047]
 sprite_frames = SubResource("SpriteFrames_e2r5q")
 animation = &"hit"
-frame = 2
+frame = 1
 frame_progress = 1.0
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

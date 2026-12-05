@@ -8,9 +8,10 @@
 [ext_resource type="AudioStream" uid="uid://bk56wxpogdai1" path="res://sfx/enemy hit.wav" id="5_dvru4"]
 [ext_resource type="Script" uid="uid://8jxdtwajk3d6" path="res://estados/died.gd" id="6_ow1po"]
 [ext_resource type="AudioStream" uid="uid://sdkmoj7c4vn6" path="res://sfx/enemy death.wav" id="7_5e1d2"]
-[ext_resource type="Script" uid="uid://cp4gbasyd3ja1" path="res://estados/enemies/enemy_shoot.gd" id="8_hn7ft"]
 [ext_resource type="PackedScene" uid="uid://bfu800jtnysoh" path="res://misc/enemy_bullet.tscn" id="9_o7a04"]
 [ext_resource type="AudioStream" uid="uid://dtg0gq7a2tmih" path="res://sfx/enemy shot.wav" id="10_2edxv"]
+[ext_resource type="Script" uid="uid://dxir77mqaxbtq" path="res://enemies/shoot_anubis.gd" id="10_ow1po"]
+[ext_resource type="PackedScene" uid="uid://i88evwuqjsn" path="res://shoot_explosion.tscn" id="11_hn7ft"]
 [ext_resource type="Script" uid="uid://bxw5eeev0y5ck" path="res://enemies/shield_anubis_state.gd" id="11_igjkx"]
 [ext_resource type="Script" uid="uid://b7o1npkp7x42c" path="res://enemies/idle_enemy.gd" id="12_0jwk0"]
 [ext_resource type="Texture2D" uid="uid://b2dav57b13rpi" path="res://Sprites/enemies/anubis_.png" id="12_lke2r"]
@@ -162,7 +163,8 @@ metadata/_custom_type_script = "uid://8jxdtwajk3d6"
 stream = ExtResource("7_5e1d2")
 
 [node name="Shoot" type="Node" parent="State_machine" unique_id=1071503199 node_paths=PackedStringArray("target")]
-script = ExtResource("8_hn7ft")
+script = ExtResource("10_ow1po")
+bullet_explosion = ExtResource("11_hn7ft")
 bullet = ExtResource("9_o7a04")
 target = NodePath("../..")
 
