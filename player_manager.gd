@@ -16,9 +16,9 @@ signal update_avaiable_color(color:String)
 @warning_ignore("unused_signal")
 signal recovery_heal()
 var green_power:bool = true
-var magent_power:bool = false
-var blue_power:bool = false
-var yellow_power:bool = false
+var magent_power:bool = true
+var blue_power:bool = true
+var yellow_power:bool = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

@@ -130,10 +130,8 @@ metadata/_custom_type_script = "uid://cckunixtvck0o"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1311531814]
 sprite_frames = SubResource("SpriteFrames_hgjhj")
-animation = &"die"
+animation = &"shield"
 autoplay = "shield"
-frame = 5
-frame_progress = 1.0
 
 [node name="State_machine" type="Node" parent="." unique_id=102567527 node_paths=PackedStringArray("initial_state")]
 script = ExtResource("2_igjkx")

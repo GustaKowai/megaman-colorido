@@ -523,7 +523,7 @@ texture = ExtResource("14_mky8j")
 flip_h = true
 
 [node name="Protagonista" parent="." unique_id=2054658706 instance=ExtResource("9_5h3jh")]
-position = Vector2(95, 392)
+position = Vector2(7061, 555)
 
 [node name="Exits" type="Node2D" parent="." unique_id=138475286]
 
@@ -598,11 +598,11 @@ position = Vector2(7144, 432)
 metadata/_scene_painted = true
 
 [node name="InimigoPedra7" parent="Inimigos" unique_id=1000151001 instance=ExtResource("15_h56hp")]
-position = Vector2(7216, 432)
+position = Vector2(7217, 432)
 metadata/_scene_painted = true
 
 [node name="InimigoPedra8" parent="Inimigos" unique_id=1082387898 instance=ExtResource("15_h56hp")]
-position = Vector2(7288, 432)
+position = Vector2(7290, 432)
 metadata/_scene_painted = true
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=2055807638]

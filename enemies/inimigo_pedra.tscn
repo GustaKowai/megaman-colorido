@@ -45,7 +45,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
-size = Vector2(32.5, 58.5)
+size = Vector2(32.5, 4)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e2r5q"]
 size = Vector2(30, 4)
@@ -54,7 +54,7 @@ size = Vector2(30, 4)
 size = Vector2(31.5, 3.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gpdgb"]
-size = Vector2(32.625, 4.75)
+size = Vector2(32.625, 61.875)
 
 [node name="InimigoPedra" type="CharacterBody2D" unique_id=164572135 groups=["Enemy"]]
 z_index = -1
@@ -121,7 +121,7 @@ animation = &"rise"
 position = Vector2(8.667, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1462752599]
-position = Vector2(-0.25, 8.75)
+position = Vector2(-0.25, 36)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [node name="DamageArea" type="Area2D" parent="." unique_id=2082898256]
@@ -148,7 +148,7 @@ rect = Rect2(-10, -65.5, 32.5, 75.5)
 script = ExtResource("12_7mxqq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1932799580]
-position = Vector2(-0.3125, -30)
+position = Vector2(-0.3125, -1.4375)
 shape = SubResource("RectangleShape2D_gpdgb")
 
 [connection signal="timeout" from="State_machine/Idletorise/Timer" to="State_machine/Idletorise" method="_on_timer_timeout"]
