@@ -42,13 +42,13 @@ func _setup_level(level_root:Node):
 	var player:Player = level_root.get_node_or_null("Protagonista")
 	#print_debug(player)
 	if player:
-		print_debug("jogador encontrado")
+		#print_debug("jogador encontrado")
 		player.game_over.connect(restart_game_over)
 
 func _on_exit_exit_level(body,level_number):
 	if body.is_in_group("Player"):
-		print_debug(body)
-		print_debug(level_number)
+		#print_debug(body)
+		#print_debug(level_number)
 		call_deferred("_load_level",level_number)
 
 func restart_game_over():

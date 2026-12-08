@@ -235,10 +235,11 @@ environment = SubResource("Environment_rv05k")
 
 [node name="Backgrounds" type="Node2D" parent="." unique_id=945397176]
 z_index = -1
-position = Vector2(-11, 0)
+position = Vector2(291, 339)
+scale = Vector2(0.3, 0.3)
 
 [node name="backgroundMask" parent="Backgrounds" unique_id=276954183 instance=ExtResource("12_vnmuf")]
-position = Vector2(8, 0)
+position = Vector2(-496.6667, -23.333332)
 stage_color = "verde"
 
 [node name="backgroundMask2" parent="Backgrounds" unique_id=1578256608 instance=ExtResource("12_vnmuf")]
@@ -246,15 +247,15 @@ position = Vector2(240, 0)
 stage_color = "magenta"
 
 [node name="backgroundMask3" parent="Backgrounds" unique_id=1917949114 instance=ExtResource("12_vnmuf")]
-position = Vector2(472, 0)
+position = Vector2(989.99994, -13.333333)
 stage_color = "azul"
 
 [node name="backgroundMask4" parent="Backgrounds" unique_id=1763800691 instance=ExtResource("12_vnmuf")]
-position = Vector2(704, 0)
+position = Vector2(1663.3333, -16.666666)
 stage_color = "amarelo"
 
 [node name="backgroundMask5" parent="Backgrounds" unique_id=999748344 instance=ExtResource("12_vnmuf")]
-position = Vector2(936, 0)
+position = Vector2(2303.333, -50)
 stage_color = "vermelho"
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1192409572]
@@ -335,4 +336,4 @@ position = Vector2(1078, 506)
 power_color = "blue"
 
 [node name="Node2D2" parent="." unique_id=1769889202 instance=ExtResource("13_6el2x")]
-position = Vector2(43, 342)
+position = Vector2(31, 146)

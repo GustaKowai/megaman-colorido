@@ -22,11 +22,11 @@ func _process(delta: float) -> void:
 	if time_sprite > timer_sprite:
 		if global_frame == 0:
 			global_frame = 1
-			print_debug("frame 1", global_frame)
+			#print_debug("frame 1", global_frame)
 			time_sprite = 0
 		else:
 			global_frame = 0
-			print_debug("frame 0")
+			#print_debug("frame 0")
 			time_sprite = 0
 	sync_sprites()
 	

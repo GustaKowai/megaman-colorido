@@ -70,7 +70,7 @@ func check_color():
 	if Input.is_action_just_pressed("cor-1") and green.process_mode != Node.PROCESS_MODE_INHERIT and green_power:
 		color_change.play()
 		animationeffect.play("transform_green")
-		print_debug("verde")
+		#print_debug("verde")
 		point_light_2d.color = Color.GREEN
 		sprite.texture = sprite_green
 		explosion.texture = sprite_green_explosion
@@ -83,7 +83,7 @@ func check_color():
 	if Input.is_action_just_pressed("cor-2") and magent.process_mode != Node.PROCESS_MODE_INHERIT and magent_power:
 		color_change.play()
 		animationeffect.play("transform_magent")
-		print_debug("magenta")
+		#print_debug("magenta")
 		point_light_2d.color = Color.MAGENTA
 		sprite.texture = sprite_magent
 		explosion.texture = sprite_magent_explosion
@@ -96,7 +96,7 @@ func check_color():
 	if Input.is_action_just_pressed("cor-3") and blue.process_mode != Node.PROCESS_MODE_INHERIT and blue_power:
 		color_change.play()
 		animationeffect.play("transform_blue")
-		print_debug("azul")
+		#print_debug("azul")
 		point_light_2d.color = Color.POWDER_BLUE
 		sprite.texture = sprite_blue
 		explosion.texture = sprite_blue_explosion
@@ -110,7 +110,7 @@ func check_color():
 		PlayerManager.change_UI_color.emit("yellow")
 		color_change.play()
 		animationeffect.play("transform_yellow")
-		print_debug("amarelo")
+		#print_debug("amarelo")
 		point_light_2d.color = Color.YELLOW
 		sprite.texture = sprite_yellow
 		explosion.texture = sprite_yellow_explosion

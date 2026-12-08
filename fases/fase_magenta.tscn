@@ -37,6 +37,7 @@
 [ext_resource type="PackedScene" uid="uid://bilvqwqsyop7v" path="res://itens/fita_cassete.tscn" id="31_ffcsb"]
 [ext_resource type="PackedScene" uid="uid://c8tfoclidipp3" path="res://itens/disquete.tscn" id="32_d8oaf"]
 [ext_resource type="PackedScene" uid="uid://8g8j3065x1nc" path="res://itens/heal_charge.tscn" id="36_gq8sl"]
+[ext_resource type="Script" uid="uid://w64jmxc55cc8" path="res://fases/timer_fase.gd" id="38_14l48"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
 background_mode = 3
@@ -1098,6 +1099,10 @@ collision_mask = 4
 stream = ExtResource("26_dt6v0")
 volume_db = 7.596
 bus = &"Music"
+
+[node name="timer_fase" type="Node" parent="." unique_id=1068783497]
+script = ExtResource("38_14l48")
+color_fase = "magenta"
 
 [connection signal="area_entered" from="branco/Node2D/DamageBox" to="branco/Node2D/DamageBox" method="_on_area_entered"]
 [connection signal="pressed" from="wall/Button" to="wall/Laser3" method="_on_button_pressed"]

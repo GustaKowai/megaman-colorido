@@ -20,6 +20,10 @@
 [ext_resource type="Script" uid="uid://c8lgnqwadv5ie" path="res://estados/damage_area.gd" id="17_ffc5m"]
 [ext_resource type="Script" uid="uid://b4ks34rhdjoli" path="res://estados/vida.gd" id="18_ifoot"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_flp7p"]
+atlas = ExtResource("13_4hf6a")
+region = Rect2(88, 0, 44, 44)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_m61lf"]
 atlas = ExtResource("15_4hf6a")
 region = Rect2(0, 0, 64, 64)
@@ -94,6 +98,14 @@ region = Rect2(44, 0, 44, 44)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_e2r5q"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_flp7p")
+}],
+"loop": 1,
+"name": &"damage",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_m61lf")
@@ -263,7 +275,7 @@ modulate = Color(1.8247963, 1.8247963, 1.8247963, 1)
 texture_filter = 1
 rotation = -0.7853982
 sprite_frames = SubResource("SpriteFrames_e2r5q")
-animation = &"die"
+animation = &"damage"
 autoplay = "idle"
 
 [node name="mira" type="Marker2D" parent="AnimatedSprite2D" unique_id=415573693]

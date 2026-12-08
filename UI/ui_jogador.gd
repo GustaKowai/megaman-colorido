@@ -29,7 +29,8 @@ extends CanvasLayer
 @onready var yellow_orb: Sprite2D = $Gear/YellowOrb
 
 @export var outlines:Array[Texture2D]
-
+@export var vidas_coloridas:Array[Texture2D]
+@export var vidas_coloridas_under:Array[Texture2D]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	blue_orb.visible = PlayerManager.blue_power
@@ -102,22 +103,30 @@ func change_ui(color:String):
 			magenta_off.visible = false
 			magenta_on.visible = true
 			outline.texture = outlines[1]
+			life_bar.texture_progress = vidas_coloridas[1]
+			life_bar.texture_under = vidas_coloridas_under[1]
 			pass
 		"green":
 			green_off.visible = false
 			green_on.visible = true
 			outline.texture = outlines[0]
 			green_container.visible = true
+			life_bar.texture_progress = vidas_coloridas[0]
+			life_bar.texture_under = vidas_coloridas_under[0]
 		"yellow":
 			yellow_off.visible = false
 			yellow_on.visible = true
 			outline.texture = outlines[3]
-			yellow_containar.visible = true
+			#yellow_containar.visible = true
+			life_bar.texture_progress = vidas_coloridas[3]
+			life_bar.texture_under = vidas_coloridas_under[3]
 		"blue":
 			blue_off.visible = false
 			blue_on.visible = true
 			outline.texture = outlines[2]
 			blue_container.visible = true
+			life_bar.texture_progress = vidas_coloridas[2]
+			life_bar.texture_under = vidas_coloridas_under[2]
 		_:
 			pass
 

@@ -7,7 +7,7 @@ func _ready() -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	print_debug(body)
+	#print_debug(body)
 	if body.is_in_group("Player"):
 		PlayerManager.update_avaiable_color.emit(power_color)
 		queue_free()

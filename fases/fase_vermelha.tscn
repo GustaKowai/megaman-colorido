@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://dugw1y4ff3lv7" path="res://Sprites/cenarios/arbusto.png" id="12_darip"]
 [ext_resource type="Texture2D" uid="uid://bogso32gmg46c" path="res://Sprites/cenarios/colgumelo2.png" id="13_iuih4"]
 [ext_resource type="Texture2D" uid="uid://0t766v0wrxa6" path="res://Sprites/cenarios/poste.png" id="14_5p0x0"]
+[ext_resource type="Script" uid="uid://w64jmxc55cc8" path="res://fases/timer_fase.gd" id="15_swu0f"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
 background_mode = 3
@@ -342,5 +343,9 @@ rotation = -2.4065313
 texture = ExtResource("14_5p0x0")
 
 [node name="Inimigos" type="Node2D" parent="." unique_id=1673940055]
+
+[node name="timer_fase" type="Node" parent="." unique_id=1426063514]
+script = ExtResource("15_swu0f")
+color_fase = "vermelho"
 
 [connection signal="area_entered" from="branco/Node2D/DamageBox" to="branco/Node2D/DamageBox" method="_on_area_entered"]

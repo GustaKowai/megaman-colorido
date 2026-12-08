@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://cslvaxpog4jf6" path="res://Sprites/overheat_propaganda.png" id="20_0u8lj"]
 [ext_resource type="AudioStream" uid="uid://ceibdm7a34p3p" path="res://musics/DaftBlue_002-001.wav" id="25_lg3f4"]
 [ext_resource type="PackedScene" uid="uid://c8tfoclidipp3" path="res://itens/disquete.tscn" id="25_som50"]
+[ext_resource type="Script" uid="uid://w64jmxc55cc8" path="res://fases/timer_fase.gd" id="26_lg3f4"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
 background_mode = 3
@@ -1752,5 +1753,9 @@ metadata/_scene_painted = true
 stream = ExtResource("25_lg3f4")
 volume_db = 8.0
 bus = &"Music"
+
+[node name="timer_fase" type="Node" parent="." unique_id=1755415226]
+script = ExtResource("26_lg3f4")
+color_fase = "azul"
 
 [connection signal="area_entered" from="branco/Node2D/DamageBox" to="branco/Node2D/DamageBox" method="_on_area_entered"]
