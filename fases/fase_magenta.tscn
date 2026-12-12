@@ -406,7 +406,7 @@ point_count = 2
 
 [sub_resource type="Curve2D" id="Curve2D_d8oaf"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, -154)
+"points": PackedVector2Array(0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, -154)
 }
 point_count = 2
 
@@ -897,7 +897,7 @@ inclinacao_tiro = 45.0
 is_fliped = true
 
 [node name="InimigoAtira" parent="Inimigos" unique_id=1281472487 instance=ExtResource("29_bt0fn")]
-position = Vector2(4672, 320)
+position = Vector2(4687, 322)
 is_fliped = true
 
 [node name="InimigoAtira2" parent="Inimigos" unique_id=675304883 instance=ExtResource("29_bt0fn")]

@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://c1bsacsd1xmne"]
 
 [ext_resource type="Script" uid="uid://bew6m5potsif5" path="res://UI/notification.gd" id="1_5pdn4"]
+[ext_resource type="Texture2D" uid="uid://dbhsjamx8ipm6" path="res://Sprites/UI/UI/NewUI/NewUI/gray_pop_up.png" id="2_5pdn4"]
 [ext_resource type="Texture2D" uid="uid://dxgrx260w873d" path="res://Sprites/itens/cassete_tape.png" id="2_eodd8"]
+[ext_resource type="Texture2D" uid="uid://b570qu1tawyvn" path="res://Sprites/UI/UI/NewUI/NewUI/green_pop_up.png" id="3_cxagm"]
 [ext_resource type="Texture2D" uid="uid://cnmfji677x3po" path="res://Sprites/itens/disquete.png" id="3_eodd8"]
+[ext_resource type="Texture2D" uid="uid://b7ktgvmcjbf8c" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_pop_up.png" id="4_1vu40"]
+[ext_resource type="Texture2D" uid="uid://bibo5vixmwo5n" path="res://Sprites/UI/UI/NewUI/NewUI/blue_pop__up.png" id="5_4star"]
+[ext_resource type="Texture2D" uid="uid://cr6bksflng33j" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_pop_up.png" id="6_rbx54"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_e2r5q"]
 atlas = ExtResource("2_eodd8")
@@ -17,14 +22,14 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("ColorRect:position")
+tracks/0/path = NodePath("box:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-116, 225)]
+"values": [Vector2(-220, 225)]
 }
 
 [sub_resource type="Animation" id="Animation_3sdsw"]
@@ -33,14 +38,14 @@ length = 5.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("ColorRect:position")
+tracks/0/path = NodePath("box:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 1.9333333, 3, 5),
 "transitions": PackedFloat32Array(0.15932012, 1, 0.153893, 1),
 "update": 0,
-"values": [Vector2(-116, 225), Vector2(0, 225), Vector2(0, 225), Vector2(-116, 225)]
+"values": [Vector2(-220, 225), Vector2(0, 225), Vector2(0, 225), Vector2(-220, 225)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_kh105"]
@@ -51,15 +56,17 @@ _data = {
 
 [node name="Overlay" type="CanvasLayer" unique_id=877182645]
 script = ExtResource("1_5pdn4")
+box_color = Array[Texture2D]([ExtResource("2_5pdn4"), ExtResource("3_cxagm"), ExtResource("4_1vu40"), ExtResource("5_4star"), ExtResource("6_rbx54")])
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=629514553]
-offset_left = -116.0
+[node name="box" type="TextureRect" parent="." unique_id=1567658990]
+offset_left = -220.0
 offset_top = 225.0
-offset_right = 1.0
-offset_bottom = 289.0
-color = Color(0.27509058, 0.27509058, 0.27509055, 1)
+offset_right = -3.0
+offset_bottom = 305.0
+size_flags_vertical = 8
+texture = ExtResource("2_5pdn4")
 
-[node name="Label_notification" type="Label" parent="ColorRect" unique_id=1564885461]
+[node name="Label_notification" type="Label" parent="box" unique_id=1564885461]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 6
@@ -67,36 +74,46 @@ anchor_left = 1.0
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -40.0
+offset_left = -25.0
 offset_top = -11.5
 offset_bottom = 11.5
 grow_horizontal = 0
 grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-50, 0)
 text = "1/3"
 
-[node name="Fita" type="TextureRect" parent="ColorRect" unique_id=1079030283]
+[node name="Fita" type="TextureRect" parent="box" unique_id=1079030283]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
-anchors_preset = 4
+anchors_preset = 8
+anchor_left = 0.5
 anchor_top = 0.5
+anchor_right = 0.5
 anchor_bottom = 0.5
+offset_left = -20.0
 offset_top = -20.0
-offset_right = 40.0
+offset_right = 20.0
 offset_bottom = 20.0
+grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("AtlasTexture_e2r5q")
 
-[node name="Disquete" type="TextureRect" parent="ColorRect" unique_id=2097341063]
+[node name="Disquete" type="TextureRect" parent="box" unique_id=2097341063]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
-anchors_preset = 4
+anchors_preset = 8
+anchor_left = 0.5
 anchor_top = 0.5
+anchor_right = 0.5
 anchor_bottom = 0.5
-offset_top = -20.0
-offset_right = 40.0
-offset_bottom = 20.0
+offset_left = -15.0
+offset_top = -16.0
+offset_right = 15.0
+offset_bottom = 16.0
+grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("AtlasTexture_hgjhj")
 

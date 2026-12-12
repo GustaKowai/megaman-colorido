@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://cv12hcvf8mjx2" path="res://Sprites/tileset/tileset_luzes-sheet.png" id="1_3t8xp"]
 [ext_resource type="Script" uid="uid://c8lgnqwadv5ie" path="res://estados/damage_area.gd" id="2_353nj"]
+[ext_resource type="Texture2D" uid="uid://j6cu25y6uci5" path="res://Sprites/raios_teste baixo.png" id="2_vhn73"]
+[ext_resource type="Texture2D" uid="uid://58nhdn38gccx" path="res://Sprites/raios_teste alto.png" id="3_vhn73"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vhn73"]
 atlas = ExtResource("1_3t8xp")
@@ -82,6 +84,54 @@ region = Rect2(672, 112, 32, 16)
 [sub_resource type="AtlasTexture" id="AtlasTexture_16tuo"]
 atlas = ExtResource("1_3t8xp")
 region = Rect2(896, 112, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1xlce"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(0, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_apskl"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(32, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p6a2c"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(64, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmks0"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(96, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ox431"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(128, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3k7a"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(160, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ed7mt"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(192, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ccw10"]
+atlas = ExtResource("2_vhn73")
+region = Rect2(224, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2iyf0"]
+atlas = ExtResource("3_vhn73")
+region = Rect2(0, 0, 32, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yibs3"]
+atlas = ExtResource("3_vhn73")
+region = Rect2(32, 0, 32, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ky2h"]
+atlas = ExtResource("3_vhn73")
+region = Rect2(64, 0, 32, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnvrq"]
+atlas = ExtResource("3_vhn73")
+region = Rect2(96, 0, 32, 8)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_e2r5q"]
 animations = [{
@@ -164,16 +214,62 @@ animations = [{
 "loop": 1,
 "name": &"new_animation_2",
 "speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1xlce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apskl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p6a2c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmks0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ox431")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3k7a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ed7mt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ccw10")
+}],
+"loop": 1,
+"name": &"new_animation_3",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2iyf0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yibs3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ky2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lnvrq")
+}],
+"loop": 1,
+"name": &"new_animation_4",
+"speed": 8.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
-size = Vector2(20, 16)
+size = Vector2(29, 8)
 
 [node name="laser_damage" type="AnimatedSprite2D" unique_id=208618599]
 sprite_frames = SubResource("SpriteFrames_e2r5q")
-animation = &"new_animation_2"
-autoplay = "new_animation_2"
-frame_progress = 0.77022827
+animation = &"new_animation_3"
+autoplay = "new_animation_3"
+frame_progress = 0.027797706
 
 [node name="DamageBox" type="Area2D" parent="." unique_id=1475572328]
 script = ExtResource("2_353nj")
@@ -182,7 +278,6 @@ damage = 1
 metadata/_custom_type_script = "uid://c8lgnqwadv5ie"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DamageBox" unique_id=739442344]
-position = Vector2(5, 4)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [connection signal="area_entered" from="DamageBox" to="DamageBox" method="_on_area_entered"]
