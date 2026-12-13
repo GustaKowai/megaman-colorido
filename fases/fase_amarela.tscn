@@ -469,8 +469,8 @@ position = Vector2(576, 368)
 animation = &"up"
 autoplay = "up"
 
-[node name="laser_damage" parent="lasers/laser_damage" unique_id=99171112 instance=ExtResource("17_wfo5d")]
-position = Vector2(32, 0)
+[node name="laser_damage2" parent="lasers" unique_id=99171112 instance=ExtResource("17_wfo5d")]
+position = Vector2(608, 368)
 animation = &"up"
 autoplay = "up"
 metadata/_scene_painted = true
