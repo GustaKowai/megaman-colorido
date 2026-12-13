@@ -14,8 +14,9 @@ extends Node2D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	change_cenario(geral)
-	check_visibilities()
+	check_visibilities(stage_color)
 	check_recordes()
+	PlayerManager.update_avaiable_color.connect(check_visibilities)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func change_color(target):
@@ -36,7 +37,7 @@ func change_color(target):
 			target.modulate = Color(Color(1.825, 0.0, 0.0, 1.0))
 			#cenario_fase.texture = cenario_vermelho
 
-func check_visibilities():
+func check_visibilities(_color):
 	match stage_color:
 		"verde":
 			if PlayerManager.green_power:

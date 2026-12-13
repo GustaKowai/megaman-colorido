@@ -529,8 +529,9 @@ position = Vector2(99, 550)
 [node name="Exits" type="Node2D" parent="." unique_id=138475286]
 
 [node name="Exit2" parent="Exits" unique_id=1996210108 instance=ExtResource("10_mg51k")]
-position = Vector2(7813, 564)
+position = Vector2(7824, 560)
 rotation = -1.5707964
+scale = Vector2(2, 2)
 disquete_color_check = "verde"
 
 [node name="Inimigos" type="Node2D" parent="." unique_id=1673940055]

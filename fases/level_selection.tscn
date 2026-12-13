@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://eddrhnv6hwjl"]
 
+[ext_resource type="Texture2D" uid="uid://cbam6ptd0nt3u" path="res://Sprites/cenarios/background_selection.png" id="1_6el2x"]
 [ext_resource type="Texture2D" uid="uid://brlukan5crfad" path="res://Sprites/tileset/tileset_complet_2.png" id="1_au0oc"]
 [ext_resource type="PackedScene" uid="uid://ygtxmot352ec" path="res://UI/ui_jogador.tscn" id="1_mqws8"]
 [ext_resource type="Texture2D" uid="uid://bp1rv6n6j82yg" path="res://Sprites/tileset/tileset_luzes.png" id="2_fg0ae"]
@@ -227,6 +228,15 @@ sources/3 = SubResource("TileSetAtlasSource_4cbj7")
 
 [node name="LevelRoot" type="Node2D" unique_id=723980373 groups=["Fase"]]
 
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1301982890]
+z_index = -6
+repeat_size = Vector2(1152, 648)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=454970098]
+position = Vector2(590, 306)
+texture = ExtResource("1_6el2x")
+
 [node name="UI_jogador" parent="." unique_id=840519676 node_paths=PackedStringArray("player") instance=ExtResource("1_mqws8")]
 player = NodePath("../Protagonista")
 
@@ -238,23 +248,23 @@ z_index = -1
 position = Vector2(291, 339)
 
 [node name="backgroundMask" parent="Backgrounds" unique_id=276954183 instance=ExtResource("12_vnmuf")]
-position = Vector2(130, -4)
+position = Vector2(109, 5)
 stage_color = "verde"
 
 [node name="backgroundMask2" parent="Backgrounds" unique_id=1578256608 instance=ExtResource("12_vnmuf")]
-position = Vector2(833, -5)
+position = Vector2(813, 5)
 stage_color = "magenta"
 
 [node name="backgroundMask3" parent="Backgrounds" unique_id=1917949114 instance=ExtResource("12_vnmuf")]
-position = Vector2(1537, -4)
+position = Vector2(1517, 5)
 stage_color = "azul"
 
 [node name="backgroundMask4" parent="Backgrounds" unique_id=1763800691 instance=ExtResource("12_vnmuf")]
-position = Vector2(2240, -5)
+position = Vector2(2221, 5)
 stage_color = "amarelo"
 
 [node name="backgroundMask5" parent="Backgrounds" unique_id=999748344 instance=ExtResource("12_vnmuf")]
-position = Vector2(2944, -2)
+position = Vector2(2925, 5)
 stage_color = "vermelho"
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1192409572]
@@ -304,37 +314,39 @@ stream = ExtResource("8_85421")
 bus = &"Music"
 
 [node name="Recorde_fase" parent="." unique_id=554755553 instance=ExtResource("11_4tjgb")]
-position = Vector2(608, 424)
+position = Vector2(608, 376)
 line_color = "verde"
 
 [node name="Recorde_fase2" parent="." unique_id=1792652799 instance=ExtResource("11_4tjgb")]
-position = Vector2(1312, 424)
+position = Vector2(1312, 376)
 line_color = "magenta"
 
 [node name="Recorde_fase3" parent="." unique_id=1639260349 instance=ExtResource("11_4tjgb")]
-position = Vector2(2016, 424)
+position = Vector2(2016, 376)
 line_color = "azul"
 
 [node name="Recorde_fase4" parent="." unique_id=1079356559 instance=ExtResource("11_4tjgb")]
-position = Vector2(2720, 424)
+position = Vector2(2720, 376)
 line_color = "amarelo"
 
 [node name="Recorde_fase5" parent="." unique_id=1882333418 instance=ExtResource("11_4tjgb")]
-position = Vector2(3424, 424)
+position = Vector2(3424, 376)
 line_color = "vermelho"
 
 [node name="Node2D2" parent="." unique_id=1769889202 instance=ExtResource("13_6el2x")]
 position = Vector2(31, 146)
 
-[node name="coletaveis" type="Node2D" parent="." unique_id=898526607]
-
-[node name="Color_power" parent="coletaveis" unique_id=1565800654 instance=ExtResource("7_wula7")]
-
-[node name="Color_power2" parent="coletaveis" unique_id=140092637 instance=ExtResource("7_wula7")]
+[node name="Color_power" parent="." unique_id=1565800654 instance=ExtResource("7_wula7")]
+position = Vector2(1539, 516)
 power_color = "magent"
 
-[node name="Color_power3" parent="coletaveis" unique_id=1653780777 instance=ExtResource("7_wula7")]
+[node name="Color_power2" parent="." unique_id=1565059723 instance=ExtResource("7_wula7")]
+position = Vector2(2240, 508)
 power_color = "blue"
 
-[node name="Color_power4" parent="coletaveis" unique_id=1480046750 instance=ExtResource("7_wula7")]
+[node name="Color_power3" parent="." unique_id=2097095504 instance=ExtResource("7_wula7")]
+position = Vector2(2947, 503)
 power_color = "yellow"
+
+[node name="Color_power4" parent="." unique_id=908583324 instance=ExtResource("7_wula7")]
+position = Vector2(818, 501)

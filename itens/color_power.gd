@@ -6,7 +6,7 @@ extends Area2D
 func _ready() -> void:
 		sprite_2d.play(power_color)
 		check_if_already_have()
-		print_debug(global_position)
+		#print_debug(global_position,position)
 
 
 func _on_body_entered(body: Node2D) -> void:
@@ -20,11 +20,11 @@ func check_if_already_have():
 		"green":
 			if PlayerManager.green_power:
 				queue_free()
-				print_debug("verde ja tem")
+				#print_debug("verde ja tem")
 		"magent":
 			if PlayerManager.magent_power:
 				queue_free()
-				print_debug("magenta ja tem")
+				#print_debug("magenta ja tem")
 		"blue":
 			if PlayerManager.blue_power: queue_free()
 		"yellow":

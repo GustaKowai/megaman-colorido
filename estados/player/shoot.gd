@@ -46,7 +46,7 @@ func end_shoot():
 
 func shoot():
 	shoot_sound.play()
-	print_debug("atirei!")
+	#print_debug("atirei!")
 	var b = bullet.instantiate()
 	if player.sprite.flip_h:
 		mira.position.x = -30

@@ -1,5 +1,5 @@
 extends Node
-var tempo_fase:float
+#var tempo_fase:float
 @export_enum("verde","magenta","azul","amarelo","vermelho") var color_fase:String
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

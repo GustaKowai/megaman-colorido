@@ -30,14 +30,14 @@ func Physics_update(_delta: float):
 
 func on_hurt_box_damaged(_life) -> void:
 	if get_parent().can_process():
-		print_debug("tomou dano")
+		#print_debug("tomou dano")
 		if _life >0:
 			Transitioned.emit(self,"damage")
 	
 func on_hurt_box_died() -> void:
 	#get_parent().print_tree_pretty()
 	if get_parent().can_process():
-		print_debug("morreu")
+		#print_debug("morreu")
 		#print_debug(get_parent())
 		Transitioned.emit(self,"died")
 

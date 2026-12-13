@@ -24,11 +24,12 @@ func _process(_delta: float) -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if not power_to_check:
-		return
-	if disquete_color_check:
-		GameManager.Update_recordes(disquete_color_check)
-	exit_level.emit(body,level_number)
+	if body.is_in_group("Player"):
+		if not power_to_check:
+			return
+		if disquete_color_check:
+			GameManager.Update_recordes(disquete_color_check)
+		exit_level.emit(body,level_number)
 
 func check_if_open():
 	match disquete_color_check:
