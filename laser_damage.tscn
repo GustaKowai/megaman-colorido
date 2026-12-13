@@ -1,9 +1,15 @@
 [gd_scene format=3 uid="uid://d4gex2fpopvq3"]
 
 [ext_resource type="Texture2D" uid="uid://cv12hcvf8mjx2" path="res://Sprites/tileset/tileset_luzes-sheet.png" id="1_3t8xp"]
+[ext_resource type="Texture2D" uid="uid://iym5v1bg4pw1" path="res://Sprites/tileset/spikes_upside_down.png" id="1_vxxbb"]
 [ext_resource type="Script" uid="uid://c8lgnqwadv5ie" path="res://estados/damage_area.gd" id="2_353nj"]
 [ext_resource type="Texture2D" uid="uid://j6cu25y6uci5" path="res://Sprites/raios_teste baixo.png" id="2_vhn73"]
 [ext_resource type="Texture2D" uid="uid://58nhdn38gccx" path="res://Sprites/raios_teste alto.png" id="3_vhn73"]
+[ext_resource type="Texture2D" uid="uid://dwk4wqhtrr7ge" path="res://Sprites/tileset/spikes.png" id="5_infu5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtdqt"]
+atlas = ExtResource("1_vxxbb")
+region = Rect2(0, 0, 32, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vhn73"]
 atlas = ExtResource("1_3t8xp")
@@ -133,8 +139,20 @@ region = Rect2(64, 0, 32, 8)
 atlas = ExtResource("3_vhn73")
 region = Rect2(96, 0, 32, 8)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_njxcr"]
+atlas = ExtResource("5_infu5")
+region = Rect2(0, 0, 32, 16)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_e2r5q"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gtdqt")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vhn73")
@@ -260,16 +278,25 @@ animations = [{
 "loop": 1,
 "name": &"new_animation_4",
 "speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_njxcr")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
-size = Vector2(29, 8)
+size = Vector2(29, 16)
 
 [node name="laser_damage" type="AnimatedSprite2D" unique_id=208618599]
+position = Vector2(0, -8)
 sprite_frames = SubResource("SpriteFrames_e2r5q")
-animation = &"new_animation_3"
-autoplay = "new_animation_3"
-frame_progress = 0.027797706
+animation = &"down"
+autoplay = "down"
+offset = Vector2(0, 8)
 
 [node name="DamageBox" type="Area2D" parent="." unique_id=1475572328]
 script = ExtResource("2_353nj")
@@ -278,6 +305,7 @@ damage = 1
 metadata/_custom_type_script = "uid://c8lgnqwadv5ie"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DamageBox" unique_id=739442344]
+position = Vector2(0, 8)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [connection signal="area_entered" from="DamageBox" to="DamageBox" method="_on_area_entered"]

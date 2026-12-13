@@ -37,6 +37,7 @@ shader_parameter/vignette_intensity = 0.4
 shader_parameter/vignette_opacity = 0.0
 
 [node name="backgroundMask" type="Node2D" unique_id=276954183]
+z_index = -2
 script = ExtResource("1_2wb6v")
 cenario_verde = ExtResource("4_honhd")
 cenario_magenta = ExtResource("3_f4lr8")
@@ -70,6 +71,7 @@ texture = ExtResource("3_2wb6v")
 scroll_offset = Vector2(3.3333333, -66.666664)
 repeat_size = Vector2(1200, 0)
 autoscroll = Vector2(-20, 0)
+repeat_times = 5
 
 [node name="cenario_fase" type="Sprite2D" parent="geral/Parallax2D3" unique_id=1808425297]
 visible = false
@@ -79,5 +81,5 @@ texture = ExtResource("4_honhd")
 material = SubResource("ShaderMaterial_hgjhj")
 texture = ExtResource("7_aiv0e")
 
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1047641270]
+[node name="borda" type="Sprite2D" parent="." unique_id=1047641270]
 texture = ExtResource("11_vgj1x")

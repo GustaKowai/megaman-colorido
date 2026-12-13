@@ -1,20 +1,87 @@
 [gd_scene format=3 uid="uid://b7kwscd8pe5c2"]
 
 [ext_resource type="Script" uid="uid://wl1pcwq2okr4" path="res://misc/exit.gd" id="1_6sfst"]
-[ext_resource type="Texture2D" uid="uid://d2hk2a38qxiec" path="res://Sprites/fim_placeholder.png" id="2_g6sb3"]
+[ext_resource type="Texture2D" uid="uid://b06af71mxtlpm" path="res://Sprites/cenarios/yellow_portal.png" id="2_us26t"]
+[ext_resource type="Texture2D" uid="uid://cocfwrc7vnv6p" path="res://Sprites/cenarios/blue_portal.png" id="3_b0qde"]
+[ext_resource type="Texture2D" uid="uid://bldk8ls3dagvq" path="res://Sprites/cenarios/gray_portal.png" id="4_bhlyn"]
+[ext_resource type="Texture2D" uid="uid://bcbnqml2wpa3h" path="res://Sprites/cenarios/magenta_portal.png" id="5_ha58y"]
+[ext_resource type="Texture2D" uid="uid://jqatky4lw53k" path="res://Sprites/cenarios/green_portal.png" id="6_anne5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
-size = Vector2(65, 64)
+size = Vector2(40, 14)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hgjhj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_us26t")
+}],
+"loop": 1,
+"name": &"amarelo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_b0qde")
+}],
+"loop": 1,
+"name": &"azul",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_bhlyn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ha58y")
+}],
+"loop": 1,
+"name": &"magenta",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_anne5")
+}],
+"loop": 1,
+"name": &"verde",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_bhlyn")
+}],
+"loop": 1,
+"name": &"vermelho",
+"speed": 5.0
+}]
 
 [node name="Exit" type="Area2D" unique_id=1854873059]
 collision_mask = 5
 script = ExtResource("1_6sfst")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=20392687]
-position = Vector2(-0.5, -1)
+position = Vector2(0, -3)
 shape = SubResource("RectangleShape2D_hgjhj")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=975301731]
-texture = ExtResource("2_g6sb3")
+[node name="portal" type="AnimatedSprite2D" parent="." unique_id=1338962945]
+sprite_frames = SubResource("SpriteFrames_hgjhj")
+animation = &"vermelho"
+
+[node name="particulas" type="CPUParticles2D" parent="." unique_id=646857101]
+lifetime = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(20, 1)
+direction = Vector2(0, -1)
+gravity = Vector2(0, 0)
+initial_velocity_min = 15.0
+initial_velocity_max = 25.0
+scale_amount_max = 3.0
+color = Color(0, 1, 1, 1)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

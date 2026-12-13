@@ -13,6 +13,8 @@ extends CanvasLayer
 @onready var jump_counter: TextureProgressBar = %JumpCounter
 @onready var music: AudioStreamPlayer = $"../music"
 @onready var outline: Sprite2D = $Gear/Outline
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+
 
 # Sprites das esferas de cores
 @onready var blue_off: Sprite2D = $Gear/BlueOrb/BlueOff
@@ -130,8 +132,9 @@ func change_ui(color:String):
 		_:
 			pass
 
-func update_orbs(_color:String):
+func update_orbs(color:String):
 	blue_orb.visible = PlayerManager.blue_power
 	magent_orb.visible = PlayerManager.magent_power
 	green_orb.visible = PlayerManager.green_power
 	yellow_orb.visible = PlayerManager.yellow_power
+	animation_player.play(color)

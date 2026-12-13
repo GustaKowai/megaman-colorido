@@ -9,6 +9,7 @@ extends Node2D
 @onready var cenario_fase: Sprite2D = $geral/Parallax2D3/cenario_fase
 @onready var nuvem: Sprite2D = $geral/Parallax2D2/nuvem
 @onready var sol: Sprite2D = $geral/Parallax2D/Sol
+@onready var borda: Sprite2D = $borda
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -40,22 +41,26 @@ func check_visibilities():
 		"verde":
 			if PlayerManager.green_power:
 				change_color(geral)
+				change_color(borda)
 			cenario_fase.visible = true
 		"magenta":
 			if PlayerManager.magent_power:
 				change_color(geral)
+				change_color(borda)
 				#cenario_fase.visible = true
 			if PlayerManager.green_power:
 				cenario_fase.visible = true
 		"azul":
 			if PlayerManager.blue_power:
 				change_color(geral)
+				change_color(borda)
 				#cenario_fase.visible = true
 			if PlayerManager.magent_power:
 				cenario_fase.visible = true
 		"amarelo":
 			if PlayerManager.yellow_power:
 				change_color(geral)
+				change_color(borda)
 				#cenario_fase.visible = true
 			if PlayerManager.blue_power:
 				cenario_fase.visible = true

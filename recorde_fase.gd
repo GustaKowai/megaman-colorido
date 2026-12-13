@@ -3,14 +3,16 @@ extends Node2D
 @onready var disquete_line: HBoxContainer = %Disquete_line
 @onready var label_fita: Label = %Label_fita
 @onready var label_disquete: Label = %Label_disquete
-@onready var label_time: Label = $VBoxContainer/label_time
-
+@onready var label_time: Label = %label_time
+@export var ui_color: Array[Texture2D]
 @export_enum("verde","magenta","azul","amarelo","vermelho") var line_color:String
+@onready var ui_theme: TextureRect = $UI_theme
 
 func _ready() -> void:
 	change_color(fita_line)
 	change_color(disquete_line)
 	change_color(label_time)
+	change_UI()
 	label_fita.text = str(GameManager.recorde_fase_fita[line_color])+"/"+str(GameManager.fita_number_max[line_color])
 	label_disquete.text = str(GameManager.recorde_fase_disquete[line_color])+"/"+str(GameManager.disquete_number_max[line_color])
 	if GameManager.disquetes_coletados[line_color] == 0:
@@ -29,3 +31,15 @@ func change_color(target):
 			target.modulate = Color(Color(1.825, 1.769, 0.0, 1.0))
 		"vermelho":
 			target.modulate = Color(Color(1.825, 0.0, 0.0, 1.0))
+func change_UI():
+	match line_color:
+		"verde":
+			ui_theme.texture = ui_color[0]
+		"magenta":
+			ui_theme.texture = ui_color[1]
+		"azul":
+			ui_theme.texture = ui_color[2]
+		"amarelo":
+			ui_theme.texture = ui_color[3]
+		"vermelho":
+			ui_theme.texture = ui_color[4]

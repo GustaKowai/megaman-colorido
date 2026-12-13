@@ -529,7 +529,8 @@ position = Vector2(99, 550)
 [node name="Exits" type="Node2D" parent="." unique_id=138475286]
 
 [node name="Exit2" parent="Exits" unique_id=1996210108 instance=ExtResource("10_mg51k")]
-position = Vector2(7802, 563)
+position = Vector2(7813, 564)
+rotation = -1.5707964
 disquete_color_check = "verde"
 
 [node name="Inimigos" type="Node2D" parent="." unique_id=1673940055]
@@ -678,7 +679,7 @@ position = Vector2(-2825, 248)
 fita_color = "verde"
 
 [node name="Color_power" parent="." unique_id=1565800654 instance=ExtResource("28_mky8j")]
-position = Vector2(7743, 573)
+position = Vector2(7712, 573)
 
 [node name="Node2D" parent="." unique_id=1919831750 instance=ExtResource("29_oyx2r")]
 modulate = Color(0, 1.825, 0, 1)

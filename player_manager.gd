@@ -19,7 +19,7 @@ var green_power:bool = true
 var magent_power:bool = false
 var blue_power:bool = false
 var yellow_power:bool = false
-
+signal new_power
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	heal_update_signal.connect(heal_change)
@@ -42,3 +42,4 @@ func change_player_avaiable_colors(color:String):
 			blue_power = true
 		"yellow":
 			yellow_power = true
+	new_power.emit()

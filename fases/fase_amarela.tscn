@@ -353,7 +353,6 @@ tile_map_data = PackedByteArray("AAAAAAAAAAAFAAMAAAAAAAEAAAAFAAMAAAAAAP//AAAFAAM
 [node name="Coletaveis" type="Node2D" parent="." unique_id=421897295]
 
 [node name="Color_power" parent="Coletaveis" unique_id=1565800654 instance=ExtResource("12_03slv")]
-position = Vector2(4806, 559)
 power_color = "yellow"
 
 [node name="Disquete" parent="Coletaveis" unique_id=1660121172 instance=ExtResource("14_umvgv")]
@@ -379,164 +378,101 @@ modulate = Color(2.253, 2.184, 0, 1)
 
 [node name="laser_damage8" parent="lasers" unique_id=208618599 instance=ExtResource("17_wfo5d")]
 position = Vector2(48, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage9" parent="lasers" unique_id=785540034 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage9" parent="lasers" unique_id=1950676976 instance=ExtResource("17_wfo5d")]
 position = Vector2(80, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage10" parent="lasers" unique_id=260188026 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage10" parent="lasers" unique_id=1501296180 instance=ExtResource("17_wfo5d")]
 position = Vector2(112, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage11" parent="lasers" unique_id=482342631 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage11" parent="lasers" unique_id=1272797093 instance=ExtResource("17_wfo5d")]
 position = Vector2(144, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage12" parent="lasers" unique_id=1031268040 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage12" parent="lasers" unique_id=1919827801 instance=ExtResource("17_wfo5d")]
 position = Vector2(176, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage13" parent="lasers" unique_id=1157451672 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage13" parent="lasers" unique_id=638667374 instance=ExtResource("17_wfo5d")]
 position = Vector2(208, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage14" parent="lasers" unique_id=70565821 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage14" parent="lasers" unique_id=550887519 instance=ExtResource("17_wfo5d")]
 position = Vector2(240, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage15" parent="lasers" unique_id=781127168 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage15" parent="lasers" unique_id=1689230490 instance=ExtResource("17_wfo5d")]
 position = Vector2(272, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage16" parent="lasers" unique_id=110681960 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage16" parent="lasers" unique_id=192148028 instance=ExtResource("17_wfo5d")]
 position = Vector2(304, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage17" parent="lasers" unique_id=2078588613 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage17" parent="lasers" unique_id=1767555588 instance=ExtResource("17_wfo5d")]
 position = Vector2(336, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage18" parent="lasers" unique_id=1055772290 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage18" parent="lasers" unique_id=1276065998 instance=ExtResource("17_wfo5d")]
 position = Vector2(368, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage19" parent="lasers" unique_id=782757342 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage19" parent="lasers" unique_id=1653902364 instance=ExtResource("17_wfo5d")]
 position = Vector2(400, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage20" parent="lasers" unique_id=2040484128 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage20" parent="lasers" unique_id=1032289816 instance=ExtResource("17_wfo5d")]
 position = Vector2(432, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage21" parent="lasers" unique_id=796433170 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage21" parent="lasers" unique_id=1790723675 instance=ExtResource("17_wfo5d")]
 position = Vector2(464, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage22" parent="lasers" unique_id=55771503 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage22" parent="lasers" unique_id=161766223 instance=ExtResource("17_wfo5d")]
 position = Vector2(496, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage23" parent="lasers" unique_id=270286676 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage23" parent="lasers" unique_id=458258166 instance=ExtResource("17_wfo5d")]
 position = Vector2(528, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage24" parent="lasers" unique_id=1344212864 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage24" parent="lasers" unique_id=1053314057 instance=ExtResource("17_wfo5d")]
 position = Vector2(560, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage25" parent="lasers" unique_id=849756458 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage25" parent="lasers" unique_id=313059070 instance=ExtResource("17_wfo5d")]
 position = Vector2(592, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage26" parent="lasers" unique_id=1341738459 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage26" parent="lasers" unique_id=1340354465 instance=ExtResource("17_wfo5d")]
 position = Vector2(624, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage27" parent="lasers" unique_id=1072882384 instance=ExtResource("17_wfo5d")]
+[node name="laser_damage27" parent="lasers" unique_id=1143917575 instance=ExtResource("17_wfo5d")]
 position = Vector2(656, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
 metadata/_scene_painted = true
 
-[node name="laser_damage28" parent="lasers" unique_id=1642058591 instance=ExtResource("17_wfo5d")]
-position = Vector2(688, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
+[node name="laser_damage28" parent="lasers" unique_id=1371598563 instance=ExtResource("17_wfo5d")]
+position = Vector2(320, 416)
 metadata/_scene_painted = true
 
-[node name="laser_damage29" parent="lasers" unique_id=1893966203 instance=ExtResource("17_wfo5d")]
-position = Vector2(720, -1536)
-autoplay = "new_animation_4"
-frame_progress = 0.0
+[node name="laser_damage29" parent="lasers" unique_id=1599047570 instance=ExtResource("17_wfo5d")]
+position = Vector2(352, 416)
 metadata/_scene_painted = true
 
-[node name="laser_damage30" parent="lasers" unique_id=1838068549 instance=ExtResource("17_wfo5d")]
-position = Vector2(2064, 0)
-autoplay = "new_animation_4"
-frame_progress = 0.0
-metadata/_scene_painted = true
+[node name="laser_damage" parent="lasers" unique_id=831569431 instance=ExtResource("17_wfo5d")]
+position = Vector2(576, 368)
+animation = &"up"
+autoplay = "up"
 
-[node name="laser_damage31" parent="lasers" unique_id=1876658953 instance=ExtResource("17_wfo5d")]
-position = Vector2(2096, 0)
-autoplay = "new_animation_4"
-frame_progress = 0.0
-metadata/_scene_painted = true
-
-[node name="laser_damage32" parent="lasers" unique_id=983677738 instance=ExtResource("17_wfo5d")]
-position = Vector2(2128, 0)
-autoplay = "new_animation_4"
-frame_progress = 0.0
-metadata/_scene_painted = true
-
-[node name="laser_damage33" parent="lasers" unique_id=1318543156 instance=ExtResource("17_wfo5d")]
-position = Vector2(2160, 0)
-autoplay = "new_animation_4"
-frame_progress = 0.0
-metadata/_scene_painted = true
-
-[node name="laser_damage34" parent="lasers" unique_id=1039438127 instance=ExtResource("17_wfo5d")]
-position = Vector2(2192, 0)
-autoplay = "new_animation_4"
-frame_progress = 0.0
+[node name="laser_damage" parent="lasers/laser_damage" unique_id=99171112 instance=ExtResource("17_wfo5d")]
+position = Vector2(32, 0)
+animation = &"up"
+autoplay = "up"
 metadata/_scene_painted = true
 
 [node name="timer_fase" type="Node" parent="." unique_id=1827223142]

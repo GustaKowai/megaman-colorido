@@ -1,51 +1,90 @@
 [gd_scene format=3 uid="uid://ccaigbwewse0o"]
 
 [ext_resource type="Script" uid="uid://brax5ah1h225f" path="res://recorde_fase.gd" id="1_q6bir"]
-[ext_resource type="Texture2D" uid="uid://dxgrx260w873d" path="res://Sprites/itens/cassete_tape.png" id="2_gh33q"]
-[ext_resource type="Texture2D" uid="uid://cnmfji677x3po" path="res://Sprites/itens/disquete.png" id="3_ca6vc"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_mbmut"]
-atlas = ExtResource("3_ca6vc")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hgjhj"]
-atlas = ExtResource("2_gh33q")
-region = Rect2(0, 0, 32, 32)
+[ext_resource type="Texture2D" uid="uid://bbaa0otcbwot8" path="res://Sprites/UI/UI/NewUI/NewUI/green_collectible_box.png" id="2_0tn62"]
+[ext_resource type="Texture2D" uid="uid://blo5cdgayorlq" path="res://Sprites/UI/UI/NewUI/NewUI/gray_collectible_box_.png" id="2_ca6vc"]
+[ext_resource type="Texture2D" uid="uid://cict61lt355bo" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_collectible_box.png" id="3_4gf01"]
+[ext_resource type="Texture2D" uid="uid://bk0viunr34mx7" path="res://Sprites/UI/UI/NewUI/NewUI/blue_collectible_box.png" id="4_dkw7t"]
+[ext_resource type="Texture2D" uid="uid://s7r1ff8ixtmp" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_collectible_box.png" id="5_4sf44"]
+[ext_resource type="Texture2D" uid="uid://bvsifidrc6l4t" path="res://Sprites/itens/cassete_icon.png" id="7_0tn62"]
+[ext_resource type="Texture2D" uid="uid://kifs2uiphhg1" path="res://Sprites/itens/disquete_icon.png" id="8_4gf01"]
 
 [node name="Recorde_fase" type="Node2D" unique_id=554755553]
+z_index = -1
 script = ExtResource("1_q6bir")
+ui_color = Array[Texture2D]([ExtResource("2_0tn62"), ExtResource("3_4gf01"), ExtResource("4_dkw7t"), ExtResource("5_4sf44"), ExtResource("2_ca6vc")])
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1139886906]
+[node name="UI_theme" type="TextureRect" parent="." unique_id=847800083]
 offset_right = 40.0
 offset_bottom = 40.0
+texture = ExtResource("2_ca6vc")
 
-[node name="Disquete_line" type="HBoxContainer" parent="VBoxContainer" unique_id=870415527]
+[node name="label_time" type="Label" parent="UI_theme" unique_id=1555363311]
 unique_name_in_owner = true
-layout_mode = 2
-
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Disquete_line" unique_id=994123690]
-layout_mode = 2
-texture = SubResource("AtlasTexture_mbmut")
-
-[node name="Label_disquete" type="Label" parent="VBoxContainer/Disquete_line" unique_id=185037861]
-unique_name_in_owner = true
-layout_mode = 2
-text = "4/4"
-
-[node name="Fita_line" type="HBoxContainer" parent="VBoxContainer" unique_id=1972427903]
-unique_name_in_owner = true
-layout_mode = 2
-
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Fita_line" unique_id=1948014925]
-layout_mode = 2
-texture = SubResource("AtlasTexture_hgjhj")
-
-[node name="Label_fita" type="Label" parent="VBoxContainer/Fita_line" unique_id=2094414904]
-unique_name_in_owner = true
-layout_mode = 2
-text = "4/4"
-
-[node name="label_time" type="Label" parent="VBoxContainer" unique_id=1555363311]
-layout_mode = 2
+layout_mode = 0
+offset_right = 109.0
+offset_bottom = 23.0
 text = "00:00"
 horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI_theme" unique_id=1139886906]
+layout_mode = 0
+offset_right = 61.0
+offset_bottom = 95.0
+offset_transform_enabled = true
+
+[node name="HSeparator" type="HSeparator" parent="UI_theme/VBoxContainer" unique_id=359074699]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="Fita_line" type="HBoxContainer" parent="UI_theme/VBoxContainer" unique_id=1972427903]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="UI_theme/VBoxContainer/Fita_line" unique_id=1379657382]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(19, 0)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="UI_theme/VBoxContainer/Fita_line" unique_id=1948014925]
+layout_mode = 2
+texture = ExtResource("7_0tn62")
+
+[node name="VSeparator2" type="VSeparator" parent="UI_theme/VBoxContainer/Fita_line" unique_id=946573929]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(45, 0)
+layout_mode = 2
+
+[node name="Label_fita" type="Label" parent="UI_theme/VBoxContainer/Fita_line" unique_id=2094414904]
+unique_name_in_owner = true
+layout_mode = 2
+text = "4/4"
+
+[node name="HSeparator2" type="HSeparator" parent="UI_theme/VBoxContainer" unique_id=1635803362]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(0, 11)
+layout_mode = 2
+
+[node name="Disquete_line" type="HBoxContainer" parent="UI_theme/VBoxContainer" unique_id=870415527]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=1344957316]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(19, 0)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=994123690]
+layout_mode = 2
+texture = ExtResource("8_4gf01")
+
+[node name="VSeparator2" type="VSeparator" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=499367867]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(45, 0)
+layout_mode = 2
+
+[node name="Label_disquete" type="Label" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=185037861]
+unique_name_in_owner = true
+layout_mode = 2
+text = "4/4"

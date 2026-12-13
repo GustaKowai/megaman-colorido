@@ -1,29 +1,16 @@
 [gd_scene format=3 uid="uid://f38qtl5lxfan"]
 
 [ext_resource type="Script" uid="uid://cw5fa76atsb3j" path="res://itens/color_power.gd" id="1_7hv0j"]
-[ext_resource type="Texture2D" uid="uid://cnv4w88rnp0xe" path="res://Sprites/itens/orbs.png" id="2_7hv0j"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_mc1pd"]
-atlas = ExtResource("2_7hv0j")
-region = Rect2(0, 0, 15, 15)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xs4qx"]
-atlas = ExtResource("2_7hv0j")
-region = Rect2(15, 0, 15, 15)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_y8w2x"]
-atlas = ExtResource("2_7hv0j")
-region = Rect2(30, 0, 15, 15)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_swseu"]
-atlas = ExtResource("2_7hv0j")
-region = Rect2(45, 0, 15, 15)
+[ext_resource type="Texture2D" uid="uid://ib1pq1nfofkp" path="res://Sprites/itens/blue_gem.png" id="2_6ouf0"]
+[ext_resource type="Texture2D" uid="uid://c1tggsoub37ic" path="res://Sprites/itens/green_gem.png" id="3_c3w1m"]
+[ext_resource type="Texture2D" uid="uid://r1165xyb6on8" path="res://Sprites/itens/magenta_gem.png" id="4_b7bls"]
+[ext_resource type="Texture2D" uid="uid://ct5waukreop57" path="res://Sprites/itens/yellow_gem.png" id="5_dxpp8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hgjhj"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_mc1pd")
+"texture": ExtResource("2_6ouf0")
 }],
 "loop": 1,
 "name": &"blue",
@@ -31,7 +18,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xs4qx")
+"texture": ExtResource("3_c3w1m")
 }],
 "loop": 1,
 "name": &"green",
@@ -39,7 +26,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_y8w2x")
+"texture": ExtResource("4_b7bls")
 }],
 "loop": 1,
 "name": &"magent",
@@ -47,7 +34,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_swseu")
+"texture": ExtResource("5_dxpp8")
 }],
 "loop": 1,
 "name": &"yellow",
@@ -56,6 +43,172 @@ animations = [{
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hgjhj"]
 
+[sub_resource type="Animation" id="Animation_6ouf0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(2.454227, 2.454227, 2.454227, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sprite2D:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_b7bls"]
+resource_name = "fly"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 100)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(2.454227, 2.454227, 2.454227, 1), Color(18.892157, 18.892157, 18.892157, 1), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(2),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"gain_color"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_c3w1m"]
+resource_name = "fly_to_ui"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.0333333, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 3.1415927, 6.283185307179586]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(5, 5), Vector2(1, 1)]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(3),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"gain_color"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_b7bls"]
+_data = {
+&"RESET": SubResource("Animation_6ouf0"),
+&"fly": SubResource("Animation_b7bls"),
+&"fly_to_ui": SubResource("Animation_c3w1m")
+}
+
 [node name="Color_power" type="Area2D" unique_id=1565800654]
 collision_mask = 5
 script = ExtResource("1_7hv0j")
@@ -63,10 +216,14 @@ power_color = "green"
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=4997453]
 modulate = Color(2.454227, 2.454227, 2.454227, 1)
+texture_filter = 3
 sprite_frames = SubResource("SpriteFrames_hgjhj")
 animation = &"blue"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=835192979]
 shape = SubResource("CircleShape2D_hgjhj")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=509499134]
+libraries/ = SubResource("AnimationLibrary_b7bls")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
