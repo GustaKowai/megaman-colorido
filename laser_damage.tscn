@@ -292,6 +292,7 @@ animations = [{
 size = Vector2(29, 16)
 
 [node name="laser_damage" type="AnimatedSprite2D" unique_id=208618599]
+z_index = -1
 position = Vector2(0, -8)
 sprite_frames = SubResource("SpriteFrames_e2r5q")
 animation = &"down"

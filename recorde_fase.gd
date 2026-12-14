@@ -4,9 +4,11 @@ extends Node2D
 @onready var label_fita: Label = %Label_fita
 @onready var label_disquete: Label = %Label_disquete
 @onready var label_time: Label = %label_time
+@onready var time_theme: TextureRect = %time_theme
 @export var ui_color: Array[Texture2D]
+@export var time_color: Array[Texture2D]
 @export_enum("verde","magenta","azul","amarelo","vermelho") var line_color:String
-@onready var ui_theme: TextureRect = $UI_theme
+@onready var ui_theme: TextureRect = %UI_theme
 
 func _ready() -> void:
 	change_color(fita_line)
@@ -35,11 +37,19 @@ func change_UI():
 	match line_color:
 		"verde":
 			ui_theme.texture = ui_color[0]
+			time_theme.texture = time_color[0]
 		"magenta":
 			ui_theme.texture = ui_color[1]
+			time_theme.texture = time_color[1]
 		"azul":
 			ui_theme.texture = ui_color[2]
+			time_theme.texture = time_color[2]
 		"amarelo":
 			ui_theme.texture = ui_color[3]
+			time_theme.texture = time_color[3]
 		"vermelho":
 			ui_theme.texture = ui_color[4]
+			time_theme.texture = time_color[4]
+		_:
+			ui_theme.texture = ui_color[5]
+			time_theme.texture = time_color[4]

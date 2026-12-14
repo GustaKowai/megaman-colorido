@@ -6,85 +6,110 @@
 [ext_resource type="Texture2D" uid="uid://cict61lt355bo" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_collectible_box.png" id="3_4gf01"]
 [ext_resource type="Texture2D" uid="uid://bk0viunr34mx7" path="res://Sprites/UI/UI/NewUI/NewUI/blue_collectible_box.png" id="4_dkw7t"]
 [ext_resource type="Texture2D" uid="uid://s7r1ff8ixtmp" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_collectible_box.png" id="5_4sf44"]
+[ext_resource type="Texture2D" uid="uid://vlc2t5ijnpv6" path="res://Sprites/UI/UI/NewUI/NewUI/red_collectibles.png" id="6_4gf01"]
 [ext_resource type="Texture2D" uid="uid://bvsifidrc6l4t" path="res://Sprites/itens/cassete_icon.png" id="7_0tn62"]
 [ext_resource type="Texture2D" uid="uid://kifs2uiphhg1" path="res://Sprites/itens/disquete_icon.png" id="8_4gf01"]
+[ext_resource type="Texture2D" uid="uid://dggn5hh81jrkb" path="res://Sprites/UI/UI/NewUI/NewUI/gray_timestamp.png" id="8_dkw7t"]
+[ext_resource type="Texture2D" uid="uid://be4k4se74m1gx" path="res://Sprites/UI/UI/NewUI/NewUI/green_timestamp.png" id="8_tvm6m"]
+[ext_resource type="Texture2D" uid="uid://dsfkjyxgxg8pc" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_timestamp.png" id="9_y4vue"]
+[ext_resource type="Texture2D" uid="uid://clkm375spy0mj" path="res://Sprites/UI/UI/NewUI/NewUI/blue_timestamp.png" id="10_5tbrx"]
+[ext_resource type="Texture2D" uid="uid://bepp8v3xwk31u" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_timestamp.png" id="11_tmltj"]
 
 [node name="Recorde_fase" type="Node2D" unique_id=554755553]
 z_index = -1
 script = ExtResource("1_q6bir")
-ui_color = Array[Texture2D]([ExtResource("2_0tn62"), ExtResource("3_4gf01"), ExtResource("4_dkw7t"), ExtResource("5_4sf44"), ExtResource("2_ca6vc")])
+ui_color = Array[Texture2D]([ExtResource("2_0tn62"), ExtResource("3_4gf01"), ExtResource("4_dkw7t"), ExtResource("5_4sf44"), ExtResource("6_4gf01"), ExtResource("2_ca6vc")])
+time_color = Array[Texture2D]([ExtResource("8_tvm6m"), ExtResource("9_y4vue"), ExtResource("10_5tbrx"), ExtResource("11_tmltj"), ExtResource("8_dkw7t")])
 
-[node name="UI_theme" type="TextureRect" parent="." unique_id=847800083]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1625243012]
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_ca6vc")
 
-[node name="label_time" type="Label" parent="UI_theme" unique_id=1555363311]
+[node name="time_theme" type="TextureRect" parent="VBoxContainer" unique_id=391374555]
 unique_name_in_owner = true
-layout_mode = 0
-offset_right = 109.0
-offset_bottom = 23.0
+layout_mode = 2
+texture = ExtResource("8_dkw7t")
+
+[node name="label_time" type="Label" parent="VBoxContainer/time_theme" unique_id=1555363311]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.0
+offset_top = -11.5
+offset_right = 41.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
 text = "00:00"
 horizontal_alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="UI_theme" unique_id=1139886906]
+[node name="UI_theme" type="TextureRect" parent="VBoxContainer" unique_id=847800083]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("2_ca6vc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/UI_theme" unique_id=1139886906]
 layout_mode = 0
 offset_right = 61.0
 offset_bottom = 95.0
 offset_transform_enabled = true
 
-[node name="HSeparator" type="HSeparator" parent="UI_theme/VBoxContainer" unique_id=359074699]
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/UI_theme/VBoxContainer" unique_id=359074699]
 modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(0, 15)
 layout_mode = 2
 
-[node name="Fita_line" type="HBoxContainer" parent="UI_theme/VBoxContainer" unique_id=1972427903]
+[node name="Fita_line" type="HBoxContainer" parent="VBoxContainer/UI_theme/VBoxContainer" unique_id=1972427903]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="VSeparator" type="VSeparator" parent="UI_theme/VBoxContainer/Fita_line" unique_id=1379657382]
+[node name="VSeparator" type="VSeparator" parent="VBoxContainer/UI_theme/VBoxContainer/Fita_line" unique_id=1379657382]
 modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(19, 0)
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="UI_theme/VBoxContainer/Fita_line" unique_id=1948014925]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/UI_theme/VBoxContainer/Fita_line" unique_id=1948014925]
 layout_mode = 2
 texture = ExtResource("7_0tn62")
 
-[node name="VSeparator2" type="VSeparator" parent="UI_theme/VBoxContainer/Fita_line" unique_id=946573929]
+[node name="VSeparator2" type="VSeparator" parent="VBoxContainer/UI_theme/VBoxContainer/Fita_line" unique_id=946573929]
 modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(45, 0)
 layout_mode = 2
 
-[node name="Label_fita" type="Label" parent="UI_theme/VBoxContainer/Fita_line" unique_id=2094414904]
+[node name="Label_fita" type="Label" parent="VBoxContainer/UI_theme/VBoxContainer/Fita_line" unique_id=2094414904]
 unique_name_in_owner = true
 layout_mode = 2
 text = "4/4"
 
-[node name="HSeparator2" type="HSeparator" parent="UI_theme/VBoxContainer" unique_id=1635803362]
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer/UI_theme/VBoxContainer" unique_id=1635803362]
 modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(0, 11)
 layout_mode = 2
 
-[node name="Disquete_line" type="HBoxContainer" parent="UI_theme/VBoxContainer" unique_id=870415527]
+[node name="Disquete_line" type="HBoxContainer" parent="VBoxContainer/UI_theme/VBoxContainer" unique_id=870415527]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="VSeparator" type="VSeparator" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=1344957316]
+[node name="VSeparator" type="VSeparator" parent="VBoxContainer/UI_theme/VBoxContainer/Disquete_line" unique_id=1344957316]
 modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(19, 0)
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=994123690]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/UI_theme/VBoxContainer/Disquete_line" unique_id=994123690]
 layout_mode = 2
 texture = ExtResource("8_4gf01")
 
-[node name="VSeparator2" type="VSeparator" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=499367867]
+[node name="VSeparator2" type="VSeparator" parent="VBoxContainer/UI_theme/VBoxContainer/Disquete_line" unique_id=499367867]
 modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(45, 0)
 layout_mode = 2
 
-[node name="Label_disquete" type="Label" parent="UI_theme/VBoxContainer/Disquete_line" unique_id=185037861]
+[node name="Label_disquete" type="Label" parent="VBoxContainer/UI_theme/VBoxContainer/Disquete_line" unique_id=185037861]
 unique_name_in_owner = true
 layout_mode = 2
 text = "4/4"

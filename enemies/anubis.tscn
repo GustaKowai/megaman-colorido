@@ -15,6 +15,7 @@
 [ext_resource type="Script" uid="uid://bxw5eeev0y5ck" path="res://enemies/shield_anubis_state.gd" id="11_igjkx"]
 [ext_resource type="Script" uid="uid://b7o1npkp7x42c" path="res://enemies/idle_enemy.gd" id="12_0jwk0"]
 [ext_resource type="Texture2D" uid="uid://b2dav57b13rpi" path="res://Sprites/enemies/anubis_.png" id="12_lke2r"]
+[ext_resource type="PackedScene" uid="uid://hodtubpntw5w" path="res://misc/enemy_bullet_bomba.tscn" id="12_o7a04"]
 [ext_resource type="PackedScene" uid="uid://dnv3gfec4t6u6" path="res://misc/shield_anubis.tscn" id="13_0jwk0"]
 [ext_resource type="Script" uid="uid://c8lgnqwadv5ie" path="res://estados/damage_area.gd" id="15_ow1po"]
 [ext_resource type="Script" uid="uid://b4ks34rhdjoli" path="res://estados/vida.gd" id="16_5e1d2"]
@@ -163,6 +164,8 @@ stream = ExtResource("7_5e1d2")
 [node name="Shoot" type="Node" parent="State_machine" unique_id=1071503199 node_paths=PackedStringArray("target")]
 script = ExtResource("10_ow1po")
 bullet_explosion = ExtResource("11_hn7ft")
+bullet_bomba = ExtResource("12_o7a04")
+bullet_laser = ExtResource("9_o7a04")
 bullet = ExtResource("9_o7a04")
 target = NodePath("../..")
 

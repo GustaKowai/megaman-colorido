@@ -141,10 +141,28 @@ animations = [{
 "name": &"die",
 "speed": 15.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tr0ax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vyrk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y62gu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xcclm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nue2p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1hcjh")
+}],
 "loop": 1,
 "name": &"fall",
-"speed": 5.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -250,8 +268,7 @@ one_shot = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2065122107]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_e2r5q")
-animation = &"damage"
-frame_progress = 0.6504335
+animation = &"fall"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1462752599]
 position = Vector2(-0.5, 3.5)
