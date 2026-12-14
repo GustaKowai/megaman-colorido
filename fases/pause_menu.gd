@@ -1,6 +1,6 @@
 extends Window
 @onready var main_section: TextureRect = $Main_section
-@onready var options_menu: Control = $Options_menu
+@onready var options_menu: TextureRect = $Options_menu
 @onready var check_box: CheckBox = $Options_menu/CheckBox
 @onready var check_box_2: CheckBox = $Options_menu/CheckBox2
 @onready var resume_button: TextureButton = $Main_section/resume_button
@@ -98,3 +98,4 @@ func change_main_color(color):
 		_:
 			color_number = 4
 	main_section.texture = main_section_colors[color_number]
+	options_menu.texture = main_section_colors[color_number]
