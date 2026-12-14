@@ -9,26 +9,33 @@
 font = ExtResource("1_ws2sk")
 font_size = 80
 
-[node name="Main_menu" type="MarginContainer" unique_id=644176744]
+[node name="Main_menu" type="TextureRect" unique_id=1469548772]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_top = 27
 
 [node name="Label" type="Label" parent="." unique_id=505713195]
-layout_mode = 2
+layout_mode = 0
+offset_left = 260.0
+offset_top = 27.0
+offset_right = 892.0
+offset_bottom = 99.0
 size_flags_horizontal = 4
 size_flags_vertical = 0
 accessibility_name = "Waves of Vapor"
 accessibility_description = "Título do Jogo"
-text = "Waves of Vapor"
+text = "Waves of Light"
 label_settings = SubResource("LabelSettings_ahknw")
 horizontal_alignment = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1455635306]
-layout_mode = 2
+layout_mode = 0
+offset_left = 472.0
+offset_top = 178.0
+offset_right = 679.0
+offset_bottom = 496.0
 size_flags_horizontal = 4
 size_flags_vertical = 4
 theme_override_constants/separation = 39
