@@ -29,7 +29,6 @@ level_list = Array[PackedScene]([ExtResource("6_c4i2l"), ExtResource("4_mx8uv"),
 oversampling_override = 1.0
 initial_position = 1
 size = Vector2i(300, 200)
-visible = false
 unresizable = true
 borderless = true
 
@@ -65,16 +64,19 @@ size_flags_vertical = 3
 
 [node name="Label" type="Label" parent="Game_over_window/VBoxContainer" unique_id=1859626041]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("11_pr4e0")
 theme_override_font_sizes/font_size = 32
 text = "Você morreu"
 horizontal_alignment = 1
 
 [node name="restart_level" type="Button" parent="Game_over_window/VBoxContainer" unique_id=57666271]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("11_pr4e0")
 text = "Tentar de novo"
 
 [node name="level_selection" type="Button" parent="Game_over_window/VBoxContainer" unique_id=827994266]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("11_pr4e0")
 text = "Voltar para a seleção de fases"
 
 [node name="Pause_menu" type="Window" parent="." unique_id=20402890]
