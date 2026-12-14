@@ -7,6 +7,8 @@
 
 [node name="Orchestrator" type="Node" unique_id=286638297]
 script = ExtResource("1_v5tbv")
+button_normal = Array[Texture2D]([null, null, null, null])
+button_pressed = Array[Texture2D]([null, null, null, null])
 
 [node name="Options_menu" parent="." unique_id=359546675 instance=ExtResource("2_v5tbv")]
 visible = false

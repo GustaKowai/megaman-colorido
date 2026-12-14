@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://cl7d4v6bu7qlu"]
+
+[ext_resource type="Script" uid="uid://cjbrsop3fkr3k" path="res://fases/pause_menu.gd" id="1_xv4gp"]
+[ext_resource type="Texture2D" uid="uid://begc0ydq11jtr" path="res://Sprites/UI/UI/NewUI/buttons/green_button.png" id="2_ljfgm"]
+[ext_resource type="Texture2D" uid="uid://ctvga7vm85e08" path="res://Sprites/UI/Menu/gray_menu.png" id="2_mxjhc"]
+[ext_resource type="Texture2D" uid="uid://digub8f3h7sfi" path="res://Sprites/UI/UI/NewUI/buttons/magenta_button.png" id="3_dwxn8"]
+[ext_resource type="FontFile" uid="uid://duxnvkfd43jky" path="res://UI/Fonts/upheavtt.ttf" id="3_k6dah"]
+[ext_resource type="Texture2D" uid="uid://ct4piqh2c8lih" path="res://Sprites/UI/UI/NewUI/buttons/blue_button.png" id="4_7suen"]
+[ext_resource type="Texture2D" uid="uid://df0nhl31qsh44" path="res://Sprites/UI/Menu/gray_button.png" id="4_mexjk"]
+[ext_resource type="Texture2D" uid="uid://dalmmujh3bge7" path="res://Sprites/UI/Menu/gray_button_pressed.png" id="5_fu28r"]
+[ext_resource type="Texture2D" uid="uid://c8onuiv204ey" path="res://Sprites/UI/UI/NewUI/buttons/yellow_button.png" id="5_v5kkt"]
+[ext_resource type="Texture2D" uid="uid://7hg1dadmt25f" path="res://Sprites/UI/UI/NewUI/buttons/gray_button.png" id="6_7suen"]
+[ext_resource type="Texture2D" uid="uid://ci6euq5oru3dh" path="res://Sprites/UI/UI/NewUI/buttons/green_button_pressed.png" id="6_ei8j6"]
+[ext_resource type="Texture2D" uid="uid://c2b231sjnbd8" path="res://Sprites/UI/Menu/button_focus.png" id="6_pwekk"]
+[ext_resource type="Texture2D" uid="uid://dbe3jm2vdk68h" path="res://Sprites/UI/UI/NewUI/buttons/magenta_button_pressed.png" id="7_kwemj"]
+[ext_resource type="PackedScene" uid="uid://cwlf4vwjc7xtf" path="res://UI/Menu/main_menu_options.tscn" id="7_onkq6"]
+[ext_resource type="Texture2D" uid="uid://x4qkcuqg2vi4" path="res://Sprites/UI/UI/NewUI/buttons/blue_button_pressed.png" id="8_xgiv2"]
+[ext_resource type="Texture2D" uid="uid://0wnyd1m5f00r" path="res://Sprites/UI/UI/NewUI/buttons/yellow_button_pressed.png" id="9_0dr3v"]
+[ext_resource type="Texture2D" uid="uid://chfp6mwa8jlas" path="res://Sprites/UI/UI/NewUI/buttons/gray_button_pressed.png" id="11_v5kkt"]
+[ext_resource type="Texture2D" uid="uid://bhw2wnsl1ukff" path="res://Sprites/UI/UI/NewUI/buttons/green_menu.png" id="12_0dr3v"]
+[ext_resource type="Texture2D" uid="uid://cbtynea6kmcd3" path="res://Sprites/UI/UI/NewUI/buttons/magenta_menu.png" id="13_agyq8"]
+[ext_resource type="Texture2D" uid="uid://rq1gljejbdhx" path="res://Sprites/UI/UI/NewUI/buttons/blue_menu.png" id="14_sa73n"]
+[ext_resource type="Texture2D" uid="uid://hm44ad2d542r" path="res://Sprites/UI/UI/NewUI/buttons/yellow_menu.png" id="15_tqnyd"]
+[ext_resource type="Texture2D" uid="uid://c4jxhrs0w1143" path="res://Sprites/UI/UI/NewUI/buttons/gray_menu.png" id="16_y6gxk"]
+
+[node name="Pause_menu" type="Window" unique_id=1578788866]
+process_mode = 2
+transparent_bg = true
+oversampling_override = 1.0
+initial_position = 1
+size = Vector2i(1156, 648)
+visible = false
+unresizable = true
+borderless = true
+transparent = true
+script = ExtResource("1_xv4gp")
+button_normal = Array[Texture2D]([ExtResource("2_ljfgm"), ExtResource("3_dwxn8"), ExtResource("4_7suen"), ExtResource("5_v5kkt"), ExtResource("6_7suen")])
+button_pressed = Array[Texture2D]([ExtResource("6_ei8j6"), ExtResource("7_kwemj"), ExtResource("8_xgiv2"), ExtResource("9_0dr3v"), ExtResource("11_v5kkt")])
+main_section_colors = Array[Texture2D]([ExtResource("12_0dr3v"), ExtResource("13_agyq8"), ExtResource("14_sa73n"), ExtResource("15_tqnyd"), ExtResource("16_y6gxk")])
+
+[node name="Main_section" type="TextureRect" parent="." unique_id=1517182690]
+self_modulate = Color(1, 1, 1, 0.7372549)
+offset_top = -2.0
+offset_right = 1156.0
+offset_bottom = 650.0
+texture = ExtResource("2_mxjhc")
+
+[node name="Label" type="Label" parent="Main_section" unique_id=712203387]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 38.0
+offset_right = 1154.0
+offset_bottom = 124.0
+theme_override_fonts/font = ExtResource("3_k6dah")
+theme_override_font_sizes/font_size = 62
+text = "Pausa"
+horizontal_alignment = 1
+
+[node name="resume_button" type="TextureButton" parent="Main_section" unique_id=403100446]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 126.0
+offset_right = 538.0
+offset_bottom = 303.0
+focus_neighbor_left = NodePath("../options_button")
+focus_neighbor_top = NodePath("../level_selection_button")
+focus_neighbor_right = NodePath("../options_button")
+focus_neighbor_bottom = NodePath("../level_selection_button")
+focus_next = NodePath("../options_button")
+focus_previous = NodePath("../main_menu_button")
+texture_normal = ExtResource("4_mexjk")
+texture_pressed = ExtResource("5_fu28r")
+texture_focused = ExtResource("6_pwekk")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Main_section/resume_button" unique_id=1439438939]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -76.0
+offset_right = 199.5
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_k6dah")
+theme_override_font_sizes/font_size = 49
+text = "resumir"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="options_button" type="TextureButton" parent="Main_section" unique_id=865156335]
+layout_mode = 0
+offset_left = 618.0
+offset_top = 126.0
+offset_right = 1068.0
+offset_bottom = 303.0
+texture_normal = ExtResource("4_mexjk")
+texture_pressed = ExtResource("5_fu28r")
+texture_focused = ExtResource("6_pwekk")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Main_section/options_button" unique_id=316903703]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -76.0
+offset_right = 199.5
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_k6dah")
+theme_override_font_sizes/font_size = 49
+text = "opções"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="level_selection_button" type="TextureButton" parent="Main_section" unique_id=752188456]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 349.0
+offset_right = 538.0
+offset_bottom = 526.0
+texture_normal = ExtResource("4_mexjk")
+texture_pressed = ExtResource("5_fu28r")
+texture_focused = ExtResource("6_pwekk")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Main_section/level_selection_button" unique_id=517978822]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -76.0
+offset_right = 199.5
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_k6dah")
+theme_override_font_sizes/font_size = 49
+text = " seleção 
+de fases"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="main_menu_button" type="TextureButton" parent="Main_section" unique_id=193897747]
+layout_mode = 0
+offset_left = 618.0
+offset_top = 349.0
+offset_right = 1068.0
+offset_bottom = 526.0
+texture_normal = ExtResource("4_mexjk")
+texture_pressed = ExtResource("5_fu28r")
+texture_focused = ExtResource("6_pwekk")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Main_section/main_menu_button" unique_id=1480021870]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -327.5
+offset_top = -76.0
+offset_right = 333.5
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_k6dah")
+theme_override_font_sizes/font_size = 48
+text = "voltar ao
+menu principal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Options_menu" parent="." unique_id=1042435096 instance=ExtResource("7_onkq6")]
+visible = false
+self_modulate = Color(1, 1, 1, 0.7372549)
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_top = -2.0
+offset_right = 1156.0
+offset_bottom = 650.0
+grow_horizontal = 1
+grow_vertical = 1
+texture = ExtResource("2_mxjhc")
+
+[node name="MarginContainer" parent="Options_menu" index="0" unique_id=680127589]
+theme_override_constants/margin_top = 101
+theme_override_constants/margin_bottom = 46
+
+[node name="config_section" parent="Options_menu/MarginContainer" index="0" unique_id=2069276515]
+theme_override_font_sizes/font_size = 11
+
+[connection signal="pressed" from="Main_section/resume_button" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="Main_section/options_button" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="Main_section/level_selection_button" to="." method="_on_level_selection_button_pressed"]
+[connection signal="pressed" from="Main_section/main_menu_button" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="Options_menu/MarginContainer/VBoxContainer/back_button" to="." method="_on_back_button_pressed"]
+[connection signal="toggled" from="Options_menu/CheckBox" to="." method="_on_check_box_toggled"]
+[connection signal="toggled" from="Options_menu/CheckBox2" to="." method="_on_check_box_2_toggled"]
+
+[editable path="Options_menu"]

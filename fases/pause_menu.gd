@@ -6,7 +6,14 @@ extends Window
 @onready var resume_button: TextureButton = $Main_section/resume_button
 @onready var back_button: TextureButton = $Options_menu/MarginContainer/VBoxContainer/back_button
 
+
+@export var button_normal:Array[Texture2D]
+@export var button_pressed:Array[Texture2D]
+@export var main_section_colors:Array[Texture2D]
+
 func _ready() -> void:
+	PlayerManager.change_UI_color.connect(change_buttons_color)
+	PlayerManager.change_UI_color.connect(change_main_color)
 	resume_button.grab_focus()
 	if DisplayServer.WINDOW_MODE_FULLSCREEN || DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN:
 		#check_box.toggle_mode = true
@@ -52,3 +59,42 @@ func _on_check_box_toggled(toggled_on: bool) -> void:
 
 func _on_check_box_2_toggled(toggled_on: bool) -> void:
 	GameManager.pulo_controlavel = toggled_on
+
+func change_buttons_color(color:String, node = get_tree().root):
+	if node is TextureButton:
+			change_color(color,node)
+	for childNode in node.get_children():
+		change_buttons_color(color,childNode)
+
+
+
+func change_color(color:String,node:TextureButton):
+	var color_number:int
+	match color:
+		"green":
+			color_number = 0
+		"magent":
+			color_number = 1
+		"blue":
+			color_number = 2
+		"yellow":
+			color_number = 3
+		_:
+			color_number = 4
+	node.texture_normal = button_normal[color_number]
+	node.texture_pressed = button_pressed[color_number]
+
+func change_main_color(color):
+	var color_number:int
+	match color:
+		"green":
+			color_number = 0
+		"magent":
+			color_number = 1
+		"blue":
+			color_number = 2
+		"yellow":
+			color_number = 3
+		_:
+			color_number = 4
+	main_section.texture = main_section_colors[color_number]
