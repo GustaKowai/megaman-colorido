@@ -1,16 +1,18 @@
 [gd_scene format=3 uid="uid://cwlf4vwjc7xtf"]
 
 [ext_resource type="FontFile" uid="uid://duxnvkfd43jky" path="res://UI/Fonts/upheavtt.ttf" id="1_bqwea"]
+[ext_resource type="Texture2D" uid="uid://df0nhl31qsh44" path="res://Sprites/UI/Menu/gray_button.png" id="2_5hjit"]
 [ext_resource type="Script" uid="uid://diejcfpguvnop" path="res://UI/Menu/master_slider.gd" id="2_xet65"]
-[ext_resource type="Texture2D" uid="uid://bdr76h1k5v38e" path="res://Sprites/UI/Menu/checkbox_checked.png" id="3_j2jce"]
-[ext_resource type="Texture2D" uid="uid://dadm4qndae5p5" path="res://Sprites/UI/Menu/checkbox_unchecked.png" id="3_xquk8"]
+[ext_resource type="Texture2D" uid="uid://dtpbldglgv8dc" path="res://Sprites/UI/Menu/newcheckbox_checked.png" id="3_j2jce"]
+[ext_resource type="Texture2D" uid="uid://dalmmujh3bge7" path="res://Sprites/UI/Menu/gray_button_pressed.png" id="3_pqhrq"]
+[ext_resource type="Texture2D" uid="uid://c2b231sjnbd8" path="res://Sprites/UI/Menu/button_focus.png" id="4_pqhrq"]
+[ext_resource type="Texture2D" uid="uid://bwuut77ffe12t" path="res://Sprites/UI/Menu/newcheckbox.png" id="4_pvmhy"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_o0pvp"]
 font = ExtResource("1_bqwea")
 font_size = 80
 
-[node name="Options_menu" type="Control" unique_id=941874461]
-layout_mode = 3
+[node name="Options_menu" type="TextureRect" unique_id=1042435096]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -42,12 +44,30 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 12
 
-[node name="back_button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=10112583]
+[node name="back_button" type="TextureButton" parent="MarginContainer/VBoxContainer" unique_id=1429800651]
 layout_mode = 2
 offset_transform_enabled = true
+texture_normal = ExtResource("2_5hjit")
+texture_pressed = ExtResource("3_pqhrq")
+texture_focused = ExtResource("4_pqhrq")
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/back_button" unique_id=433289023]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -87.0
+offset_top = -30.619999
+offset_right = 87.0
+offset_bottom = 14.380001
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("1_bqwea")
-theme_override_font_sizes/font_size = 64
-text = "Voltar"
+theme_override_font_sizes/font_size = 49
+text = "voltar"
+horizontal_alignment = 1
 
 [node name="master volume" type="VBoxContainer" parent="." unique_id=129211927]
 layout_mode = 0
@@ -75,22 +95,22 @@ bus_name = "Master"
 
 [node name="CheckBox" type="CheckBox" parent="." unique_id=912795425]
 layout_mode = 0
-offset_left = 571.0
+offset_left = 570.0
 offset_top = 325.0
-offset_right = 624.0
-offset_bottom = 378.0
+offset_right = 611.0
+offset_bottom = 383.0
 theme_override_icons/checked = ExtResource("3_j2jce")
-theme_override_icons/unchecked = ExtResource("3_xquk8")
+theme_override_icons/unchecked = ExtResource("4_pvmhy")
 button_pressed = true
 
 [node name="CheckBox2" type="CheckBox" parent="." unique_id=650438118]
 layout_mode = 0
 offset_left = 570.0
-offset_top = 377.0
-offset_right = 623.0
+offset_top = 382.0
+offset_right = 610.0
 offset_bottom = 430.0
 theme_override_icons/checked = ExtResource("3_j2jce")
-theme_override_icons/unchecked = ExtResource("3_xquk8")
+theme_override_icons/unchecked = ExtResource("4_pvmhy")
 button_pressed = true
 
 [node name="label_fullscreen" type="Label" parent="." unique_id=1111356327]

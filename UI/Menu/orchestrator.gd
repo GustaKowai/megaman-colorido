@@ -3,8 +3,10 @@ extends Node
 @onready var main_menu = $Main_menu
 @onready var options_menu = $Options_menu
 @onready var check_box: CheckBox = $Options_menu/CheckBox
-@export var start_button: Button
-@export var back_button: Button
+@onready var start_button: TextureButton = $Main_menu/VBoxContainer/start_button
+@onready var back_button: TextureButton = $Options_menu/MarginContainer/VBoxContainer/back_button
+
+
 
 
 @export 

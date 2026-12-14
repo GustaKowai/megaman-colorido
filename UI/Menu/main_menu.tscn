@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://bj74olm7oably"]
 
 [ext_resource type="FontFile" uid="uid://duxnvkfd43jky" path="res://UI/Fonts/upheavtt.ttf" id="1_ws2sk"]
+[ext_resource type="Texture2D" uid="uid://df0nhl31qsh44" path="res://Sprites/UI/Menu/gray_button.png" id="2_4hclx"]
+[ext_resource type="Texture2D" uid="uid://dalmmujh3bge7" path="res://Sprites/UI/Menu/gray_button_pressed.png" id="3_wrubb"]
+[ext_resource type="Texture2D" uid="uid://c2b231sjnbd8" path="res://Sprites/UI/Menu/button_focus.png" id="4_fmybh"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ahknw"]
 font = ExtResource("1_ws2sk")
@@ -30,20 +33,74 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 theme_override_constants/separation = 39
 
-[node name="start_button" type="Button" parent="VBoxContainer" unique_id=740623059]
+[node name="start_button" type="TextureButton" parent="VBoxContainer" unique_id=1443138569]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("1_ws2sk")
-theme_override_font_sizes/font_size = 64
-text = "Jogar"
+texture_normal = ExtResource("2_4hclx")
+texture_pressed = ExtResource("3_wrubb")
+texture_focused = ExtResource("4_fmybh")
 
-[node name="options_button" type="Button" parent="VBoxContainer" unique_id=282305627]
-layout_mode = 2
+[node name="Label" type="Label" parent="VBoxContainer/start_button" unique_id=568770300]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -87.0
+offset_top = -30.619999
+offset_right = 87.0
+offset_bottom = 14.380001
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("1_ws2sk")
-theme_override_font_sizes/font_size = 64
-text = "Opções"
+theme_override_font_sizes/font_size = 49
+text = "jogar"
+horizontal_alignment = 1
 
-[node name="exit_button" type="Button" parent="VBoxContainer" unique_id=85360533]
+[node name="options_button" type="TextureButton" parent="VBoxContainer" unique_id=870200497]
 layout_mode = 2
+texture_normal = ExtResource("2_4hclx")
+texture_pressed = ExtResource("3_wrubb")
+texture_focused = ExtResource("4_fmybh")
+
+[node name="Label" type="Label" parent="VBoxContainer/options_button" unique_id=102514060]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -87.0
+offset_top = -30.619999
+offset_right = 87.0
+offset_bottom = 14.380001
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("1_ws2sk")
-theme_override_font_sizes/font_size = 64
-text = "Sair"
+theme_override_font_sizes/font_size = 49
+text = "opções"
+horizontal_alignment = 1
+
+[node name="exit_button" type="TextureButton" parent="VBoxContainer" unique_id=961982000]
+layout_mode = 2
+texture_normal = ExtResource("2_4hclx")
+texture_pressed = ExtResource("3_wrubb")
+texture_focused = ExtResource("4_fmybh")
+
+[node name="Label" type="Label" parent="VBoxContainer/exit_button" unique_id=1469365079]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -87.0
+offset_top = -30.619999
+offset_right = 87.0
+offset_bottom = 14.380001
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_ws2sk")
+theme_override_font_sizes/font_size = 49
+text = "sair"
+horizontal_alignment = 1

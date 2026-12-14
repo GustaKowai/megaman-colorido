@@ -1,12 +1,13 @@
 extends Window
-@onready var main_section: ColorRect = $Main_section
+@onready var main_section: TextureRect = $Main_section
 @onready var options_menu: Control = $Options_menu
 @onready var check_box: CheckBox = $Options_menu/CheckBox
 @onready var check_box_2: CheckBox = $Options_menu/CheckBox2
-@export var resume_button: Button
-@export var back_button: Button
+@onready var resume_button: TextureButton = $Main_section/resume_button
+@onready var back_button: TextureButton = $Options_menu/MarginContainer/VBoxContainer/back_button
 
 func _ready() -> void:
+	resume_button.grab_focus()
 	if DisplayServer.WINDOW_MODE_FULLSCREEN || DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN:
 		#check_box.toggle_mode = true
 		check_box.button_pressed = true

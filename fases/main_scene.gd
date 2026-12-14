@@ -6,7 +6,7 @@ var current_level:Node2D
 
 @export var level_list:Array[PackedScene]
 var current_level_number:int = 0
-@export var resume_button: Button
+@onready var resume_button: TextureButton = $Pause_menu/Main_section/resume_button
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
