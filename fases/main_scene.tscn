@@ -29,6 +29,7 @@ level_list = Array[PackedScene]([ExtResource("6_c4i2l"), ExtResource("4_mx8uv"),
 oversampling_override = 1.0
 initial_position = 1
 size = Vector2i(300, 200)
+visible = false
 unresizable = true
 borderless = true
 
