@@ -47,6 +47,7 @@ size_flags_vertical = 12
 [node name="back_button" type="TextureButton" parent="MarginContainer/VBoxContainer" unique_id=1429800651]
 layout_mode = 2
 offset_transform_enabled = true
+focus_neighbor_bottom = NodePath("../../../master volume/master_slider")
 texture_normal = ExtResource("2_5hjit")
 texture_pressed = ExtResource("3_pqhrq")
 texture_focused = ExtResource("4_pqhrq")
@@ -87,6 +88,7 @@ text = "Master Volume"
 
 [node name="master_slider" type="HSlider" parent="master volume" unique_id=995798436]
 layout_mode = 2
+focus_neighbor_top = NodePath("../../MarginContainer/VBoxContainer/back_button")
 max_value = 1.0
 step = 0.01
 value = 1.0

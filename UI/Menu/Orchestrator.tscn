@@ -7,8 +7,6 @@
 
 [node name="Orchestrator" type="Node" unique_id=286638297]
 script = ExtResource("1_v5tbv")
-button_normal = Array[Texture2D]([null, null, null, null])
-button_pressed = Array[Texture2D]([null, null, null, null])
 
 [node name="Options_menu" parent="." unique_id=359546675 instance=ExtResource("2_v5tbv")]
 visible = false
@@ -20,6 +18,9 @@ focus_neighbor_right = NodePath("../../../master volume/master_slider")
 focus_neighbor_bottom = NodePath("../../../master volume/master_slider")
 focus_next = NodePath("../../../master volume/master_slider")
 focus_previous = NodePath("../../../label_pulo")
+
+[node name="master_slider" parent="Options_menu/master volume" parent_id_path=PackedInt32Array(359546675, 129211927) index="1" unique_id=995798436]
+focus_neighbor_top = NodePath("../../MarginContainer/VBoxContainer/back_button")
 
 [node name="Main_menu" parent="." unique_id=644176744 instance=ExtResource("1_v0182")]
 anchors_preset = 0
@@ -36,6 +37,9 @@ focus_neighbor_right = NodePath("../options_button")
 focus_neighbor_bottom = NodePath("../options_button")
 focus_next = NodePath("../options_button")
 focus_previous = NodePath("../exit_button")
+
+[node name="exit_button" parent="Main_menu/VBoxContainer" parent_id_path=PackedInt32Array(644176744, 1455635306) index="2" unique_id=961982000]
+focus_neighbor_bottom = NodePath("../start_button")
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1306567199]
 stream = ExtResource("4_7y12v")
