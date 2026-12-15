@@ -31,9 +31,9 @@ shader_parameter/static_noise_intensity = 0.06
 shader_parameter/aberration = 4.7499999933364734e-08
 shader_parameter/brightness = 2.0
 shader_parameter/discolor = false
-shader_parameter/warp_amount = 0.2010000095475
+shader_parameter/warp_amount = 0.0
 shader_parameter/clip_warp = true
-shader_parameter/vignette_intensity = 0.4
+shader_parameter/vignette_intensity = 0.0
 shader_parameter/vignette_opacity = 0.0
 
 [node name="backgroundMask" type="Node2D" unique_id=276954183]

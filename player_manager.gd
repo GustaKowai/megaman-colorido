@@ -15,7 +15,7 @@ signal change_UI_color #Usando em ui_jogador, emitido em protagonist
 signal update_avaiable_color(color:String)
 @warning_ignore("unused_signal")
 signal recovery_heal()
-var green_power:bool = true
+var green_power:bool = false
 var magent_power:bool = false
 var blue_power:bool = false
 var yellow_power:bool = false

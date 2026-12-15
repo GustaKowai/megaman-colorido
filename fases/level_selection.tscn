@@ -383,16 +383,16 @@ line_color = "vermelho"
 position = Vector2(31, 146)
 
 [node name="Color_power" parent="." unique_id=1565800654 instance=ExtResource("7_wula7")]
-position = Vector2(1539, 516)
+position = Vector2(1556, -60)
 power_color = "magent"
 
 [node name="Color_power2" parent="." unique_id=1565059723 instance=ExtResource("7_wula7")]
-position = Vector2(2240, 508)
+position = Vector2(2257, -68)
 power_color = "blue"
 
 [node name="Color_power3" parent="." unique_id=2097095504 instance=ExtResource("7_wula7")]
-position = Vector2(2947, 503)
+position = Vector2(2964, -73)
 power_color = "yellow"
 
 [node name="Color_power4" parent="." unique_id=908583324 instance=ExtResource("7_wula7")]
-position = Vector2(818, 501)
+position = Vector2(835, -75)

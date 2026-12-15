@@ -295,10 +295,7 @@ size = Vector2(32, 32)
 [node name="Disquete" type="AnimatedSprite2D" unique_id=1660121172]
 z_index = -1
 sprite_frames = SubResource("SpriteFrames_hgjhj")
-animation = &"collected"
 autoplay = "default"
-frame = 50
-frame_progress = 1.0
 script = ExtResource("2_l20fm")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=2113028788]
@@ -311,5 +308,5 @@ shape = SubResource("RectangleShape2D_hgjhj")
 stream = ExtResource("3_l6nlw")
 volume_db = 10.0
 
-[connection signal="animation_changed" from="." to="." method="_on_animation_changed"]
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

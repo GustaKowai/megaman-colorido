@@ -42,4 +42,4 @@ func change_color(notif_color,target):
 		"vermelho":
 			target.modulate = Color(Color(1.825, 0.0, 0.0, 1.0))
 			label.modulate = Color(Color(1.825, 0.0, 0.0, 1.0))
-			box.texture = box_color[0]
+			box.texture = box_color[5]

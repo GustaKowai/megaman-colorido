@@ -110,7 +110,6 @@ offset_right = 611.0
 offset_bottom = 383.0
 theme_override_icons/checked = ExtResource("3_j2jce")
 theme_override_icons/unchecked = ExtResource("4_pvmhy")
-button_pressed = true
 
 [node name="CheckBox2" type="CheckBox" parent="." unique_id=650438118]
 layout_mode = 0

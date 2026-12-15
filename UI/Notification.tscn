@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://b7ktgvmcjbf8c" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_pop_up.png" id="4_1vu40"]
 [ext_resource type="Texture2D" uid="uid://bibo5vixmwo5n" path="res://Sprites/UI/UI/NewUI/NewUI/blue_pop__up.png" id="5_4star"]
 [ext_resource type="Texture2D" uid="uid://cr6bksflng33j" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_pop_up.png" id="6_rbx54"]
+[ext_resource type="Texture2D" uid="uid://d2go1w6ix43xl" path="res://Sprites/UI/UI/NewUI/NewUI/red_pop_up.png" id="7_1vu40"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_e2r5q"]
 atlas = ExtResource("2_eodd8")
@@ -56,7 +57,7 @@ _data = {
 
 [node name="Overlay" type="CanvasLayer" unique_id=877182645]
 script = ExtResource("1_5pdn4")
-box_color = Array[Texture2D]([ExtResource("2_5pdn4"), ExtResource("3_cxagm"), ExtResource("4_1vu40"), ExtResource("5_4star"), ExtResource("6_rbx54")])
+box_color = Array[Texture2D]([ExtResource("2_5pdn4"), ExtResource("3_cxagm"), ExtResource("4_1vu40"), ExtResource("5_4star"), ExtResource("6_rbx54"), ExtResource("7_1vu40")])
 
 [node name="box" type="TextureRect" parent="." unique_id=1567658990]
 offset_left = -220.0

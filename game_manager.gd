@@ -20,7 +20,7 @@ var recorde_fase_disquete = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelh
 signal item_coletado
 
 # Fitas
-var fita_number_max = {"verde":4,"magenta":7,"azul":6,"amarelo":7,"vermelho":3}
+var fita_number_max = {"verde":4,"magenta":7,"azul":6,"amarelo":8,"vermelho":3}
 var fitas_coletados = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelho":0}
 var recorde_fase_fita = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelho":0}
 
