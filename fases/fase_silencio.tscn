@@ -3,16 +3,24 @@
 [ext_resource type="PackedScene" uid="uid://ygtxmot352ec" path="res://UI/ui_jogador.tscn" id="1_xol2f"]
 [ext_resource type="Script" uid="uid://c04nnjx582b50" path="res://misc/camera_2d.gd" id="2_efggn"]
 [ext_resource type="PackedScene" uid="uid://unvhyjtqpd54" path="res://enemies/inimigo_atira.tscn" id="3_4ages"]
-[ext_resource type="Texture2D" uid="uid://ca0blee2ghsqo" path="res://Sprites/sol.png" id="3_vo88v"]
-[ext_resource type="Texture2D" uid="uid://cdf5yf1ah1fis" path="res://Sprites/montanha.png" id="4_b6fnc"]
 [ext_resource type="Texture2D" uid="uid://cf1h6qoaun33d" path="res://Sprites/dhb1jbx-b8a645c3-7f45-4aef-b43a-7cc4fa6fe703.png" id="5_6de2u"]
 [ext_resource type="Texture2D" uid="uid://brlukan5crfad" path="res://Sprites/tileset/tileset_complet_2.png" id="6_glkrn"]
 [ext_resource type="PackedScene" uid="uid://bl6v8q8705nla" path="res://protagonista.tscn" id="7_t0cle"]
 [ext_resource type="Texture2D" uid="uid://blvn3g5tjopqp" path="res://Sprites/tileset/tileset_complet_2_-_Copia.png" id="8_ubghy"]
+[ext_resource type="PackedScene" uid="uid://bilvqwqsyop7v" path="res://itens/fita_cassete.tscn" id="9_fee7f"]
 [ext_resource type="Texture2D" uid="uid://bp1rv6n6j82yg" path="res://Sprites/tileset/tileset_luzes.png" id="9_g3wqc"]
+[ext_resource type="PackedScene" uid="uid://ddmr0usbcxq4e" path="res://misc/breakable_wall.tscn" id="10_0pvgc"]
 [ext_resource type="PackedScene" uid="uid://b7kwscd8pe5c2" path="res://misc/exit.tscn" id="10_tjoqr"]
+[ext_resource type="PackedScene" uid="uid://c8tfoclidipp3" path="res://itens/disquete.tscn" id="10_xol2f"]
+[ext_resource type="PackedScene" uid="uid://8g8j3065x1nc" path="res://itens/heal_charge.tscn" id="11_efggn"]
 [ext_resource type="Script" uid="uid://c8lgnqwadv5ie" path="res://estados/damage_area.gd" id="13_j564f"]
+[ext_resource type="PackedScene" uid="uid://f38qtl5lxfan" path="res://itens/color_power.tscn" id="13_xorsj"]
 [ext_resource type="PackedScene" uid="uid://bpaj5og7nhi1j" path="res://enemies/inimigo_apenas_anda.tscn" id="14_7w85l"]
+[ext_resource type="PackedScene" uid="uid://c21dblv0un4ed" path="res://enemies/enemy_mummy.tscn" id="17_8ffj5"]
+[ext_resource type="PackedScene" uid="uid://c8mmy5stagu6n" path="res://enemies/enemy_spawner.tscn" id="17_ys1o3"]
+[ext_resource type="PackedScene" uid="uid://c7jjd16y7khes" path="res://enemies/enemy_broca.tscn" id="18_8ffj5"]
+[ext_resource type="PackedScene" uid="uid://dvf2ot0r8cb53" path="res://misc/enemy_despawner.tscn" id="19_8ffj5"]
+[ext_resource type="PackedScene" uid="uid://d4gex2fpopvq3" path="res://laser_damage.tscn" id="22_xol2f"]
 [ext_resource type="PackedScene" uid="uid://msmtxba6mxv0" path="res://enemies/inimigo_atira_parabola.tscn" id="23_efggn"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
@@ -21,12 +29,6 @@ glow_enabled = true
 glow_intensity = 2.87
 glow_strength = 1.26
 glow_hdr_threshold = 1.25
-
-[sub_resource type="Gradient" id="Gradient_a5kn8"]
-colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture1D" id="GradientTexture1D_g6jd5"]
-gradient = SubResource("Gradient_a5kn8")
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_5vw27"]
 polygon = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -2609,78 +2611,212 @@ environment = SubResource("Environment_2lcb2")
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=97260851]
 color = Color(0.6775668, 0.6775668, 0.6775668, 1)
 
-[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=413834504]
-scroll_offset = Vector2(-1090, 155)
-repeat_size = Vector2(1152, 0)
-repeat_times = 2
-
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D3" unique_id=336340635]
-position = Vector2(1668, 162)
-scale = Vector2(4.568359, 638.99994)
-texture = SubResource("GradientTexture1D_g6jd5")
-
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1423745219]
-scroll_scale = Vector2(0, 1)
-
-[node name="Sol" type="Sprite2D" parent="Parallax2D" unique_id=671824561]
-modulate = Color(1.3389019, 0, 0.075604014, 1)
-position = Vector2(621, 314.00003)
-scale = Vector2(0.9265625, 0.9265625)
-texture = ExtResource("3_vo88v")
-
-[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=2141399371]
-scroll_scale = Vector2(0.8, 1)
-scroll_offset = Vector2(-22, 51)
-repeat_size = Vector2(800, 0)
-repeat_times = 3
-
-[node name="Montanha" type="Sprite2D" parent="Parallax2D2" unique_id=1993104356]
-modulate = Color(1.6411257, 0.4436731, 0.34945312, 1)
-position = Vector2(580, 456)
-texture = ExtResource("4_b6fnc")
-
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=588552261]
+visible = false
 modulate = Color(2.638209, 0, 0, 1)
 tile_set = SubResource("TileSet_qp2o8")
 
 [node name="Protagonista" parent="." unique_id=1014654085 instance=ExtResource("7_t0cle")]
 light_mask = 2
-position = Vector2(36, 139)
+position = Vector2(29, 127)
+
+[node name="Color_power" parent="." unique_id=1565800654 instance=ExtResource("13_xorsj")]
+position = Vector2(-603, 120)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+power_color = "magent"
+
+[node name="Color_power2" parent="." unique_id=1309083742 instance=ExtResource("13_xorsj")]
+position = Vector2(-601, 116)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+power_color = "blue"
+
+[node name="Color_power3" parent="." unique_id=60580774 instance=ExtResource("13_xorsj")]
+position = Vector2(-601, 121)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+power_color = "yellow"
+
+[node name="Color_power4" parent="." unique_id=890491821 instance=ExtResource("13_xorsj")]
+position = Vector2(-603, 122)
+rotation = -3.1415925
+scale = Vector2(1, -1)
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1963129842]
+visible = false
 modulate = Color(1, 0, 0, 1)
 tile_set = SubResource("TileSet_hgjhj")
 
 [node name="TileMapLayer3" type="TileMapLayer" parent="." unique_id=423916678]
 modulate = Color(2.253293, 0, 0, 1)
-tile_map_data = PackedByteArray("AAABAAUAAAACAAAAAAAAAAUAAAAAAAAAAAABAAYAAAACAAEAAAAAAAYAAAAAAAEAAAABAAwAAAACAAEAAAABAAsAAAABAAEAAAABAAoAAAACAAEAAAABAAkAAAACAAEAAAABAAgAAAACAAEAAAABAAcAAAABAAEAAAAAAAwAAAAAAAEAAAAAAAsAAAAAAAEAAAAAAAoAAAAAAAEAAAAAAAkAAAAAAAEAAAAAAAgAAAAAAAEAAAAAAAcAAAAAAAEAAAABABMAAAACAAIAAAABABIAAAACAAEAAAABABEAAAACAAEAAAABABAAAAACAAEAAAABAA8AAAACAAEAAAABAA4AAAACAAEAAAABAA0AAAACAAEAAAAAABMAAAAAAAIAAAAAABIAAAAAAAEAAAAAABEAAAAAAAEAAAAAABAAAAAAAAEAAAAAAA8AAAAAAAEAAAAAAA4AAAAAAAEAAAAAAA0AAAAAAAEAAAAOABMAAAACAAIAAAANABMAAAABAAIAAAAMABMAAAABAAIAAAALABMAAAABAAIAAAAOABIAAAACAAEAAAANABIAAAABAAEAAAAMABIAAAABAAAAAAALABIAAAABAAAAAAAFAAUAAAACAAMAAAAEAAUAAAAAAAMAAAADAAcAAAACAAMAAAACAAcAAAABAAMAAAAMAAUAAAABAAAAAAALAAUAAAAAAAEAAAAXAAUAAAABAAAAAAAWAAUAAAABAAAAAAAVAAUAAAABAAAAAAAUAAUAAAABAAAAAAATAAUAAAABAAAAAAASAAUAAAABAAAAAAARAAUAAAABAAAAAAAQAAUAAAABAAAAAAAPAAUAAAABAAAAAAAOAAUAAAABAAAAAAANAAUAAAABAAAAAAALAAQAAAAFAAMAAAALAAMAAAAEAAMAAAALAAEAAAACAAIAAAALAAAAAAACAAEAAAALAP//AAACAAAAAAALAA0AAAACAAEAAAALAAwAAAACAAEAAAALAAYAAAAAAAEAAAALAA8AAAACAAIAAAALAA4AAAACAAEAAAAIAAgAAAACAAMAAAAOAAwAAAACAAMAAAALAAsAAAACAAEAAAANAAwAAAAAAAMAAAALAAcAAAAAAAIAAAALAAoAAAAEAAMAAAAMAAgAAAADAAMAAAAMAAcAAAABAAEAAAAHAAcAAAAEAAMAAAAHAAgAAAAAAAIAAAAKAAEAAAABAAIAAAAKAAAAAAABAAEAAAAKAP//AAABAAAAAAAJAAEAAAABAAIAAAAJAAAAAAABAAEAAAAJAP//AAABAAAAAAAIAAEAAAABAAIAAAAIAAAAAAABAAEAAAAIAP//AAABAAAAAAAHAAEAAAABAAIAAAAHAAAAAAABAAEAAAAHAP//AAABAAAAAAAGAAEAAAABAAIAAAAGAAAAAAABAAEAAAAGAP//AAABAAAAAAAFAAEAAAABAAIAAAAFAAAAAAABAAEAAAAFAP//AAABAAAAAAAEAAEAAAAAAAIAAAAEAAAAAAAAAAEAAAAEAP//AAAAAAAAAAACAAsAAAACAAMAAAAKABIAAAABAAAAAAAJABIAAAABAAAAAAAOAA8AAAACAAAAAAANAA8AAAAAAAAAAAAOABEAAAACAAEAAAAOABAAAAACAAEAAAAKAAsAAAABAAAAAAAJAAsAAAAAAAAAAAAIAAwAAAABAAAAAAAHAAwAAAAAAAAAAAAGAA0AAAAAAAAAAAAFAA0AAAAAAAMAAAAIABIAAAABAAAAAAAHABIAAAABAAAAAAAHAA8AAAABAAIAAAAHAA4AAAABAAEAAAAHAA0AAAABAAEAAAAKAA8AAAABAAIAAAAKAA4AAAABAAEAAAAKAA0AAAABAAEAAAAKAAwAAAABAAEAAAAJAA8AAAABAAIAAAAJAA4AAAABAAEAAAAJAA0AAAABAAEAAAAJAAwAAAABAAEAAAAIAA8AAAABAAIAAAAIAA4AAAABAAEAAAAIAA0AAAABAAEAAAAGAA8AAAAAAAIAAAAGAA4AAAAAAAEAAAAGABIAAAAAAAAAAAASAAoAAAABAAMAAAARAAoAAAAAAAMAAAATAAoAAAABAAMAAAAWAAoAAAACAAMAAAAVAAoAAAABAAMAAAAUAAoAAAABAAMAAAAcAAoAAAACAAMAAAAbAAoAAAABAAMAAAAaAAoAAAAAAAMAAAAiAAoAAAACAAMAAAAhAAoAAAABAAMAAAAgAAoAAAAAAAMAAAAhAAcAAAABAAIAAAAgAAcAAAABAAIAAAAfAAcAAAABAAIAAAAeAAcAAAABAAIAAAAdAAcAAAABAAIAAAAcAAcAAAABAAIAAAAbAAcAAAABAAIAAAAaAAcAAAABAAIAAAAZAAcAAAABAAIAAAAYAAcAAAABAAIAAAAXAAcAAAABAAIAAAAWAAcAAAABAAIAAAAVAAcAAAABAAIAAAAUAAcAAAABAAIAAAATAAcAAAABAAIAAAASAAcAAAABAAIAAAAKABMAAAABAAIAAAAJABMAAAABAAIAAAAIABMAAAABAAIAAAAHABMAAAABAAIAAAAGABMAAAAAAAIAAAANABEAAAAAAAEAAAANABAAAAAAAAEAAAAiAAcAAAABAAIAAAAiAAYAAAABAAEAAAAiAAUAAAACAAAAAAAhAAYAAAABAAEAAAAhAAUAAAABAAAAAAAgAAYAAAABAAEAAAAgAAUAAAABAAAAAAAfAAYAAAABAAEAAAAfAAUAAAABAAAAAAAeAAYAAAABAAEAAAAeAAUAAAABAAAAAAAdAAYAAAABAAEAAAAdAAUAAAABAAAAAAAcAAYAAAABAAEAAAAcAAUAAAABAAAAAAAbAAYAAAABAAEAAAAbAAUAAAABAAAAAAAaAAYAAAABAAEAAAAaAAUAAAABAAAAAAAZAAYAAAABAAEAAAAZAAUAAAABAAAAAAAYAAYAAAABAAEAAAAYAAUAAAABAAAAAAAXAAYAAAABAAEAAAAWAAYAAAABAAEAAAAVAAYAAAABAAEAAAAUAAYAAAABAAEAAAATAAYAAAABAAEAAAASAAYAAAABAAEAAAARAAcAAAABAAIAAAARAAYAAAABAAEAAAAQAAcAAAABAAIAAAAQAAYAAAABAAEAAAAPAAcAAAABAAIAAAAPAAYAAAABAAEAAAAOAAcAAAABAAIAAAAOAAYAAAABAAEAAAANAAcAAAABAAIAAAANAAYAAAABAAEAAAAMAAYAAAABAAEAAAAwAAcAAAACAAIAAAAvAAcAAAABAAIAAAAuAAcAAAABAAIAAAAtAAcAAAABAAIAAAAsAAcAAAABAAIAAAArAAcAAAABAAIAAAAqAAcAAAABAAIAAAApAAcAAAABAAIAAAAoAAcAAAABAAIAAAAnAAcAAAABAAIAAAAmAAcAAAABAAIAAAAlAAcAAAABAAIAAAAkAAcAAAABAAIAAAAjAAcAAAABAAIAAAAwAAYAAAACAAAAAAAvAAYAAAABAAAAAAAuAAYAAAABAAAAAAAtAAYAAAABAAAAAAAsAAYAAAABAAAAAAArAAYAAAABAAAAAAAqAAYAAAABAAAAAAApAAYAAAABAAAAAAAoAAYAAAABAAAAAAAnAAYAAAABAAAAAAAmAAYAAAABAAAAAAAlAAYAAAABAAAAAAAkAAYAAAABAAAAAAAjAAYAAAABAAAAAAA=")
+tile_map_data = PackedByteArray("AAABAAUAAAACAAAAAAAAAAUAAAABAAAAAAABAAYAAAACAAEAAAAAAAYAAAABAAEAAAABAAwAAAACAAEAAAABAAsAAAABAAEAAAABAAoAAAACAAEAAAABAAkAAAACAAEAAAABAAgAAAACAAEAAAABAAcAAAABAAEAAAAAAAwAAAABAAEAAAAAAAsAAAABAAEAAAAAAAoAAAABAAEAAAAAAAkAAAABAAEAAAAAAAgAAAABAAEAAAAAAAcAAAABAAEAAAABABMAAAACAAIAAAABABIAAAACAAEAAAABABEAAAACAAEAAAABABAAAAACAAEAAAABAA8AAAACAAEAAAABAA4AAAACAAEAAAABAA0AAAACAAEAAAAAABMAAAAAAAIAAAAAABIAAAAAAAEAAAAAABEAAAAAAAEAAAAAABAAAAAAAAEAAAAAAA8AAAAAAAEAAAAAAA4AAAAAAAEAAAAAAA0AAAABAAEAAAAOABMAAAACAAIAAAANABMAAAABAAIAAAAMABMAAAABAAIAAAALABMAAAAAAAIAAAAOABIAAAACAAEAAAANABIAAAABAAEAAAAMABIAAAABAAAAAAALABIAAAAAAAAAAAAFAAUAAAACAAMAAAAEAAUAAAAAAAMAAAADAAcAAAACAAMAAAACAAcAAAABAAMAAAAMAAUAAAABAAAAAAALAAUAAAAAAAEAAAAXAAUAAAABAAAAAAAWAAUAAAABAAAAAAAVAAUAAAABAAAAAAAUAAUAAAABAAAAAAATAAUAAAABAAAAAAASAAUAAAABAAAAAAARAAUAAAABAAAAAAAQAAUAAAABAAAAAAAPAAUAAAABAAAAAAAOAAUAAAABAAAAAAANAAUAAAABAAAAAAALAAQAAAAFAAMAAAALAAMAAAAEAAMAAAALAAEAAAACAAIAAAALAAAAAAACAAEAAAALAP//AAACAAAAAAALAA0AAAACAAEAAAALAAwAAAACAAEAAAALAAYAAAAAAAEAAAALAA8AAAACAAIAAAALAA4AAAACAAEAAAAIAAgAAAACAAMAAAAOAAwAAAACAAMAAAALAAsAAAACAAEAAAANAAwAAAAAAAMAAAALAAcAAAAAAAIAAAALAAoAAAAEAAMAAAAMAAgAAAADAAMAAAAMAAcAAAABAAEAAAAHAAcAAAAEAAMAAAAHAAgAAAAAAAIAAAAKAAEAAAABAAIAAAAKAAAAAAABAAEAAAAKAP//AAABAAAAAAAJAAEAAAABAAIAAAAJAAAAAAABAAEAAAAJAP//AAABAAAAAAAIAAEAAAABAAIAAAAIAAAAAAABAAEAAAAIAP//AAABAAAAAAAHAAEAAAABAAIAAAAHAAAAAAABAAEAAAAHAP//AAABAAAAAAAGAAEAAAABAAIAAAAGAAAAAAABAAEAAAAGAP//AAABAAAAAAAFAAEAAAABAAIAAAAFAAAAAAABAAEAAAAFAP//AAABAAAAAAAEAAEAAAAAAAIAAAAEAAAAAAABAAEAAAAEAP//AAABAAAAAAACAAsAAAACAAMAAAAOAA8AAAACAAAAAAANAA8AAAAAAAAAAAAOABEAAAACAAEAAAAOABAAAAACAAEAAAAKAAsAAAABAAAAAAAJAAsAAAAAAAAAAAAIAAwAAAABAAAAAAAHAAwAAAAAAAAAAAAGAA0AAAAAAAAAAAAFAA0AAAAAAAMAAAAHAA8AAAABAAIAAAAHAA4AAAABAAEAAAAHAA0AAAABAAEAAAAKAA8AAAABAAIAAAAKAA4AAAABAAEAAAAKAA0AAAABAAEAAAAKAAwAAAABAAEAAAAJAA8AAAABAAIAAAAJAA4AAAABAAEAAAAJAA0AAAABAAEAAAAJAAwAAAABAAEAAAAIAA8AAAABAAIAAAAIAA4AAAABAAEAAAAIAA0AAAABAAEAAAAGAA8AAAAAAAIAAAAGAA4AAAAAAAEAAAAWAAoAAAACAAMAAAAVAAoAAAAAAAMAAAAcAAoAAAACAAMAAAAbAAoAAAABAAMAAAAaAAoAAAAAAAMAAAAhAAoAAAACAAMAAAAgAAoAAAAAAAAAAAAhAAcAAAABAAIAAAAgAAcAAAABAAIAAAAfAAcAAAABAAIAAAAeAAcAAAABAAIAAAAdAAcAAAABAAIAAAAcAAcAAAABAAIAAAAbAAcAAAABAAIAAAAaAAcAAAABAAIAAAAZAAcAAAABAAIAAAAYAAcAAAABAAIAAAAXAAcAAAABAAIAAAAWAAcAAAABAAIAAAAVAAcAAAABAAIAAAAUAAcAAAABAAIAAAATAAcAAAABAAIAAAASAAcAAAABAAIAAAANABEAAAAAAAEAAAANABAAAAAAAAEAAAAiAAcAAAABAAIAAAAiAAYAAAABAAEAAAAiAAUAAAABAAAAAAAhAAYAAAABAAEAAAAhAAUAAAABAAAAAAAgAAYAAAABAAEAAAAgAAUAAAABAAAAAAAfAAYAAAABAAEAAAAfAAUAAAABAAAAAAAeAAYAAAABAAEAAAAeAAUAAAABAAAAAAAdAAYAAAABAAEAAAAdAAUAAAABAAAAAAAcAAYAAAABAAEAAAAcAAUAAAABAAAAAAAbAAYAAAABAAEAAAAbAAUAAAABAAAAAAAaAAYAAAABAAEAAAAaAAUAAAABAAAAAAAZAAYAAAABAAEAAAAZAAUAAAABAAAAAAAYAAYAAAABAAEAAAAYAAUAAAABAAAAAAAXAAYAAAABAAEAAAAWAAYAAAABAAEAAAAVAAYAAAABAAEAAAAUAAYAAAABAAEAAAATAAYAAAABAAEAAAASAAYAAAABAAEAAAARAAcAAAABAAIAAAARAAYAAAABAAEAAAAQAAcAAAABAAIAAAAQAAYAAAABAAEAAAAPAAcAAAABAAIAAAAPAAYAAAABAAEAAAAOAAcAAAABAAIAAAAOAAYAAAABAAEAAAANAAcAAAABAAIAAAANAAYAAAABAAEAAAAMAAYAAAABAAEAAAAwAAcAAAACAAIAAAAvAAcAAAABAAIAAAAuAAcAAAABAAIAAAAtAAcAAAABAAIAAAAsAAcAAAABAAIAAAArAAcAAAABAAIAAAAqAAcAAAABAAIAAAApAAcAAAABAAIAAAAoAAcAAAABAAIAAAAnAAcAAAABAAIAAAAmAAcAAAABAAIAAAAlAAcAAAABAAIAAAAkAAcAAAABAAIAAAAjAAcAAAABAAIAAAAwAAYAAAACAAEAAAAvAAYAAAABAAEAAAAuAAYAAAABAAEAAAAtAAYAAAABAAEAAAAsAAYAAAABAAEAAAArAAYAAAABAAEAAAAqAAYAAAABAAEAAAApAAYAAAABAAEAAAAoAAYAAAABAAEAAAAnAAYAAAABAAEAAAAmAAYAAAABAAEAAAAlAAYAAAABAAEAAAAkAAYAAAABAAEAAAAjAAYAAAABAAEAAAAlAAoAAAAAAAAAAAAmAAoAAAABAAAAAAAmAAsAAAABAAEAAAAnAAsAAAABAAIAAAAnAAoAAAABAAAAAAAlAAsAAAAAAAEAAAAgAAsAAAAFAAMAAAAgAAwAAAAFAAMAAAAgAA0AAAADAAMAAAAhAA0AAAACAAMAAAAmAAwAAAACAAEAAAAmAA0AAAAFAAMAAAAmAA4AAAAFAAMAAAAlAAwAAAAAAAIAAAAlAA8AAAAAAAMAAAAmAA8AAAACAAMAAAAjABMAAAAAAAMAAAAkABMAAAACAAMAAAAnABMAAAAAAAMAAAAoABMAAAABAAMAAAAoAAsAAAABAAEAAAApAAsAAAACAAAAAAAtAAsAAAAAAAAAAAAuAAsAAAABAAMAAAAvAAsAAAACAAMAAAApAAwAAAABAAEAAAApAA0AAAAAAAEAAAApAA4AAAAFAAMAAAApAA8AAAAFAAMAAAApABAAAAAFAAMAAAApABEAAAAFAAMAAAApABIAAAAFAAMAAAApABMAAAACAAIAAAAoAA8AAAAAAAMAAAAoAAoAAAACAAAAAAAoAAwAAAAAAAIAAABGAA8AAAAGAAAAAAArAAgAAAAFAAMAAAArAAkAAAADAAMAAAAqAAwAAAABAAAAAAArAAwAAAABAAMAAAAsAAwAAAABAAMAAAAqAA0AAAACAAIAAAAtAAwAAAACAAMAAABPAAkAAAAEAAMAAABPAAoAAAAFAAMAAABPAAsAAAAFAAMAAABPAAwAAAAFAAMAAABPAA0AAAAFAAMAAABPAA4AAAAFAAMAAABPAA8AAAAFAAMAAABPABAAAAAFAAMAAABPABEAAAAFAAMAAABQABEAAAAEAAMAAABQABIAAAACAAEAAABQABMAAAACAAIAAABPABMAAAAAAAIAAABPABIAAAAAAAEAAABYAAIAAAAEAAMAAABYAAMAAAAFAAMAAABYAAQAAAAFAAMAAABYAAUAAAAFAAMAAABYAAYAAAADAAMAAABVAAMAAAAFAAMAAABVAAQAAAAFAAMAAABVAAUAAAAFAAMAAABVAAYAAAAFAAMAAABVAAcAAAAFAAMAAABVAAgAAAAFAAMAAABVAAkAAAADAAMAAABVAA4AAAAEAAMAAABVAA8AAAAFAAMAAABVABAAAAAFAAMAAABVABEAAAAFAAMAAABVABIAAAAFAAMAAABVABMAAAADAAMAAABQAA4AAAACAAMAAABcABAAAAABAAMAAABbABAAAAAAAAMAAABdABAAAAABAAMAAABeABAAAAACAAMAAABWAAkAAAACAAMAAABZAAYAAAACAAMAAABZAAMAAAACAAMAAABWAAYAAAACAAMAAABoABAAAAAGAAAAAABYAP//AAABAAMAAABZAP//AAABAAMAAABaAP//AAABAAMAAABXAP//AAABAAMAAABWAP//AAABAAMAAABVAP//AAABAAMAAABUAP//AAABAAMAAABTAP//AAABAAMAAABSAP//AAABAAMAAABRAP//AAABAAMAAABbAP//AAABAAMAAABcAP//AAACAAMAAABQAP//AAABAAMAAABPAP//AAABAAMAAABOAP//AAABAAMAAABNAP//AAABAAMAAABMAP//AAABAAMAAABLAP//AAAAAAMAAABnAAoAAAACAAMAAABpAAcAAAAEAAMAAABpAAgAAAAFAAMAAABpAAkAAAAFAAMAAABpAAoAAAAFAAMAAABpAAsAAAAAAAIAAABXAAoAAAAAAAMAAABYAAoAAAABAAMAAABZAAoAAAABAAMAAABaAAoAAAABAAMAAABbAAoAAAABAAMAAABcAAoAAAABAAMAAABdAAoAAAABAAMAAABeAAoAAAABAAMAAABfAAoAAAABAAMAAABgAAoAAAABAAMAAABhAAoAAAABAAMAAABiAAoAAAABAAMAAABjAAoAAAABAAMAAABkAAoAAAABAAMAAABlAAoAAAABAAMAAABmAAoAAAABAAMAAABUAAIAAAABAAMAAABTAAIAAAABAAMAAABSAAIAAAABAAMAAABRAAIAAAABAAMAAABQAAIAAAABAAMAAABPAAIAAAABAAMAAABOAAIAAAABAAMAAABNAAIAAAABAAMAAABMAAIAAAABAAMAAABLAAIAAAABAAMAAABKAAIAAAABAAMAAABJAAIAAAABAAMAAABIAAIAAAABAAMAAABHAAIAAAABAAMAAABGAAIAAAABAAMAAABFAAIAAAABAAMAAABEAAIAAAABAAMAAABDAAIAAAABAAMAAABCAAIAAAABAAMAAABBAAIAAAABAAMAAABAAAIAAAABAAMAAAA/AAIAAAABAAMAAAA+AAIAAAABAAMAAAA9AAIAAAABAAMAAAA8AAIAAAABAAMAAAA7AAIAAAABAAMAAAA6AAIAAAABAAMAAAA5AAIAAAABAAMAAAA4AAIAAAABAAMAAAA3AAIAAAABAAMAAAA2AAIAAAABAAMAAAA1AAIAAAABAAMAAAA0AAIAAAABAAMAAAAzAAIAAAABAAMAAAAyAAIAAAABAAMAAAAxAAIAAAABAAMAAAAwAAIAAAABAAAAAAAvAAIAAAAAAAAAAAAvAAMAAAAAAAEAAAAvAAQAAAAAAAEAAAAvAAUAAAABAAEAAAAwAAUAAAACAAEAAAAwAAQAAAACAAEAAAAwAAMAAAABAAEAAAAjAAUAAAABAAAAAAAkAAUAAAABAAAAAAAlAAUAAAABAAAAAAAmAAUAAAABAAAAAAAnAAUAAAABAAAAAAAoAAUAAAABAAAAAAApAAUAAAABAAAAAAAqAAUAAAABAAAAAAArAAUAAAABAAAAAAAsAAUAAAABAAAAAAAtAAUAAAABAAAAAAAuAAUAAAABAAAAAAADAP//AAABAAAAAAACAP//AAABAAAAAAABAP//AAABAAAAAAAAAP//AAABAAAAAAADAAAAAAABAAIAAAACAAAAAAABAAIAAAABAAAAAAABAAIAAAAAAAAAAAABAAIAAAD/////AAABAAAAAAD//wAAAAABAAEAAAD+/wAAAAAAAAEAAAD+/wEAAAAAAAEAAAD+/wIAAAAAAAEAAAD//wEAAAACAAEAAAD//wIAAAACAAEAAAD//wMAAAACAAEAAAD//wQAAAABAAEAAAD//wUAAAABAAEAAAD+/wUAAAAAAAEAAAD+/wQAAAAAAAEAAAD+/wMAAAAAAAEAAAD+////AAAAAAAAAAD//wYAAAABAAEAAAD+/wYAAAAAAAEAAAD+/wcAAAAAAAEAAAD//wcAAAABAAEAAAD//wgAAAABAAEAAAD//wkAAAABAAEAAAD//woAAAABAAEAAAD+/wkAAAAAAAEAAAD+/wgAAAAAAAEAAAD+/woAAAAAAAEAAAD+/wsAAAAAAAEAAAD+/wwAAAAAAAEAAAD//wsAAAABAAEAAAD//wwAAAABAAEAAAD//w0AAAABAAIAAAD+/w0AAAAAAAIAAABVAAIAAAACAAAAAACMABEAAAAAAAMAAACNABEAAAACAAMAAACCAA0AAAAGAAAAAABqAAsAAAABAAMAAABrAAsAAAABAAMAAABsAAsAAAACAAAAAABsAAwAAAAFAAMAAABsAA0AAAAFAAMAAABsAA4AAAAFAAMAAABsAA8AAAAFAAMAAABsABAAAAAFAAMAAABsABEAAAAFAAMAAABsABIAAAAFAAMAAABsABMAAAAFAAMAAABsABQAAAAFAAMAAABsABUAAAADAAMAAAB6AAsAAAAGAAAAAACGAA8AAAAGAAAAAACYABEAAAAAAAMAAACZABEAAAABAAMAAACaABEAAAACAAMAAAA=")
 tile_set = SubResource("TileSet_hgjhj")
 
-[node name="Exits" type="Node2D" parent="." unique_id=450931159]
-visible = false
+[node name="Coletaveis" type="Node2D" parent="." unique_id=1094815110]
+position = Vector2(993, 586)
 
-[node name="Exit" parent="Exits" unique_id=1854873059 instance=ExtResource("10_tjoqr")]
-position = Vector2(2884, 509)
+[node name="fita_cassete" parent="Coletaveis" unique_id=1660121172 instance=ExtResource("9_fee7f")]
+position = Vector2(301, -121)
+fita_color = "magenta"
+metadata/_scene_painted = true
 
-[node name="InimigoApenasAnda" parent="." unique_id=1041181229 instance=ExtResource("14_7w85l")]
+[node name="fita_cassete2" parent="Coletaveis" unique_id=202785492 instance=ExtResource("9_fee7f")]
+position = Vector2(1041, -278)
+fita_color = "magenta"
+metadata/_scene_painted = true
+
+[node name="fita_cassete3" parent="Coletaveis" unique_id=2122541249 instance=ExtResource("9_fee7f")]
+position = Vector2(1776, -409)
+fita_color = "magenta"
+metadata/_scene_painted = true
+
+[node name="Disquete" parent="Coletaveis" unique_id=858348281 instance=ExtResource("10_xol2f")]
+position = Vector2(-558, -449)
+disquete_color = "magenta"
+
+[node name="Disquete2" parent="Coletaveis" unique_id=1680789337 instance=ExtResource("10_xol2f")]
+position = Vector2(3539, -313)
+disquete_color = "magenta"
+
+[node name="heal_charge" parent="Coletaveis" unique_id=1314093958 instance=ExtResource("11_efggn")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(-549, -137)
+collision_mask = 4
+
+[node name="heal_charge2" parent="Coletaveis" unique_id=1008843196 instance=ExtResource("11_efggn")]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(520, -262)
+collision_mask = 4
+
+[node name="wall" type="Node2D" parent="." unique_id=629348928]
+modulate = Color(1.825, 0, 1.231, 1)
+position = Vector2(448, -96)
+
+[node name="breakableWall3" parent="wall" unique_id=1853174996 instance=ExtResource("10_0pvgc")]
+position = Vector2(256, 384)
+tile_map_data = PackedByteArray("AAAAAAAAAAAFAAMAAAAAAP//AAAFAAMAAAAAAAEAAAACAAIAAAAAAP7/AAABAAIAAAA=")
+metadata/_scene_painted = true
+
+[node name="breakableWall4" parent="wall" unique_id=1620864349 instance=ExtResource("10_0pvgc")]
+position = Vector2(384, 352)
+tile_map_data = PackedByteArray("AAAAAAAAAAAFAAMAAAAAAP//AAABAAIAAAAAAAEAAAAFAAMAAAAAAAIAAAAAAAIAAAA=")
+metadata/_scene_painted = true
+
+[node name="breakableWall6" parent="wall" unique_id=237779031 instance=ExtResource("10_0pvgc")]
+position = Vector2(4032, 352)
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAEAAAAAAAEAAAAAAAIAAAABAAAAAAABAAEAAAABAAEAAAABAAIAAAACAAAAAAACAAEAAAACAAEAAAACAAIAAAAAAP//AAAAAAAAAAABAP//AAABAAAAAAACAP//AAACAAAAAAA=")
+metadata/_scene_painted = true
+
+[node name="breakableWall5" parent="wall" unique_id=1415143195 instance=ExtResource("10_0pvgc")]
+position = Vector2(2272, 128)
+tile_map_data = PackedByteArray("AAAAAAAAAAACAAEAAAAAAAEAAAACAAIAAAD//wEAAAABAAEAAAAAAP//AAACAAEAAAAAAP7/AAAFAAIAAAD/////AAABAAEAAAD//wAAAAABAAEAAADt/wEAAAABAAIAAADu/wEAAAABAAIAAADv/wEAAAABAAIAAADw/wEAAAABAAIAAADx/wEAAAABAAIAAADy/wEAAAABAAIAAADz/wEAAAABAAIAAAD0/wEAAAABAAIAAAD1/wEAAAABAAIAAAD2/wEAAAABAAIAAAD3/wEAAAABAAIAAAD4/wEAAAABAAIAAAD5/wEAAAABAAIAAAD6/wEAAAABAAIAAAD7/wEAAAABAAIAAAD8/wEAAAABAAIAAAD9/wEAAAABAAIAAAD+/wEAAAABAAIAAADa/wEAAAAAAAIAAADb/wEAAAABAAIAAADc/wEAAAABAAIAAADd/wEAAAABAAIAAADe/wEAAAABAAIAAADf/wEAAAABAAIAAADg/wEAAAABAAIAAADh/wEAAAABAAIAAADi/wEAAAABAAIAAADj/wEAAAABAAIAAADk/wEAAAABAAIAAADl/wEAAAABAAIAAADm/wEAAAABAAIAAADn/wEAAAABAAIAAADo/wEAAAABAAIAAADp/wEAAAABAAIAAADq/wEAAAABAAIAAADr/wEAAAABAAIAAADs/wEAAAABAAIAAADa//7/AAAAAAAAAADa////AAAAAAEAAADa/wAAAAAAAAEAAADb//7/AAABAAAAAADb////AAABAAEAAADb/wAAAAABAAEAAADc//7/AAABAAAAAADc////AAABAAEAAADc/wAAAAABAAEAAADd//7/AAABAAAAAADd////AAABAAEAAADd/wAAAAABAAEAAADe//7/AAABAAAAAADe////AAABAAEAAADe/wAAAAABAAEAAADf//7/AAABAAAAAADf////AAABAAEAAADf/wAAAAABAAEAAADg//7/AAABAAAAAADg////AAABAAEAAADg/wAAAAABAAEAAADh//7/AAABAAAAAADh////AAABAAEAAADh/wAAAAABAAEAAADi//7/AAABAAAAAADi////AAABAAEAAADi/wAAAAABAAEAAADj//7/AAABAAAAAADj////AAABAAEAAADj/wAAAAABAAEAAADk//7/AAABAAAAAADk////AAABAAEAAADk/wAAAAABAAEAAADl//7/AAABAAAAAADl////AAABAAEAAADl/wAAAAABAAEAAADm//7/AAABAAAAAADm////AAABAAEAAADm/wAAAAABAAEAAADn//7/AAABAAAAAADn////AAABAAEAAADn/wAAAAABAAEAAADo//7/AAABAAAAAADo////AAABAAEAAADo/wAAAAABAAEAAADp//7/AAABAAAAAADp////AAABAAEAAADp/wAAAAABAAEAAADq//7/AAABAAAAAADq////AAABAAEAAADq/wAAAAABAAEAAADr//7/AAABAAAAAADr////AAABAAEAAADr/wAAAAABAAEAAADs//7/AAABAAAAAADs////AAABAAEAAADs/wAAAAABAAEAAADt//7/AAABAAAAAADt////AAABAAEAAADt/wAAAAABAAEAAADu//7/AAABAAAAAADu////AAABAAEAAADu/wAAAAABAAEAAADv//7/AAABAAAAAADv////AAABAAEAAADv/wAAAAABAAEAAADw//7/AAABAAAAAADw////AAABAAEAAADw/wAAAAABAAEAAADx//7/AAABAAAAAADx////AAABAAEAAADx/wAAAAABAAEAAADy//7/AAABAAAAAADy////AAABAAEAAADy/wAAAAABAAEAAADz//7/AAABAAAAAADz////AAABAAEAAADz/wAAAAABAAEAAAD0//7/AAABAAAAAAD0////AAABAAEAAAD0/wAAAAABAAEAAAD1//7/AAABAAAAAAD1////AAABAAEAAAD1/wAAAAABAAEAAAD2//7/AAABAAAAAAD2////AAABAAEAAAD2/wAAAAABAAEAAAD3//7/AAABAAAAAAD3////AAABAAEAAAD3/wAAAAABAAEAAAD4//7/AAABAAAAAAD4////AAABAAEAAAD4/wAAAAABAAEAAAD5//7/AAABAAAAAAD5////AAABAAEAAAD5/wAAAAABAAEAAAD6//7/AAABAAAAAAD6////AAABAAEAAAD6/wAAAAABAAEAAAD7//7/AAABAAAAAAD7////AAABAAEAAAD7/wAAAAABAAEAAAD8//7/AAABAAAAAAD8////AAABAAEAAAD8/wAAAAABAAEAAAD9//7/AAABAAAAAAD9////AAABAAEAAAD9/wAAAAABAAEAAAD+//7/AAABAAAAAAD+////AAABAAEAAAD+/wAAAAABAAEAAAA=")
+metadata/_scene_painted = true
+
+[node name="Inimigos" type="Node" parent="." unique_id=152458893]
+
+[node name="InimigoApenasAnda" parent="Inimigos" unique_id=1041181229 instance=ExtResource("14_7w85l")]
 position = Vector2(93, 198)
 
-[node name="InimigoApenasAnda2" parent="." unique_id=825274212 instance=ExtResource("14_7w85l")]
+[node name="InimigoApenasAnda2" parent="Inimigos" unique_id=825274212 instance=ExtResource("14_7w85l")]
 position = Vector2(323, 326)
 
-[node name="InimigoAtira" parent="." unique_id=164572135 instance=ExtResource("3_4ages")]
+[node name="InimigoAtira" parent="Inimigos" unique_id=164572135 instance=ExtResource("3_4ages")]
 position = Vector2(444, 371)
 inclinacao_tiro = 45.0
 is_fliped = true
 
-[node name="InimigoApenasAnda3" parent="." unique_id=396981289 instance=ExtResource("14_7w85l")]
+[node name="InimigoAtira2" parent="Inimigos" unique_id=152554846 instance=ExtResource("3_4ages")]
+position = Vector2(1217, 297.00003)
+is_fliped = true
+
+[node name="InimigoAtira3" parent="Inimigos" unique_id=903488788 instance=ExtResource("3_4ages")]
+position = Vector2(1262, 296)
+is_fliped = true
+
+[node name="InimigoAtira4" parent="Inimigos" unique_id=1113482373 instance=ExtResource("3_4ages")]
+position = Vector2(1176, 586)
+inclinacao_tiro = 90.0
+tempo_tiro = 0.01
+is_fliped = true
+
+[node name="InimigoAtira6" parent="Inimigos" unique_id=1771459752 instance=ExtResource("3_4ages")]
+position = Vector2(1149, 586)
+inclinacao_tiro = 90.0
+tempo_tiro = 0.01
+is_fliped = true
+
+[node name="InimigoAtira5" parent="Inimigos" unique_id=346672218 instance=ExtResource("3_4ages")]
+position = Vector2(1126, 588)
+inclinacao_tiro = 90.0
+tempo_tiro = 0.01
+is_fliped = true
+
+[node name="InimigoApenasAnda3" parent="Inimigos" unique_id=396981289 instance=ExtResource("14_7w85l")]
 position = Vector2(258, 359)
 
-[node name="InimigoApenasAnda4" parent="." unique_id=2020581498 instance=ExtResource("14_7w85l")]
+[node name="InimigoApenasAnda4" parent="Inimigos" unique_id=2020581498 instance=ExtResource("14_7w85l")]
 position = Vector2(195, 390)
 
-[node name="InimigoAtiraPar" parent="." unique_id=1539509716 instance=ExtResource("23_efggn")]
-position = Vector2(725, 125)
+[node name="InimigoAtiraPar" parent="Inimigos" unique_id=1539509716 instance=ExtResource("23_efggn")]
+position = Vector2(495, 135)
+rotation = -3.1415927
+scale = Vector2(1, -1)
+
+[node name="InimigoAtiraPar2" parent="Inimigos" unique_id=1339298951 instance=ExtResource("23_efggn")]
+position = Vector2(4499, 205)
+rotation = -3.1415927
+scale = Vector2(1, -1)
+
+[node name="InimigoAtira7" parent="Inimigos" unique_id=967258025 instance=ExtResource("3_4ages")]
+position = Vector2(2573, 523)
+inclinacao_tiro = 135.0
+tempo_tiro = 0.01
+is_fliped = true
+
+[node name="InimigoAtira8" parent="Inimigos" unique_id=1600674378 instance=ExtResource("3_4ages")]
+position = Vector2(2763, 270.00003)
+inclinacao_tiro = 180.0
+tempo_tiro = 0.01
+is_fliped = true
+
+[node name="InimigoAtira9" parent="Inimigos" unique_id=187750081 instance=ExtResource("3_4ages")]
+position = Vector2(2861, 172.00003)
+inclinacao_tiro = 180.0
+tempo_tiro = 0.01
+is_fliped = true
+
+[node name="Enemy" parent="Inimigos" unique_id=1293193390 instance=ExtResource("17_8ffj5")]
+position = Vector2(1062, 292)
+
+[node name="Enemy2" parent="Inimigos" unique_id=545068662 instance=ExtResource("17_8ffj5")]
+position = Vector2(3913, 286)
+
+[node name="Enemy4" parent="Inimigos" unique_id=1493418729 instance=ExtResource("17_8ffj5")]
+position = Vector2(4176, 386)
+scale = Vector2(-1, 1)
+
+[node name="Enemy3" parent="Inimigos" unique_id=1074999548 instance=ExtResource("17_8ffj5")]
+position = Vector2(4509, 515)
+
+[node name="spawners" type="Node2D" parent="Inimigos" unique_id=218100931]
+
+[node name="EnemySpawner2" parent="Inimigos/spawners" unique_id=1853938549 instance=ExtResource("17_ys1o3")]
+position = Vector2(754, 238)
+rotation = 1.5707964
+enemy_scene = ExtResource("18_8ffj5")
+min_spawn_time = 1.0
+max_spawn_time = 1.0
+
+[node name="EnemySpawner3" parent="Inimigos/spawners" unique_id=1806263094 instance=ExtResource("17_ys1o3")]
+position = Vector2(818, 238)
+rotation = 1.5707964
+enemy_scene = ExtResource("18_8ffj5")
+min_spawn_time = 1.0
+max_spawn_time = 1.0
+
+[node name="enemy_despawner" parent="Inimigos/spawners" unique_id=58211016 instance=ExtResource("19_8ffj5")]
+position = Vector2(5642, 241)
 
 [node name="Fall damage" type="Node2D" parent="." unique_id=752240306]
 
@@ -2694,5 +2830,118 @@ metadata/_custom_type_script = "uid://c8lgnqwadv5ie"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Fall damage/DamageBox" unique_id=912994389]
 position = Vector2(2905.1465, 57.386414)
 shape = SubResource("RectangleShape2D_hgjhj")
+
+[node name="lasers" type="Node2D" parent="." unique_id=778541468]
+modulate = Color(2.253, 2.184, 0, 1)
+
+[node name="laser_damage8" parent="lasers" unique_id=208618599 instance=ExtResource("22_xol2f")]
+position = Vector2(2575, 447)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage9" parent="lasers" unique_id=306441253 instance=ExtResource("22_xol2f")]
+position = Vector2(2928, 511)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage10" parent="lasers" unique_id=1946371666 instance=ExtResource("22_xol2f")]
+position = Vector2(3024, 512)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage11" parent="lasers" unique_id=762652234 instance=ExtResource("22_xol2f")]
+position = Vector2(3024, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage19" parent="lasers" unique_id=2093807674 instance=ExtResource("22_xol2f")]
+position = Vector2(3056, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage20" parent="lasers" unique_id=754052568 instance=ExtResource("22_xol2f")]
+position = Vector2(3088, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage21" parent="lasers" unique_id=475844097 instance=ExtResource("22_xol2f")]
+position = Vector2(3120, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage22" parent="lasers" unique_id=246669669 instance=ExtResource("22_xol2f")]
+position = Vector2(3152, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage23" parent="lasers" unique_id=525767816 instance=ExtResource("22_xol2f")]
+position = Vector2(3184, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage24" parent="lasers" unique_id=688904575 instance=ExtResource("22_xol2f")]
+position = Vector2(3216, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage25" parent="lasers" unique_id=128864553 instance=ExtResource("22_xol2f")]
+position = Vector2(3248, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage26" parent="lasers" unique_id=1331875161 instance=ExtResource("22_xol2f")]
+position = Vector2(3376, 384)
+metadata/_scene_painted = true
+
+[node name="laser_damage27" parent="lasers" unique_id=1947555784 instance=ExtResource("22_xol2f")]
+position = Vector2(3408, 384)
+metadata/_scene_painted = true
+
+[node name="laser_damage28" parent="lasers" unique_id=1406500548 instance=ExtResource("22_xol2f")]
+position = Vector2(3440, 384)
+metadata/_scene_painted = true
+
+[node name="laser_damage12" parent="lasers" unique_id=69371541 instance=ExtResource("22_xol2f")]
+position = Vector2(2992, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage13" parent="lasers" unique_id=944070309 instance=ExtResource("22_xol2f")]
+position = Vector2(2960, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage14" parent="lasers" unique_id=937446512 instance=ExtResource("22_xol2f")]
+position = Vector2(2928, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage15" parent="lasers" unique_id=1565680347 instance=ExtResource("22_xol2f")]
+position = Vector2(2896, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage16" parent="lasers" unique_id=304881941 instance=ExtResource("22_xol2f")]
+position = Vector2(2864, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage17" parent="lasers" unique_id=285449705 instance=ExtResource("22_xol2f")]
+position = Vector2(2832, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="laser_damage18" parent="lasers" unique_id=145083136 instance=ExtResource("22_xol2f")]
+position = Vector2(2800, 320)
+scale = Vector2(-1, -1)
+metadata/_scene_painted = true
+
+[node name="Exits" type="Node2D" parent="." unique_id=21161705]
+
+[node name="Exit2" parent="Exits" unique_id=1854873059 instance=ExtResource("10_tjoqr")]
+position = Vector2(4912, 499)
+rotation = -1.5707964
+scale = Vector2(2, 2)
+disquete_color_check = "magenta"
 
 [connection signal="area_entered" from="Fall damage/DamageBox" to="Fall damage/DamageBox" method="_on_area_entered"]
