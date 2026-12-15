@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 PlayerManager="*uid://bkkpt53wenswr"
 GameManager="*uid://cjmbf8jny34s3"
+TransitionManager="*uid://blka8ykpx3bkj"
 
 [display]
 
