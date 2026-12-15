@@ -20,6 +20,7 @@ func Enter():
 		var be = bullet_explosion.instantiate()
 		get_tree().get_first_node_in_group("Fase").add_child(be)
 		be.transform = mira.global_transform
+		be.modulate = Color(2.253, 2.184, 0.0)
 		change_bullet()
 
 func change_bullet():
