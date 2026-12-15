@@ -34,6 +34,7 @@
 [ext_resource type="Texture2D" uid="uid://dkj68g56il2d2" path="res://Sprites/heal-effect.png" id="28_g24kp"]
 [ext_resource type="AudioStream" uid="uid://mpr01jru8vq1" path="res://sfx/shield.wav" id="28_x5f4j"]
 [ext_resource type="AudioStream" uid="uid://f5kfuidt1fd4" path="res://sfx/colour change.wav" id="30_6i4w8"]
+[ext_resource type="AudioStream" uid="uid://bsyp83hu6r5ex" path="res://sfx/cura.wav" id="31_0b1w4"]
 [ext_resource type="Texture2D" uid="uid://dhs1fbkclefut" path="res://Sprites/efeitos/death_explosion.png" id="31_6l04p"]
 [ext_resource type="Script" uid="uid://dgv6icqxs1hyi" path="res://visible_on_screen_notifier_2d.gd" id="36_broa1"]
 
@@ -792,6 +793,9 @@ hurtbox = NodePath("../../Hurt_box")
 particles = NodePath("../../CPUParticles2D")
 target = NodePath("../..")
 metadata/_custom_type_script = "uid://bx7p1fsyqgs3w"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="green/heal" unique_id=791824154]
+stream = ExtResource("31_0b1w4")
 
 [node name="yellow" type="Node" parent="." unique_id=284677086 node_paths=PackedStringArray("initial_state")]
 script = ExtResource("7_w3lgh")

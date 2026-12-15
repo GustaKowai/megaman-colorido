@@ -1,5 +1,6 @@
 extends AnimatedSprite2D
 @export_enum("verde","magenta","azul","amarelo","vermelho") var disquete_color:String
+@onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 
 
 func _ready():
@@ -21,4 +22,8 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		print_debug(str(GameManager.disquetes_coletados[disquete_color]),"/", str(GameManager.disquete_number_max[disquete_color]))
 		
 		GameManager.item_coletado.emit(GameManager.disquetes_coletados[disquete_color],GameManager.disquete_number_max[disquete_color],"disquete",disquete_color)
-		queue_free()
+		audio_stream_player.play()
+		play("collected")
+
+func _on_animation_changed() -> void:
+	queue_free()

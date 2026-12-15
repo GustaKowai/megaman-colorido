@@ -1,6 +1,6 @@
 extends AnimatedSprite2D
 @export_enum("verde","magenta","azul","amarelo","vermelho") var fita_color:String
-
+@onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 
 func _ready():
 	GameManager.fitas_coletados[fita_color] = 0
@@ -21,5 +21,10 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		print_debug(str(GameManager.fitas_coletados[fita_color]),"/", str(GameManager.fita_number_max[fita_color]))
 		
 		GameManager.item_coletado.emit(GameManager.fitas_coletados[fita_color],GameManager.fita_number_max[fita_color],"fita",fita_color)
+		audio_stream_player.play()
+		play("collected")
 		
-		queue_free()
+
+
+func _on_animation_finished() -> void:
+	queue_free()

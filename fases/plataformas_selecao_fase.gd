@@ -2,6 +2,10 @@ extends TileMapLayer
 @export_enum("verde","magenta","azul","amarelo","vermelho") var stage_color:String
 
 func _ready() -> void:
+	PlayerManager.update_avaiable_color.connect(change_color)
+	change_color(stage_color)
+
+func change_color(_color):
 	match stage_color:
 		"verde":
 			if PlayerManager.green_power:

@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://d4gex2fpopvq3" path="res://laser_damage.tscn" id="17_wfo5d"]
 [ext_resource type="Script" uid="uid://w64jmxc55cc8" path="res://fases/timer_fase.gd" id="18_6vllb"]
 [ext_resource type="PackedScene" uid="uid://43cwtln4sauj" path="res://enemies/inimigo_escudo.tscn" id="19_247xl"]
+[ext_resource type="AudioStream" uid="uid://c25agd0ove20r" path="res://musics/fase amarela.wav" id="19_rrwit"]
 [ext_resource type="PackedScene" uid="uid://c21dblv0un4ed" path="res://enemies/enemy_mummy.tscn" id="20_rrwit"]
 
 [sub_resource type="Environment" id="Environment_2lcb2"]
@@ -446,7 +447,7 @@ position = Vector2(3728, -1184)
 metadata/_scene_painted = true
 
 [node name="Anubis7" parent="Inimigos" unique_id=1490048793 instance=ExtResource("14_wfo5d")]
-position = Vector2(3408, -1456)
+position = Vector2(3386, -1456)
 is_fliped = true
 metadata/_scene_painted = true
 
@@ -552,6 +553,8 @@ fita_color = "amarelo"
 metadata/_scene_painted = true
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1521612627]
+stream = ExtResource("19_rrwit")
+volume_db = 15.0
 bus = &"Music"
 
 [node name="fita_cassete" parent="." unique_id=1695481873 instance=ExtResource("15_wfo5d")]

@@ -74,7 +74,7 @@ func check_recordes():
 	if GameManager.recorde_fase_fita[stage_color] >= GameManager.fita_number_max[stage_color]:
 		nuvem.visible = true
 
-func change_cenario(target):
+func change_cenario(_target):
 	match stage_color:
 		"verde":
 			cenario_fase.texture = cenario_verde

@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://crg4kbdd5hfpi" path="res://misc/breakable_wall.gd" id="2_7uxdk"]
 [ext_resource type="Texture2D" uid="uid://brlukan5crfad" path="res://Sprites/tileset/tileset_complet_2.png" id="2_beudm"]
 [ext_resource type="Texture2D" uid="uid://c40epagmjy10o" path="res://Sprites/tileset/brokbloc2.png" id="4_4ejqs"]
+[ext_resource type="AudioStream" uid="uid://8wjpaj6yn7o3" path="res://sfx/wall break.wav" id="5_a1mxj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4gb7y"]
 texture = ExtResource("1_agvlp")
@@ -176,4 +177,8 @@ sprite_frames = SubResource("SpriteFrames_hgjhj")
 frame = 2
 frame_progress = 1.0
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1891673988]
+stream = ExtResource("5_a1mxj")
+
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]

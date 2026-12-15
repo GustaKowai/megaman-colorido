@@ -14,12 +14,13 @@
 [ext_resource type="Texture2D" uid="uid://dsfkjyxgxg8pc" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_timestamp.png" id="9_y4vue"]
 [ext_resource type="Texture2D" uid="uid://clkm375spy0mj" path="res://Sprites/UI/UI/NewUI/NewUI/blue_timestamp.png" id="10_5tbrx"]
 [ext_resource type="Texture2D" uid="uid://bepp8v3xwk31u" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_timestamp.png" id="11_tmltj"]
+[ext_resource type="Texture2D" uid="uid://c4ngxegyii1ad" path="res://Sprites/UI/UI/NewUI/NewUI/red_timestamp_.png" id="12_y4vue"]
 
 [node name="Recorde_fase" type="Node2D" unique_id=554755553]
 z_index = -1
 script = ExtResource("1_q6bir")
 ui_color = Array[Texture2D]([ExtResource("2_0tn62"), ExtResource("3_4gf01"), ExtResource("4_dkw7t"), ExtResource("5_4sf44"), ExtResource("6_4gf01"), ExtResource("2_ca6vc")])
-time_color = Array[Texture2D]([ExtResource("8_tvm6m"), ExtResource("9_y4vue"), ExtResource("10_5tbrx"), ExtResource("11_tmltj"), ExtResource("8_dkw7t")])
+time_color = Array[Texture2D]([ExtResource("8_tvm6m"), ExtResource("9_y4vue"), ExtResource("10_5tbrx"), ExtResource("11_tmltj"), ExtResource("12_y4vue"), ExtResource("8_dkw7t")])
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1625243012]
 offset_right = 40.0

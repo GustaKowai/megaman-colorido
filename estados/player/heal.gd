@@ -1,6 +1,8 @@
 extends State
 class_name Heal
 
+@onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
+
 @export var heal_amount: int
 @export var heal_speed:float
 @export var heal_bar_max:int
@@ -41,6 +43,7 @@ func charge_heal(delta):
 			return
 		heal_bar -= heal_amount
 		PlayerManager.heal_update_signal.emit(heal_bar)
+		audio_stream_player.play()
 		hurtbox.give_heal(heal_amount)
 		heal_time = heal_speed
 		

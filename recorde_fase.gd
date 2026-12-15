@@ -52,4 +52,4 @@ func change_UI():
 			time_theme.texture = time_color[4]
 		_:
 			ui_theme.texture = ui_color[5]
-			time_theme.texture = time_color[4]
+			time_theme.texture = time_color[5]
