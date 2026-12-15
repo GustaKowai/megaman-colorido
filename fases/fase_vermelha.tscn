@@ -23,11 +23,11 @@ glow_intensity = 2.87
 glow_strength = 1.26
 glow_hdr_threshold = 1.25
 
-[sub_resource type="Gradient" id="Gradient_a5kn8"]
+[sub_resource type="Gradient" id="Gradient_swu0f"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_g6jd5"]
-gradient = SubResource("Gradient_a5kn8")
+gradient = SubResource("Gradient_swu0f")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8v1wn"]
 texture = ExtResource("5_5p0x0")
@@ -278,7 +278,7 @@ z_index = -2
 scroll_scale = Vector2(0, 1)
 
 [node name="Cenário fundo" type="Sprite2D" parent="Parallax2D" unique_id=671824561]
-modulate = Color(2.253293, 0, 0, 1)
+modulate = Color(2.253, 0, 0, 1)
 position = Vector2(611, 352)
 texture = ExtResource("3_darip")
 

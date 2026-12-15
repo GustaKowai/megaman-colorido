@@ -23,8 +23,18 @@
 [ext_resource type="PackedScene" uid="uid://dvf2ot0r8cb53" path="res://misc/enemy_despawner.tscn" id="20_2eg41"]
 [ext_resource type="PackedScene" uid="uid://d4gex2fpopvq3" path="res://laser_damage.tscn" id="22_swsij"]
 [ext_resource type="PackedScene" uid="uid://msmtxba6mxv0" path="res://enemies/inimigo_atira_parabola.tscn" id="23_efggn"]
+[ext_resource type="Texture2D" uid="uid://dy2kinfi1pljv" path="res://Sprites/cenarios/sybthwave_background_sun.png" id="24_8amiy"]
+[ext_resource type="Texture2D" uid="uid://dk8bn0cpq60f1" path="res://Sprites/cenarios/sybthwave_background_cloud.png" id="25_t2e5v"]
+[ext_resource type="Texture2D" uid="uid://xude52qa1ay8" path="res://Sprites/cenarios/sybthwave_background_predio_azul.png" id="26_2uvk2"]
+[ext_resource type="Texture2D" uid="uid://by6r6g33ay476" path="res://Sprites/cenarios/sybthwave_background_tress2.png" id="26_swsij"]
+[ext_resource type="Texture2D" uid="uid://dy685g7jgctgb" path="res://Sprites/cenarios/sybthwave_background_tress2_bug.png" id="27_xsrt1"]
+[ext_resource type="Texture2D" uid="uid://l8vx3qoui5d5" path="res://Sprites/cenarios/sybthwave_background_brick2.png" id="28_rjtyn"]
+[ext_resource type="Texture2D" uid="uid://dmi5e6gfvjhod" path="res://Sprites/cenarios/sybthwave_background_brick2_bug.png" id="29_pcbk7"]
+[ext_resource type="Texture2D" uid="uid://bitvup23cer22" path="res://Sprites/cenarios/sybthwave_background_piramides_amarelas.png" id="30_ye588"]
+[ext_resource type="Texture2D" uid="uid://cu47udf4g0821" path="res://Sprites/cenarios/sybthwave_background_piramides_amarelas_bug.png" id="31_nt5d2"]
+[ext_resource type="Texture2D" uid="uid://eueqnddu3djg" path="res://Sprites/cenarios/sybthwave_background_predio_azul_bug.png" id="33_obmnb"]
 
-[sub_resource type="Environment" id="Environment_xsrt1"]
+[sub_resource type="Environment" id="Environment_152xe"]
 background_mode = 3
 glow_enabled = true
 glow_intensity = 2.87
@@ -2598,6 +2608,76 @@ sources/1 = SubResource("TileSetAtlasSource_obmnb")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6762s"]
 size = Vector2(8550, 39)
 
+[sub_resource type="Gradient" id="Gradient_a5kn8"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_orf6k"]
+gradient = SubResource("Gradient_a5kn8")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_64gm5"]
+atlas = ExtResource("26_swsij")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6762s"]
+atlas = ExtResource("27_xsrt1")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e2buu"]
+atlas = ExtResource("28_rjtyn")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fw35"]
+atlas = ExtResource("29_pcbk7")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upney"]
+atlas = ExtResource("30_ye588")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_me0ka"]
+atlas = ExtResource("31_nt5d2")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50npl"]
+atlas = ExtResource("26_2uvk2")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mqhi"]
+atlas = ExtResource("33_obmnb")
+region = Rect2(0, 0, 1200, 700)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hgjhj"]
+animations = [{
+"frames": [{
+"duration": 50.0,
+"texture": SubResource("AtlasTexture_64gm5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6762s")
+}, {
+"duration": 50.0,
+"texture": SubResource("AtlasTexture_e2buu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fw35")
+}, {
+"duration": 50.0,
+"texture": SubResource("AtlasTexture_upney")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_me0ka")
+}, {
+"duration": 50.0,
+"texture": SubResource("AtlasTexture_50npl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7mqhi")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="Main" type="Node2D" unique_id=628030147 groups=["Fase"]]
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=613159622]
@@ -2620,7 +2700,7 @@ script = ExtResource("2_efggn")
 player = NodePath("../Protagonista")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1113828493]
-environment = SubResource("Environment_xsrt1")
+environment = SubResource("Environment_152xe")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1553050992]
 color = Color(0.6775668, 0.6775668, 0.6775668, 1)
@@ -2961,5 +3041,52 @@ position = Vector2(4912, 499)
 rotation = -1.5707964
 scale = Vector2(2, 2)
 disquete_color_check = "vermelho"
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=1431451325]
+z_index = -2
+scroll_offset = Vector2(-1090, 155)
+repeat_size = Vector2(1152, 0)
+repeat_times = 2
+
+[node name="Cor de fundo" type="Sprite2D" parent="Parallax2D3" unique_id=473354316]
+position = Vector2(1668, 162)
+scale = Vector2(4.568359, 638.99994)
+texture = SubResource("GradientTexture1D_orf6k")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=937620372]
+z_index = -2
+scroll_scale = Vector2(0, 1)
+
+[node name="Cenário fundo" type="Sprite2D" parent="Parallax2D" unique_id=1390176859]
+modulate = Color(1.3991334, 0, 0, 1)
+position = Vector2(628, 323)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("24_8amiy")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=1650439798]
+z_index = -2
+scroll_scale = Vector2(0.8, 1)
+scroll_offset = Vector2(-22, 51)
+repeat_size = Vector2(800, 0)
+autoscroll = Vector2(-50, 0)
+repeat_times = 3
+
+[node name="nuvem" type="Sprite2D" parent="Parallax2D2" unique_id=637428886]
+modulate = Color(2.253293, 0, 0, 1)
+position = Vector2(609, 266)
+texture = ExtResource("25_t2e5v")
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1124723892]
+scroll_scale = Vector2(0.8, 1)
+repeat_size = Vector2(1200, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="Parallax2D4" unique_id=510828390]
+modulate = Color(2.253, 0, 0, 1)
+z_index = -2
+position = Vector2(607, 371)
+sprite_frames = SubResource("SpriteFrames_hgjhj")
+autoplay = "default"
+frame_progress = 0.8558579
 
 [connection signal="area_entered" from="Fall damage/DamageBox" to="Fall damage/DamageBox" method="_on_area_entered"]
