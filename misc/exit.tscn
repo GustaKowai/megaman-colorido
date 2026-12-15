@@ -6,9 +6,14 @@
 [ext_resource type="Texture2D" uid="uid://bldk8ls3dagvq" path="res://Sprites/cenarios/gray_portal.png" id="4_bhlyn"]
 [ext_resource type="Texture2D" uid="uid://bcbnqml2wpa3h" path="res://Sprites/cenarios/magenta_portal.png" id="5_ha58y"]
 [ext_resource type="Texture2D" uid="uid://jqatky4lw53k" path="res://Sprites/cenarios/green_portal.png" id="6_anne5"]
+[ext_resource type="Texture2D" uid="uid://brjhhn8dfst07" path="res://Sprites/UI/UI/NewUI/NewUI/red_portal.png" id="7_b0qde"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgjhj"]
 size = Vector2(40, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhlyn"]
+atlas = ExtResource("7_b0qde")
+region = Rect2(0, 0, 41, 8)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hgjhj"]
 animations = [{
@@ -54,7 +59,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_bhlyn")
+"texture": SubResource("AtlasTexture_bhlyn")
 }],
 "loop": 1,
 "name": &"vermelho",
@@ -71,7 +76,7 @@ shape = SubResource("RectangleShape2D_hgjhj")
 
 [node name="portal" type="AnimatedSprite2D" parent="." unique_id=1338962945]
 sprite_frames = SubResource("SpriteFrames_hgjhj")
-animation = &"vermelho"
+autoplay = "default"
 
 [node name="particulas" type="CPUParticles2D" parent="." unique_id=646857101]
 lifetime = 2.0
