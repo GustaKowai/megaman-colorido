@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://dh7et235hpeum" path="res://UI/Menu/orchestrator.gd" id="1_v5tbv"]
 [ext_resource type="PackedScene" uid="uid://bj74olm7oably" path="res://UI/Menu/main_menu.tscn" id="1_v0182"]
 [ext_resource type="PackedScene" uid="uid://cwlf4vwjc7xtf" path="res://UI/Menu/main_menu_options.tscn" id="2_v5tbv"]
+[ext_resource type="Texture2D" uid="uid://bygbkyo8tr3uj" path="res://Sprites/UI/Menu/gray_menu2.png" id="3_hbukp"]
+[ext_resource type="Texture2D" uid="uid://uyngjofji71m" path="res://Sprites/UI/Menu/menu_art.png" id="4_0sjim"]
 [ext_resource type="AudioStream" uid="uid://vry67nok53k7" path="res://musics/menu teste.wav" id="4_7y12v"]
 
 [node name="Orchestrator" type="Node" unique_id=286638297]
@@ -10,27 +12,54 @@ script = ExtResource("1_v5tbv")
 
 [node name="Options_menu" parent="." unique_id=359546675 instance=ExtResource("2_v5tbv")]
 visible = false
+texture = ExtResource("3_hbukp")
+
+[node name="MarginContainer" parent="Options_menu" index="0" unique_id=680127589]
+theme_override_constants/margin_top = 38
 
 [node name="back_button" parent="Options_menu/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(359546675, 119832546) index="0" unique_id=1429800651]
 focus_neighbor_left = NodePath("../../../label_pulo")
 focus_neighbor_top = NodePath("../../../label_pulo")
 focus_neighbor_right = NodePath("../../../master volume/master_slider")
-focus_neighbor_bottom = NodePath("../../../master volume/master_slider")
 focus_next = NodePath("../../../master volume/master_slider")
 focus_previous = NodePath("../../../label_pulo")
 
-[node name="master_slider" parent="Options_menu/master volume" parent_id_path=PackedInt32Array(359546675, 129211927) index="1" unique_id=995798436]
-focus_neighbor_top = NodePath("../../MarginContainer/VBoxContainer/back_button")
+[node name="label_pulo" parent="Options_menu" index="5" unique_id=921540754]
+text = "Pulo variável"
 
 [node name="Main_menu" parent="." unique_id=644176744 instance=ExtResource("1_v0182")]
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
-offset_top = 27.0
 offset_right = 1152.0
 offset_bottom = 648.0
+grow_horizontal = 1
+grow_vertical = 1
+texture = ExtResource("4_0sjim")
 
-[node name="start_button" parent="Main_menu/VBoxContainer" parent_id_path=PackedInt32Array(644176744, 1455635306) index="0" unique_id=1443138569]
+[node name="Label" parent="Main_menu" index="0" unique_id=505713195]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -134.00003
+offset_top = -268.0
+offset_right = 831.0
+offset_bottom = -180.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.72000045, 0.72000045)
+text = "the last of colors"
+
+[node name="VBoxContainer" parent="Main_menu" index="1" unique_id=1455635306]
+offset_left = 890.0
+offset_top = 218.0
+offset_right = 1097.0
+offset_bottom = 536.0
+
+[node name="start_button" parent="Main_menu/VBoxContainer" index="0" unique_id=1443138569]
 focus_neighbor_left = NodePath("../exit_button")
 focus_neighbor_top = NodePath("../exit_button")
 focus_neighbor_right = NodePath("../options_button")
@@ -38,7 +67,7 @@ focus_neighbor_bottom = NodePath("../options_button")
 focus_next = NodePath("../options_button")
 focus_previous = NodePath("../exit_button")
 
-[node name="exit_button" parent="Main_menu/VBoxContainer" parent_id_path=PackedInt32Array(644176744, 1455635306) index="2" unique_id=961982000]
+[node name="exit_button" parent="Main_menu/VBoxContainer" index="2" unique_id=961982000]
 focus_neighbor_bottom = NodePath("../start_button")
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1306567199]
