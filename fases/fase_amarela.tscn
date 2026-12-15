@@ -324,7 +324,7 @@ position = Vector2(1345.1464, 57.386414)
 shape = SubResource("RectangleShape2D_hgjhj")
 
 [node name="Protagonista" parent="." unique_id=2054658706 instance=ExtResource("10_247xl")]
-position = Vector2(3072, -1472)
+position = Vector2(77, 346)
 
 [node name="Camera2D" type="Camera2D" parent="Protagonista" unique_id=1231470294]
 limit_left = 4

@@ -41,6 +41,7 @@ func explode():
 	var e = explosion.instantiate()
 	get_tree().get_first_node_in_group("Fase").add_child.call_deferred(e)
 	e.position = global_position
+	e.modulate = modulate
 	var children = e.get_children()
 	for child in children:
 		if child is DamageBox:
