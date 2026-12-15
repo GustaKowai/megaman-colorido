@@ -14,9 +14,11 @@
 [sub_resource type="LabelSettings" id="LabelSettings_o0pvp"]
 font = ExtResource("1_bqwea")
 font_size = 80
+outline_size = 14
+outline_color = Color(0, 0, 0, 1)
 
 [node name="Options_menu" type="TextureRect" unique_id=1042435096]
-modulate = Color(1, 1, 1, 0.85882354)
+self_modulate = Color(1, 1, 1, 0.85882354)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
