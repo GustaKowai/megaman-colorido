@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cwlf4vwjc7xtf"]
 
+[ext_resource type="Texture2D" uid="uid://bso72gu4rfscr" path="res://Sprites/UI/UI/NewUI/NewUI/gray_menu2.png" id="1_75tag"]
 [ext_resource type="FontFile" uid="uid://duxnvkfd43jky" path="res://UI/Fonts/upheavtt.ttf" id="1_bqwea"]
 [ext_resource type="Texture2D" uid="uid://df0nhl31qsh44" path="res://Sprites/UI/Menu/gray_button.png" id="2_5hjit"]
 [ext_resource type="Script" uid="uid://diejcfpguvnop" path="res://UI/Menu/master_slider.gd" id="2_xet65"]
@@ -7,17 +8,21 @@
 [ext_resource type="Texture2D" uid="uid://dalmmujh3bge7" path="res://Sprites/UI/Menu/gray_button_pressed.png" id="3_pqhrq"]
 [ext_resource type="Texture2D" uid="uid://c2b231sjnbd8" path="res://Sprites/UI/Menu/button_focus.png" id="4_pqhrq"]
 [ext_resource type="Texture2D" uid="uid://bwuut77ffe12t" path="res://Sprites/UI/Menu/newcheckbox.png" id="4_pvmhy"]
+[ext_resource type="Texture2D" uid="uid://uyngjofji71m" path="res://Sprites/UI/Menu/menu_art.png" id="9_xs8ov"]
+[ext_resource type="Texture2D" uid="uid://bhdfbta4x3kug" path="res://Sprites/UI/UI/NewUI/NewUI/menu_options.png" id="10_j85gv"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_o0pvp"]
 font = ExtResource("1_bqwea")
 font_size = 80
 
 [node name="Options_menu" type="TextureRect" unique_id=1042435096]
+modulate = Color(1, 1, 1, 0.85882354)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("1_75tag")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=680127589]
 layout_mode = 1
@@ -136,5 +141,17 @@ size_flags_horizontal = 0
 theme_override_fonts/font = ExtResource("1_bqwea")
 theme_override_font_sizes/font_size = 38
 text = "Pulo variavel"
+
+[node name="MenuOptions" type="Sprite2D" parent="." unique_id=1541416599]
+position = Vector2(1665, 44)
+texture = ExtResource("10_j85gv")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=655687165]
+z_index = -1
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+texture = ExtResource("9_xs8ov")
 
 [connection signal="value_changed" from="master volume/master_slider" to="master volume/master_slider" method="_on_value_changed"]

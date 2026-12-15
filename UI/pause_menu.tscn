@@ -22,6 +22,11 @@
 [ext_resource type="Texture2D" uid="uid://rq1gljejbdhx" path="res://Sprites/UI/UI/NewUI/buttons/blue_menu.png" id="14_sa73n"]
 [ext_resource type="Texture2D" uid="uid://hm44ad2d542r" path="res://Sprites/UI/UI/NewUI/buttons/yellow_menu.png" id="15_tqnyd"]
 [ext_resource type="Texture2D" uid="uid://c4jxhrs0w1143" path="res://Sprites/UI/UI/NewUI/buttons/gray_menu.png" id="16_y6gxk"]
+[ext_resource type="Texture2D" uid="uid://bre08fgxcsk7" path="res://Sprites/UI/UI/NewUI/NewUI/green_menu2.png" id="17_3odow"]
+[ext_resource type="Texture2D" uid="uid://rjgv55x0ggro" path="res://Sprites/UI/UI/NewUI/NewUI/magenta_menu2.png" id="18_mn75v"]
+[ext_resource type="Texture2D" uid="uid://helb6i78ktet" path="res://Sprites/UI/UI/NewUI/NewUI/blue_menu2.png" id="19_g23cy"]
+[ext_resource type="Texture2D" uid="uid://dxgyl3rf5c8rh" path="res://Sprites/UI/UI/NewUI/NewUI/yellow_menu2.png" id="20_nju3n"]
+[ext_resource type="Texture2D" uid="uid://bso72gu4rfscr" path="res://Sprites/UI/UI/NewUI/NewUI/gray_menu2.png" id="22_hm20u"]
 
 [node name="Pause_menu" type="Window" unique_id=1578788866]
 process_mode = 2
@@ -37,6 +42,7 @@ script = ExtResource("1_xv4gp")
 button_normal = Array[Texture2D]([ExtResource("2_ljfgm"), ExtResource("3_dwxn8"), ExtResource("4_7suen"), ExtResource("5_v5kkt"), ExtResource("6_7suen")])
 button_pressed = Array[Texture2D]([ExtResource("6_ei8j6"), ExtResource("7_kwemj"), ExtResource("8_xgiv2"), ExtResource("9_0dr3v"), ExtResource("11_v5kkt")])
 main_section_colors = Array[Texture2D]([ExtResource("12_0dr3v"), ExtResource("13_agyq8"), ExtResource("14_sa73n"), ExtResource("15_tqnyd"), ExtResource("16_y6gxk")])
+options_colors = Array[Texture2D]([ExtResource("17_3odow"), ExtResource("18_mn75v"), ExtResource("19_g23cy"), ExtResource("20_nju3n"), ExtResource("22_hm20u")])
 
 [node name="Main_section" type="TextureRect" parent="." unique_id=1517182690]
 self_modulate = Color(1, 1, 1, 0.7372549)

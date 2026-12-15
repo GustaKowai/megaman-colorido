@@ -5,13 +5,16 @@ extends Window
 @onready var check_box_2: CheckBox = $Options_menu/CheckBox2
 @onready var resume_button: TextureButton = $Main_section/resume_button
 @onready var back_button: TextureButton = $Options_menu/MarginContainer/VBoxContainer/back_button
+@onready var texture_rect: TextureRect = $Options_menu/TextureRect
 
 
 @export var button_normal:Array[Texture2D]
 @export var button_pressed:Array[Texture2D]
 @export var main_section_colors:Array[Texture2D]
+@export var options_colors:Array[Texture2D]
 
 func _ready() -> void:
+	texture_rect.visible = false
 	PlayerManager.change_UI_color.connect(change_buttons_color)
 	PlayerManager.change_UI_color.connect(change_main_color)
 	resume_button.grab_focus()
@@ -98,4 +101,4 @@ func change_main_color(color):
 		_:
 			color_number = 4
 	main_section.texture = main_section_colors[color_number]
-	options_menu.texture = main_section_colors[color_number]
+	options_menu.texture = options_colors[color_number]
