@@ -13,14 +13,14 @@ func change_screen_size():
 
 
 # Disquetes
-var disquete_number_max = {"verde":2,"magenta":2,"azul":2,"amarelo":3,"vermelho":1}
+var disquete_number_max = {"verde":2,"magenta":2,"azul":2,"amarelo":3,"vermelho":2}
 var disquetes_coletados = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelho":0}
 var recorde_fase_disquete = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelho":0}
 
 signal item_coletado
 
 # Fitas
-var fita_number_max = {"verde":4,"magenta":7,"azul":6,"amarelo":7,"vermelho":1}
+var fita_number_max = {"verde":4,"magenta":7,"azul":6,"amarelo":7,"vermelho":3}
 var fitas_coletados = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelho":0}
 var recorde_fase_fita = {"verde":0,"magenta":0,"azul":0,"amarelo":0,"vermelho":0}
 

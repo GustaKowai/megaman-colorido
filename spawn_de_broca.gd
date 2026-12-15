@@ -21,4 +21,5 @@ func _on_timer_timeout() -> void:
 func _spawn():
 	var enemy:Enemy = enemy_scene.instantiate()
 	enemy.transform = global_transform
+	enemy.modulate = modulate
 	get_tree().get_first_node_in_group("Fase").add_child.call_deferred(enemy)
