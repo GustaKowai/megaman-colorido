@@ -44,19 +44,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -573.0
-offset_top = -218.0
-offset_right = 223.0
-offset_bottom = -146.0
+offset_left = -134.00003
+offset_top = -268.0
+offset_right = 831.0
+offset_bottom = -180.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.72000045, 0.72000045)
 text = "the last of colors"
 
 [node name="VBoxContainer" parent="Main_menu" index="1" unique_id=1455635306]
-offset_left = 96.0
+offset_left = 890.0
 offset_top = 218.0
-offset_right = 303.0
+offset_right = 1097.0
 offset_bottom = 536.0
 
 [node name="start_button" parent="Main_menu/VBoxContainer" index="0" unique_id=1443138569]
